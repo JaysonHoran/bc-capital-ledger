@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B.C. Capital Ledger · Jayson M.S. Horan</title>
+<meta name="author" content="Jayson M.S. Horan">
+<meta name="description" content="Trace cost estimates, financing and completion years for British Columbia’s major capital projects across 44 provincial reports. Explore the evidence and download the data.">
+<link rel="canonical" href="https://jaysonhoran.github.io/bc-capital-ledger/">
+<meta property="og:title" content="B.C. Capital Ledger · Jayson M.S. Horan">
+<meta property="og:description" content="How much did the same projects go up? Follow 44 provincial reports from Budget 2016 to Fall 2026.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jaysonhoran.github.io/bc-capital-ledger/">
+<meta property="og:image" content="https://jaysonhoran.github.io/bc-capital-ledger/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="B.C. Capital Ledger · 44 reports and 5,242 project observations">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"B.C. Capital Ledger","creator":{"@type":"Person","name":"Jayson M.S. Horan","url":"https://jaysonhoran.github.io/"},"url":"https://jaysonhoran.github.io/bc-capital-ledger/","description":"Reported estimates, financing and completion years in 44 British Columbia capital project tables from 2016 to 2026.","temporalCoverage":"2016/2026","version":"1.0","distribution":{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://jaysonhoran.github.io/bc-capital-ledger/data/observations.csv"}}</script>
+<noscript><style>.live,nav a[href="#projects"],.hero .btn{display:none!important}.hero{grid-template-columns:1fr}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header id="top"><div class="wrap mast">
+<a class="brand" href="#top"><img src="mark.svg" alt="" width="38" height="38">B.C. Capital Ledger</a>
+<nav aria-label="Contents"><a href="#projects">Projects</a><a href="#analysis">Research</a><a href="#review">Watchlist</a><a href="#data">Data</a></nav>
+<a class="by" href="https://jaysonhoran.github.io/">Jayson M.S. Horan ↗</a>
+</div></header>
+<main id="main">
+<div class="wrap">
+<section class="hero">
+<div><div class="over">British Columbia &nbsp; / &nbsp; 2016–2026</div>
+<h1>How much did B.C.’s major projects go up in cost?</h1>
+<p>Between Budget 2016 and Budget 2026, the estimated cost of the projects on B.C.’s list rose by <strong>$57.871 billion</strong>. I traced <strong>$16.948 billion</strong> of that increase to revisions on continuing entries.</p>
+<p>The other <strong>$40.923 billion</strong> came from entries joining and leaving the list. Estimates can change when the work changes. They don’t tell us the final overrun.</p>
+<div class="links"><a class="btn" href="#projects">Explore projects ↓</a><a href="Capital-Ledger.pdf">Read the paper (PDF)</a></div>
+</div>
+<div class="story live">
+<div class="over">Net revisions since Budget 2016</div>
+<div class="switch" role="group" aria-label="End of comparison"><button id="budget" aria-pressed="true">Budget 2026</button><button id="q1" aria-pressed="false">Sept 2026</button><button id="fall" aria-pressed="false">Dec 2026</button></div>
+<div aria-live="polite"><div id="headline"></div><p id="metric"></p></div>
+<div id="trend"></div>
+<p id="context"></p><a href="Brief.pdf" id="brief-link" hidden>Read the one-page brief ↗</a><a href="#analysis">Reconcile the figures ↓</a>
+</div>
+<noscript><p id="bc-4f98c47fd1"><span id="bc-5183eabe82"></span><span id="bc-912749686b"></span><span id="bc-f5791d8c83"></span><a href="data/observations.csv">Read all project histories (CSV)</a></p><p>The on-page controls need JavaScript. The paper and all <a href="#data">downloads</a> are available without it.</p></noscript>
+</section>
+</div>
+<div class="tinted live" id="projects"><section class="wrap block">
+<div class="over">Project histories &nbsp; / &nbsp; 5,242 observations</div>
+<h2>Follow a project</h2>
+<div class="filters"><label>Search by name<input id="find" type="search" placeholder="Try SkyTrain or Royal Columbian" autocomplete="off"></label><label>Sector<select id="sector"></select></label><label>Project or program <span id="count"></span><select id="pick"></select></label></div>
+<div class="quick" id="quick"></div>
+<p role="status" id="empty" hidden>Nothing matches those filters. <button class="text" id="clear">Show all projects</button></p>
+<div class="sheet" id="sheet">
+<div class="row"><h3 id="name"></h3><a href="#projects" id="perma">Link to this project</a></div>
+<div class="columns">
+<div><div class="legend" id="legend"></div><div id="trace"></div>
+<label class="range" for="at">Choose a report <span id="atLabel"></span></label><input type="range" id="at" min="0" max="1" value="1">
+</div>
+<div aria-live="polite"><div class="row"><strong id="when"></strong><span id="source"></span></div><dl id="detail"></dl><p class="minor" id="cutoff"></p></div>
+</div>
+<div id="big"></div><div id="notes"></div>
+<details id="allrows"><summary>All reported figures and source pages</summary>
+<div class="scroll" tabindex="0" role="region" aria-label="Project observations"><table><caption>CAD millions · Each link opens a provincial table. The report label uses the original project name where it differs.</caption><thead><tr><th>Report</th><th>Finish year</th><th>Cost to date</th><th>Remaining</th><th>Total</th><th>Internal / borrowing</th><th>P3</th><th>Federal</th><th>Other</th></tr></thead><tbody id="history"></tbody></table></div>
+</details>
+<div class="links compact"><button class="text" id="export">Download project (CSV)</button><span>CAD millions · A dash marks a financing amount the province left open.</span></div></div>
+<p class="minor">Search includes earlier names. I follow published rows, including programs and contract components. A row can outlast construction or disappear before there’s a final cost. Some school spending may also appear in the seismic program.</p>
+</section></div>
+<section class="wrap block" id="analysis">
+<div class="over">Research &nbsp; / &nbsp; What the totals include</div>
+<h2>Where does $21.5 billion come from?</h2>
+<div class="columns">
+<div>
+<p>The <a href="https://www.boardoftrade.com/news/article/right-the-ship-b-c-s-capital-budget">Greater Vancouver Board of Trade</a> put increases on previously approved projects at $21.5 billion. I tried to reproduce that figure.</p>
+<p>B.C.’s <a href="https://www.bcbudget.gov.bc.ca/2026/pdf/2026_Budget_and_Fiscal_Plan.pdf#page=75">February budget</a> listed $84.725 billion in estimated costs. The <a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/quarterly-reports/2026-27_first_quarterly_report.pdf#page=39">September report</a> listed $91.613 billion. Neither equals the $91.7 billion closing figure in the Board’s article.</p>
+<p>Following every report through September gives me <strong>$21.490 billion</strong> in net revisions. The Fraser River Tunnel alone accounts for $4.344 billion of the change since February. Rounding gives the same $21.5 billion headline. The Board’s exact project matches remain unknown.</p></div>
+<div class="live inset">
+<div class="over">Rebuild the change &nbsp; / &nbsp; CAD millions</div>
+<label>Which reports should count?<select id="path"></select></label>
+<dl id="bridge" aria-live="polite"></dl>
+<p class="minor" id="pathNote"></p>
+</div></div>
+<details><summary>What would an exact match on project names miss?</summary>
+<div class="columns"><p>Joining consecutive tables on the printed name gives $14.851 billion in net revisions through Budget 2026. Following the same entries through name changes adds <strong>$2.097 billion</strong>.</p>
+<div><p><a href="#bc-4f98c47fd1">Site C</a> explains $1.925 billion of the difference. The province dropped “clean energy” from its title just as the estimate rose from $8.775 billion to $10.7 billion.</p>
+<div class="links"><a href="data/decisions.csv">187 name changes (CSV)</a><a href="https://github.com/JaysonHoran/bc-capital-ledger/blob/main/Matching.md">Check the matches</a></div></div></div></details>
+<details class="live" id="sensitivity"><summary>How much can four matching decisions change the result?</summary>
+<div class="columns"><div>
+<p>The province sometimes replaces a single line with a contract and direct procurement. Tick a box to continue the earlier line into the new ones. For Highway 1, decide whether to follow the corridor even when the scope expands.</p>
+<div id="choices"></div></div>
+<div class="inset"><div class="over">Through Budget 2026 &nbsp; / &nbsp; CAD millions</div>
+<dl id="bounds" aria-live="polite"></dl><p class="minor">I’d follow the three procurement splits and keep site preparation separate. That gives $16.930 billion. The main ledger keeps the reported lines separate so readers can decide. The range covers only these four decisions.</p><div class="links"><button type="button" class="text" id="savemap">Download your reconciliation (CSV)</button><a href="https://github.com/JaysonHoran/bc-capital-ledger/tree/main/sensitivity">See all 16 combinations and the proof</a></div></div></details>
+<details class="live" id="pair"><summary>Reconcile any two reports, line by line</summary>
+<div class="filters"><label>Start<select id="start"></select></label><label>End<select id="end"></select></label><label>Measure<select id="measure"></select></label></div>
+<p id="pairresult" role="status"></p><button id="savepair" class="text">Download this comparison (CSV)</button>
+<div class="scroll limited" role="region" tabindex="0" aria-label="Changes between selected reports"><table><caption>CAD millions · Rows are ordered by absolute contribution to the difference. Open a project name for its history.</caption><thead><tr><th>Entry</th><th>Earlier</th><th>Later</th><th>Movement</th></tr></thead><tbody id="pairs"></tbody></table></div></details>
+</section>
+<div class="cream"><section class="wrap block" id="hospital">
+<div class="over">Financial reporting checks &nbsp; / &nbsp; Royal Columbian Hospital</div>
+<h2>A $36 million difference in one sentence</h2>
+<div class="columns"><div>
+<p>For phases 2 and 3, the <a href="https://www.bcbudget.gov.bc.ca/2026/pdf/2026_Budget_and_Fiscal_Plan.pdf#page=68">Budget 2026 explanation</a> gives the earlier internal borrowing amount as $1.148 billion. The preceding table shows <strong>$1.184 billion</strong>.</p>
+<p>Using the table, the increase in internal borrowing plus $12 million more from other sources adds up to the $610 million cost revision. Using the sentence gives $646 million. I kept the table figures. The discrepancy concerns the description of the earlier amount.</p>
+</div><div>
+<table class="case"><caption>Royal Columbian Hospital · CAD millions</caption>
+<thead><tr><th>Measure</th><th><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/quarterly-reports/2025-26-q2-report.pdf#page=28">Nov 2025</a></th><th><a href="https://www.bcbudget.gov.bc.ca/2026/pdf/2026_Budget_and_Fiscal_Plan.pdf#page=72">Feb 2026</a></th><th>Change</th></tr></thead>
+<tbody><tr><th>Internal / borrowing</th><td>1,184</td><td>1,782</td><td>+598</td></tr><tr><th>Other</th><td>65</td><td>77</td><td>+12</td></tr><tr><th>Total</th><td>1,249</td><td>1,859</td><td>+610</td></tr></tbody></table>
+<div class="links"><a href="#bc-f5791d8c83">Inspect the hospital’s history ↑</a></div></div></div>
+<details><summary>Why did $751 million move from P3 liabilities to internal financing?</summary>
+<div class="columns"><p>In Budget 2024, the <a href="#bc-5183eabe82">Broadway Subway</a> and <a href="#bc-912749686b">Pattullo Bridge</a> had $450 million and $301 million in the public-private partnership column. B.C. <a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/quarterly-reports/2024-25-q1-report.pdf#page=24">attributed the transfer</a> to new accounting standards for public-private partnerships. The amounts moved to internal sources and borrowing. The two estimates still added up to $4.204 billion.</p>
+<div><p>The Fall Update raised the estimates by $127 million and $260 million. Of the $1.138 billion increase in internal financing since the budget, only $387 million represented higher costs.</p><div class="links"><a href="Capital-Ledger.pdf#page=5">See both reconciliations (PDF)</a><a href="https://github.com/JaysonHoran/bc-capital-ledger/blob/main/examples.sql">Run the SQL</a></div></div></div></details>
+<details id="annual"><summary>Did B.C. spend what it budgeted each year?</summary>
+<div class="columns"><div><p>Capital spending fell short of budget in all 11 year-end reviews. In 2025/26, the province spent <strong>$15.675 billion</strong> of a planned $20.202 billion. Health facilities accounted for $1.863 billion of the $4.527 billion difference.</p>
+<p>That gap measures a single year across the provincial capital plan. It includes work outside the major project list. B.C. <a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2026.pdf#page=53">cites changes in timing</a> among the reasons. A project can cost more overall even if it spends less this year.</p>
+<p class="minor">Each comparison uses the budget and actual figures in that year’s review. For 2017/18 the province used the September budget update.</p>
+<div class="links"><a href="spending/annual.csv">All sectors (CSV)</a><a href="https://github.com/JaysonHoran/bc-capital-ledger/tree/main/spending">Source checks</a></div></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Annual capital spending"><table><caption>Nominal CAD millions · Actual less budget</caption><thead><tr><th>Fiscal year</th><th>Budget</th><th>Actual</th><th>Variance</th><th>Spent</th></tr></thead><tbody>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2016.pdf#page=42">2015/16</a></th><td>6,249</td><td>6,032</td><td>−217</td><td>96.5%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2017.pdf#page=34">2016/17</a></th><td>7,359</td><td>6,384</td><td>−975</td><td>86.8%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2018.pdf#page=34">2017/18</a></th><td>7,657</td><td>6,637</td><td>−1,020</td><td>86.7%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2019.pdf#page=36">2018/19</a></th><td>9,235</td><td>8,558</td><td>−677</td><td>92.7%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2020.pdf#page=47">2019/20</a></th><td>10,614</td><td>9,158</td><td>−1,456</td><td>86.3%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2021.pdf#page=46">2020/21</a></th><td>10,535</td><td>8,903</td><td>−1,632</td><td>84.5%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2022.pdf#page=48">2021/22</a></th><td>13,455</td><td>9,732</td><td>−3,723</td><td>72.3%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2023.pdf#page=49">2022/23</a></th><td>13,653</td><td>10,920</td><td>−2,733</td><td>80.0%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2024.pdf#page=48">2023/24</a></th><td>15,840</td><td>13,356</td><td>−2,484</td><td>84.3%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2025.pdf#page=50">2024/25</a></th><td>18,756</td><td>14,781</td><td>−3,975</td><td>78.8%</td></tr>
+<tr><th scope="row"><a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/financial-economic-review/financial-economic-review-2026.pdf#page=53">2025/26</a></th><td>20,202</td><td>15,675</td><td>−4,527</td><td>77.6%</td></tr>
+</tbody></table></div></div></details>
+</section></div>
+<section class="wrap block" id="review">
+<div class="over">Forward test &nbsp; / &nbsp; Fall 2026</div>
+<h2>Which five would I review next?</h2>
+<div class="columns"><div><p>I’d start with the five largest remaining cost estimates. I recorded that list and two alternatives before the next report. The test measures how much of the next change in estimated costs each list captures, adding increases and decreases at their absolute values.</p>
+<p>In 42 historical comparisons the remaining-cost rule captured $15.351 billion out of $25.197 billion. It captured nothing in 31 of the 41 comparisons with a revision. A few large changes dominate the dollar result.</p><p><strong>The forward result is still open.</strong> A missing row will be recorded separately.</p>
+<div class="links"><a href="data/watchlist.csv">All three lists</a><a href="https://github.com/JaysonHoran/bc-capital-ledger/tree/main/forecast">Scoring rules and code</a></div></div>
+<div class="live"><label>Choose five by<select id="rule"><option>Remaining cost</option><option>Anticipated total cost</option><option>Last absolute change</option></select></label>
+<table><caption id="rankcap"></caption><tbody id="five"></tbody></table><p class="minor" id="past"></p></div></div></section>
+<div class="tinted"><section class="wrap block" id="data">
+<div class="over">Data &amp; methods &nbsp; / &nbsp; Edition 1.0</div>
+<h2>Reproduce the ledger</h2>
+<p>I compiled 11 annual budgets, a September budget update, 11 year-end reviews and 21 interim reports. The ledger orders them by cost cutoff. Publication can follow months later. All figures are in nominal Canadian dollars.</p>
+<div class="downloads"><a href="Capital-Ledger.pdf"><strong>Research paper</strong>PDF ↗</a><a href="Brief.pdf"><strong>One-page brief</strong>PDF ↗</a><a href="data/observations.csv" download><strong>5,242 rows</strong>CSV ↓</a><a href="data/ledger.sqlite" download><strong>Database</strong>SQLite ↓</a></div>
+<div class="links"><a href="https://github.com/JaysonHoran/bc-capital-ledger/blob/main/Data.md">Data guide</a><a href="data/reports.csv">Source register</a><a href="data/revisions.csv">Every cost revision</a><a href="data/decisions.csv">Name changes</a><a href="exceptions.csv">Exceptions</a><a href="data/bridges.csv">43 reconciliations</a><a href="data/backtest.csv">Historical results</a><a href="https://github.com/JaysonHoran/bc-capital-ledger">Code and methods ↗</a><a href="https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.0.0">Archived edition ↗</a></div>
+<details class="live"><summary>Open any of the 44 original reports</summary>
+<div class="scroll limited" tabindex="0" role="region" aria-label="Source register"><table><caption>Dates refer to the publication and the cost-to-date column respectively.</caption><thead><tr><th>Report</th><th>Published</th><th>Cost cutoff</th><th>Total ($M)</th></tr></thead><tbody id="register"></tbody></table></div></details>
+</section></div>
+</main>
+<footer class="wrap row"><span>Independent research by <a href="https://jaysonhoran.github.io/">Jayson M.S. Horan</a></span><a href="#top">Back to top ↑</a></footer>
+<script src="data/series.js"></script>
+<script src="app.js"></script>
+</body></html>

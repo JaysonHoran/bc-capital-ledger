@@ -1,0 +1,9 @@
+# Editions and corrections
+
+## [Version 1.0.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.0.0) · December 2026
+
+First release. The research comparison ends at Budget 2026. Separate results include the 2026 year-end review, the first quarterly report and the Fall Update. The forward test starts from that update.
+
+There are no published corrections to this edition. The [exceptions register](exceptions.csv) describes what appears in the source tables, including repeated differences. It is separate from corrections to my work.
+
+To flag a problem, [open an issue](https://github.com/JaysonHoran/bc-capital-ledger/issues) with the report, PDF page, project label and the amount or match in question. Include the earlier and later pages for a proposed match. A correction should record the old and new values and the effect on the results. The first edition and its original watchlists remain available under the release tag.

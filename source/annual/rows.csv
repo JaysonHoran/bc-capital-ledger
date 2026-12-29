@@ -1,0 +1,1441 @@
+report,page,sector,kind,name,finish,spent,remaining,total,internal,p3,federal,other
+B2016,42,Schools,project,Oak Bay Secondary,2015,50,2,52,50,0,0,2
+B2016,42,Schools,project,Belmont Secondary,2015,52,4,56,30,0,0,26
+B2016,42,Schools,project,Centennial Secondary,2016,32,29,61,61,0,0,0
+B2016,42,Schools,project,Kitsilano Secondary,2017,35,30,65,61,0,0,4
+B2016,42,Schools,project,Clayton North Secondary,2017,2,53,55,45,0,0,10
+B2016,42,Schools,project,Seismic mitigation program,2023,68,1232,1300,1300,0,0,0
+B2016,42,Schools,subtotal,Total school districts,,239,1350,1589,1547,0,0,42
+B2016,42,Post-secondary,project,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – Direct procurement,2017,17,46,63,42,0,0,21
+B2016,42,Post-secondary,project,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – P3 contract,2017,7,53,60,0,60,0,0
+B2016,42,Post-secondary,subtotal,Total post secondary institutions,,24,99,123,42,60,0,21
+B2016,42,Health,project,Northern Cancer Control Strategy – Direct procurement,2014,29,1,30,27,0,0,3
+B2016,42,Health,project,Northern Cancer Control Strategy – P3 contract,2012,71,0,71,54,17,0,0
+B2016,42,Health,project,Lions Gate Hospital (Mental Health) Redevelopment,2014,47,15,62,38,0,0,24
+B2016,42,Health,project,Lakes District Hospital,2015,49,6,55,46,0,0,9
+B2016,42,Health,project,Queen Charlotte/Haida Gwaii Hospital,2016,28,22,50,31,0,0,19
+B2016,42,Health,project,Surrey Emergency/Critical Care Tower – Direct procurement,2016,141,53,194,174,0,0,20
+B2016,42,Health,project,Surrey Emergency/Critical Care Tower – P3 contract,2014,318,0,318,139,179,0,0
+B2016,42,Health,project,Royal Inland Hospital,2016,25,55,80,47,0,0,33
+B2016,42,Health,project,North Island Hospitals – Direct procurement,2017,21,105,126,73,0,0,53
+B2016,42,Health,project,North Island Hospitals – P3 contract,2017,267,213,480,60,232,0,188
+B2016,42,Health,project,Interior Heart and Surgical Centre – Direct procurement,2017,124,124,248,213,0,0,35
+B2016,42,Health,project,Interior Heart and Surgical Centre – P3 contract,2015,130,3,133,4,79,0,50
+B2016,42,Health,project,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,2017,25,57,82,57,0,0,25
+B2016,42,Health,project,Children's and Women's Hospital – Direct procurement,2019,81,228,309,177,0,0,132
+B2016,42,Health,project,Children's and Women's Hospital – P3 contract,2017,147,222,369,168,187,0,14
+B2016,42,Health,project,Penticton Regional Hospital – Patient Care Tower,2019,3,322,325,168,0,0,157
+B2016,42,Health,project,Royal Columbian Hospital,2019,0,259,259,250,0,0,9
+B2016,42,Health,project,Centre for Mental Health and Addictions,2019,0,101,101,101,0,0,0
+B2016,42,Health,project,Clinical and systems transformation,2023,140,340,480,480,0,0,0
+B2016,42,Health,subtotal,Total health facilities,,1646,2126,3772,2307,694,0,771
+B2016,42,Transportation,project,Highway 1 – Monte Creek to Pritchard,2016,61,8,69,52,0,17,0
+B2016,42,Transportation,project,Evergreen Line Rapid Transit – Direct procurement,2017,310,221,531,316,0,74,141
+B2016,42,Transportation,project,Evergreen Line Rapid Transit – P3 contract,2017,823,77,900,0,270,350,280
+B2016,42,Transportation,project,Highway 97 widening from Highway 33 to Edwards Road,2017,13,47,60,42,0,18,0
+B2016,42,Transportation,project,Highway 1 widening and 216th Street Interchange,2018,4,55,59,23,0,22,14
+B2016,42,Transportation,project,Highway 1 – Admirals Road/McKenzie Avenue Interchange,2019,2,83,85,52,0,33,0
+B2016,42,Transportation,subtotal,Total transportation,,1213,491,1704,485,270,514,435
+B2016,43,Other taxpayer-supported,project,Single Room Occupancy Hotel renewal initiative – Direct procurement,2016,15,10,25,23,0,2,0
+B2016,43,Other taxpayer-supported,project,Single Room Occupancy Hotel renewal initiative – P3 contract,2016,105,13,118,0,91,27,0
+B2016,43,Other taxpayer-supported,project,Okanagan Correctional Centre – Direct procurement,2016,64,27,91,91,0,0,0
+B2016,43,Other taxpayer-supported,project,Okanagan Correctional Centre – P3 contract,2016,83,46,129,8,121,0,0
+B2016,43,Other taxpayer-supported,project,Natural Resource Permitting Project,2018,31,26,57,57,0,0,0
+B2016,43,Other taxpayer-supported,project,Maples Adolescent Treatment Centre and Provincial Assessment Centre,2019,0,75,75,75,0,0,0
+B2016,43,Other taxpayer-supported,subtotal,Total other,,298,197,495,254,212,29,0
+B2016,43,Total,aggregate,Total taxpayer-supported,,3420,4263,7683,4635,1236,543,1269
+B2016,43,Self-supported transportation,project,Port Mann Bridge / Highway 1,2017,3296,23,3319,3319,0,0,0
+B2016,43,Power,project,BC Hydro – Mica SF6 gas insulated switchgear replacement,2014,179,12,191,191,0,0,0
+B2016,43,Power,project,BC Hydro – Northwest transmission line,2014,690,26,716,329,0,130,257
+B2016,43,Power,project,BC Hydro – Iskut extension project,2014,167,2,169,110,0,0,59
+B2016,43,Power,project,BC Hydro – Merritt area transmission,2015,55,10,65,65,0,0,0
+B2016,43,Power,project,BC Hydro – Smart metering and infrastructure program,2015,762,18,780,780,0,0,0
+B2016,43,Power,project,BC Hydro – Interior to Lower Mainland transmission line,2015,699,44,743,743,0,0,0
+B2016,43,Power,project,BC Hydro – GM Shrum units 1 to 5 turbine replacement,2015,167,18,185,185,0,0,0
+B2016,43,Power,project,BC Hydro – Hugh Keenleyside spillway gate reliability upgrade,2015,106,17,123,123,0,0,0
+B2016,43,Power,project,BC Hydro – Upper Columbia capacity additions at Mica units 5 and 6 project,2015,557,157,714,714,0,0,0
+B2016,43,Power,project,BC Hydro – Long Beach area reinforcement,2015,35,21,56,56,0,0,0
+B2016,43,Power,project,BC Hydro – Dawson Creek/Chetwynd area transmission,2015,280,16,296,296,0,0,0
+B2016,43,Power,project,BC Hydro – Surrey area substation project,2016,72,22,94,94,0,0,0
+B2016,43,Power,project,BC Hydro – Big Bend substation,2017,31,36,67,67,0,0,0
+B2016,43,Power,project,BC Hydro – Ruskin Dam safety and powerhouse upgrade,2017,390,358,748,748,0,0,0
+B2016,43,Power,project,BC Hydro – Horne Payne Substation project,2018,3,90,93,93,0,0,0
+B2016,43,Power,project,BC Hydro – John Hart generating station replacement,2019,403,690,1093,1093,0,0,0
+B2016,43,Power,project,BC Hydro – Cheakamus Unit 1 and Unit 2 generator replacement,2019,5,69,74,74,0,0,0
+B2016,43,Power,project,BC Hydro – Fort St. John and Taylor Electrical Supply,2019,0,53,53,53,0,0,0
+B2016,43,Power,project,BC Hydro – G.M. Shrum G1-G10 Control System upgrade,2021,7,53,60,60,0,0,0
+B2016,43,Power,project,BC Hydro – Site C clean energy project,2024,694,8081,8775,8775,0,0,0
+B2016,43,Power,project,Columbia River power projects – Waneta Dam power expansion,2018,322,23,345,345,0,0,0
+B2016,43,Power,subtotal,Total power generation and transmission,,5624,9816,15440,14994,0,130,316
+B2016,44,Other self-supported,project,British Columbia Lottery Corporation – Gaming management system,2015,93,1,94,94,0,0,0
+B2016,44,Other self-supported,project,Insurance Corporation of British Columbia – Business transformation program,2016,269,49,318,318,0,0,0
+B2016,44,Other self-supported,subtotal,Total other,,362,50,412,412,0,0,0
+B2016,44,Total,aggregate,Total self-supported,,9282,9889,19171,18725,0,130,316
+B2016,44,Total,aggregate,Total $50 million projects,,12702,14152,26854,23360,1236,673,1585
+B2017,45,Schools,project,Oak Bay Secondary,2015,50,2,52,50,0,0,2
+B2017,45,Schools,project,Centennial Secondary,2017,45,16,61,61,0,0,0
+B2017,45,Schools,project,Kitsilano Secondary,2017,47,18,65,61,0,0,4
+B2017,45,Schools,project,Salish Secondary,2017,27,28,55,45,0,0,10
+B2017,45,Schools,project,Grandview Heights Secondary,2020,1,60,61,47,0,0,14
+B2017,45,Schools,project,New Westminster Secondary,2020,0,107,107,107,0,0,0
+B2017,45,Schools,project,Willoughby Slope Secondary,2019,0,55,55,35,0,0,20
+B2017,45,Schools,project,Seismic mitigation program,2030,143,1157,1300,1300,0,0,0
+B2017,45,Schools,subtotal,Total school districts,,313,1443,1756,1706,0,0,50
+B2017,45,Post-secondary,project,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – Direct procurement,2017,9,10,19,15,0,0,4
+B2017,45,Post-secondary,project,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – P3 contract,2017,82,22,104,27,60,0,17
+B2017,45,Post-secondary,project,University of British Columbia – Undergraduate Life Science Teaching Laboratories Redevelopment,2018,12,68,80,12,0,32,36
+B2017,45,Post-secondary,project,Simon Fraser University – Energy Systems Engineering Building,2019,5,121,126,45,0,45,36
+B2017,45,Post-secondary,subtotal,Total post secondary institutions,,108,221,329,99,60,77,93
+B2017,45,Health,project,Lions Gate Hospital (Mental Health) Redevelopment,2014,47,15,62,38,0,0,24
+B2017,45,Health,project,Lakes District Hospital,2015,51,4,55,46,0,0,9
+B2017,45,Health,project,Queen Charlotte/Haida Gwaii Hospital,2016,44,6,50,31,0,0,19
+B2017,45,Health,project,Surrey Emergency/Critical Care Tower – Direct procurement,2018,148,46,194,174,0,0,20
+B2017,45,Health,project,Surrey Emergency/Critical Care Tower – P3 contract,2014,318,0,318,139,179,0,0
+B2017,45,Health,project,Royal Inland Hospital Clinical Services Building,2016,53,27,80,47,0,0,33
+B2017,45,Health,project,Royal Inland Hospital Patient Care Tower,2024,0,417,417,202,0,0,215
+B2017,45,Health,project,Vancouver General Hospital - Jim Pattison Pavilion Operating Rooms,2021,0,102,102,35,0,0,67
+B2017,45,Health,project,North Island Hospitals – Direct procurement,2017,36,90,126,73,0,0,53
+B2017,45,Health,project,North Island Hospitals – P3 contract,2017,441,39,480,60,232,0,188
+B2017,45,Health,project,Interior Heart and Surgical Centre – Direct procurement,2018,140,108,248,213,0,0,35
+B2017,45,Health,project,Interior Heart and Surgical Centre – P3 contract,2015,133,0,133,4,79,0,50
+B2017,45,Health,project,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,2017,51,31,82,57,0,0,25
+B2017,45,Health,project,Children's and Women's Hospital – Direct procurement,2019,111,198,309,177,0,0,132
+B2017,45,Health,project,Children's and Women's Hospital – P3 contract,2017,310,59,369,168,187,0,14
+B2017,45,Health,project,Penticton Regional Hospital – Patient Care Tower – Direct procurement,2021,4,76,80,22,0,0,58
+B2017,45,Health,project,Penticton Regional Hospital – Patient Care Tower – P3 contract,2019,39,193,232,0,139,0,93
+B2017,45,Health,project,Royal Columbian Hospital,2019,7,252,259,250,0,0,9
+B2017,45,Health,project,Centre for Mental Health and Addictions,2019,1,100,101,101,0,0,0
+B2017,45,Health,project,Clinical and systems transformation,2023,180,300,480,480,0,0,0
+B2017,45,Health,project,iHealth Project – Vancouver Island Health Authority,2017,69,31,100,0,0,0,100
+B2017,45,Health,subtotal,Total health facilities,,2183,2094,4277,2317,816,0,1144
+B2017,46,Transportation,project,Evergreen Line Rapid Transit – Direct procurement,2016,425,6,431,216,0,74,141
+B2017,46,Transportation,project,Evergreen Line Rapid Transit – P3 contract,2016,922,0,922,0,292,350,280
+B2017,46,Transportation,project,Highway 97 widening from Highway 33 to Edwards Road,2017,34,26,60,42,0,18,0
+B2017,46,Transportation,project,Highway 1 widening and 216th Street Interchange,2019,6,53,59,23,0,22,14
+B2017,46,Transportation,project,Highway 91 Alex Fraser Bridge Capacity Improvements,2018,1,69,70,36,0,34,0
+B2017,46,Transportation,project,Highway 1 – Admirals Road/McKenzie Avenue Interchange,2019,19,66,85,52,0,33,0
+B2017,46,Transportation,project,Highway 99 10-Mile Slide,2018,2,58,60,60,0,0,0
+B2017,46,Transportation,project,Highway 1 Lower Lynn Corridor Improvements,2021,15,183,198,77,0,66,55
+B2017,46,Transportation,project,Salmon Arm West,2022,19,144,163,115,0,48,0
+B2017,46,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,11,439,450,235,0,215,0
+B2017,46,Transportation,subtotal,Total transportation,,1454,1044,2498,856,292,860,490
+B2017,46,Other taxpayer-supported,project,Single Room Occupancy Hotel renewal initiative – Direct procurement,2017,26,2,28,26,0,2,0
+B2017,46,Other taxpayer-supported,project,Single Room Occupancy Hotel renewal initiative – P3 contract,2017,119,0,119,1,91,27,0
+B2017,46,Other taxpayer-supported,project,Okanagan Correctional Centre – Direct procurement,2016,91,3,94,94,0,0,0
+B2017,46,Other taxpayer-supported,project,Okanagan Correctional Centre – P3 contract,2016,119,4,123,2,121,0,0
+B2017,46,Other taxpayer-supported,project,Abbotsford courthouse,2020,1,156,157,151,0,0,6
+B2017,46,Other taxpayer-supported,project,Natural Resource Permitting Project,2018,49,29,78,78,0,0,0
+B2017,46,Other taxpayer-supported,project,Maples Adolescent Treatment Centre and Provincial Assessment Centre,2019,5,70,75,75,0,0,0
+B2017,46,Other taxpayer-supported,subtotal,Total other,,410,264,674,427,212,29,6
+B2017,46,Total,aggregate,Total taxpayer-supported,,4468,5065,9533,5404,1380,966,1783
+B2017,46,Self-supported transportation,project,Port Mann Bridge / Highway 1,2017,3302,17,3319,3319,0,0,0
+B2017,46,Self-supported transportation,project,George Massey Tunnel Replacement,2024,16,3484,3500,3500,0,0,0
+B2017,46,Self-supported transportation,subtotal,Total transportation,,3318,3501,6819,6819,0,0,0
+B2017,47,Power,project,BC Hydro – Mica SF6 gas insulated switchgear replacement,2014,186,5,191,191,0,0,0
+B2017,47,Power,project,BC Hydro – Northwest transmission line,2014,694,10,704,317,0,130,257
+B2017,47,Power,project,BC Hydro – Iskut extension project,2014,168,1,169,110,0,0,59
+B2017,47,Power,project,BC Hydro – Merritt area transmission,2015,58,2,60,60,0,0,0
+B2017,47,Power,project,BC Hydro – Smart metering and infrastructure program,2015,779,1,780,780,0,0,0
+B2017,47,Power,project,BC Hydro – Interior to Lower Mainland Transmission Line,2015,714,29,743,743,0,0,0
+B2017,47,Power,project,BC Hydro – G.M. Shrum units 1 to 5 turbine replacement,2015,175,10,185,185,0,0,0
+B2017,47,Power,project,BC Hydro – Hugh Keenleyside spillway gate reliability upgrade,2015,111,4,115,115,0,0,0
+B2017,47,Power,project,BC Hydro – Upper Columbia capacity additions at Mica units 5 and 6 project,2015,586,19,605,605,0,0,0
+B2017,47,Power,project,BC Hydro – Long Beach area reinforcement,2015,37,1,38,38,0,0,0
+B2017,47,Power,project,BC Hydro – Dawson Creek/Chetwynd area transmission,2015,287,9,296,296,0,0,0
+B2017,47,Power,project,BC Hydro – Surrey area substation project,2016,79,15,94,94,0,0,0
+B2017,47,Power,project,BC Hydro – Big Bend substation,2017,61,11,72,72,0,0,0
+B2017,47,Power,project,BC Hydro – Ruskin Dam safety and powerhouse upgrade,2017,506,242,748,748,0,0,0
+B2017,47,Power,project,BC Hydro – Horne Payne substation upgrade project,2018,17,76,93,93,0,0,0
+B2017,47,Power,project,BC Hydro – John Hart generating station replacement,2019,615,478,1093,1093,0,0,0
+B2017,47,Power,project,BC Hydro – Cheakamus unit 1 and 2 generator replacement,2019,13,61,74,74,0,0,0
+B2017,47,Power,project,BC Hydro – Fort St. John and Taylor Electric Supply,2019,0,53,53,53,0,0,0
+B2017,47,Power,project,BC Hydro – W.A.C. Bennett Dam riprap upgrade project,2019,33,137,170,170,0,0,0
+B2017,47,Power,project,BC Hydro – South Fraser Transmission Relocation project,2019,5,71,76,76,0,0,0
+B2017,47,Power,project,BC Hydro – G.M. Shrum Units G1-G10 control system upgrade,2021,12,48,60,60,0,0,0
+B2017,47,Power,project,BC Hydro – Site C clean energy project,2024,1453,7322,8775,8775,0,0,0
+B2017,47,Power,project,Columbia River power projects – Waneta Dam power expansion,2018,329,16,345,345,0,0,0
+B2017,47,Power,subtotal,Total power generation and transmission,,6918,8621,15539,15093,0,130,316
+B2017,47,Other self-supported,project,Insurance Corporation of British Columbia – Business transformation program,2016,301,0,301,301,0,0,0
+B2017,47,Other self-supported,project,Liquor Distribution Branch Warehouse,2019,0,57,57,57,0,0,0
+B2017,47,Other self-supported,subtotal,Total other,,301,57,358,358,0,0,0
+B2017,47,Total,aggregate,Total self-supported,,10537,12179,22716,22270,0,130,316
+B2017,47,Total,aggregate,Total $50 million projects,,15005,17244,32249,27674,1380,1096,2099
+U2017,45,Schools,project,Centennial Secondary,2017,46,15,61,61,0,0,0
+U2017,45,Schools,project,Kitsilano Secondary,2017,58,7,65,61,0,0,4
+U2017,45,Schools,project,Salish Secondary,2017,32,23,55,45,0,0,10
+U2017,45,Schools,project,Grandview Heights Secondary,2020,1,60,61,46,0,0,15
+U2017,45,Schools,project,New Westminster Secondary,2021,3,104,107,107,0,0,0
+U2017,45,Schools,project,Willoughby Slope Secondary,2019,0,55,55,35,0,0,20
+U2017,45,Schools,project,Seismic mitigation program,2030,178,1122,1300,1300,0,0,0
+U2017,45,Schools,subtotal,Total school districts,,318,1386,1704,1655,0,0,49
+U2017,45,Post-secondary,project,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – Direct procurement,2017,10,9,19,15,0,0,4
+U2017,45,Post-secondary,project,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – P3 contract,2017,102,2,104,27,60,0,17
+U2017,45,Post-secondary,project,University of British Columbia – Undergraduate Life Science Teaching Laboratories Redevelopment,2018,24,56,80,12,0,32,36
+U2017,45,Post-secondary,project,Simon Fraser University – Energy Systems Engineering Building,2019,31,95,126,45,0,45,36
+U2017,45,Post-secondary,project,British Columbia Institute of Technology Health Sciences Centre for Advanced Simulation,2020,0,78,78,66,0,0,12
+U2017,45,Post-secondary,subtotal,Total post secondary institutions,,167,240,407,165,60,77,105
+U2017,45,Health,project,Queen Charlotte/Haida Gwaii Hospital,2016,48,2,50,31,0,0,19
+U2017,45,Health,project,Surrey Emergency/Critical Care Tower – Direct procurement,2018,156,38,194,174,0,0,20
+U2017,45,Health,project,Surrey Emergency/Critical Care Tower – P3 contract,2014,318,0,318,139,179,0,0
+U2017,45,Health,project,Royal Inland Hospital Clinical Services Building,2016,60,3,63,38,0,0,25
+U2017,45,Health,project,Royal Inland Hospital Patient Care Tower,2024,0,417,417,202,0,0,215
+U2017,45,Health,project,Vancouver General Hospital - Jim Pattison Pavilion Operating Rooms,2021,2,100,102,35,0,0,67
+U2017,45,Health,project,North Island Hospitals – Direct procurement,2017,52,74,126,73,0,0,53
+U2017,45,Health,project,North Island Hospitals – P3 contract,2017,475,5,480,60,232,0,188
+U2017,45,Health,project,Interior Heart and Surgical Centre – Direct procurement,2018,152,96,248,213,0,0,35
+U2017,45,Health,project,Interior Heart and Surgical Centre – P3 contract,2015,133,0,133,4,79,0,50
+U2017,45,Health,project,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,2017,71,11,82,57,0,0,25
+U2017,45,Health,project,Children's and Women's Hospital – Direct procurement,2019,163,144,307,177,0,0,130
+U2017,45,Health,project,Children's and Women's Hospital – P3 contract,2017,359,10,369,168,187,0,14
+U2017,45,Health,project,Penticton Regional Hospital – Patient Care Tower – Direct procurement,2021,9,71,80,22,0,0,58
+U2017,45,Health,project,Penticton Regional Hospital – Patient Care Tower – P3 contract,2019,75,157,232,0,139,0,93
+U2017,45,Health,project,Royal Columbian Hospital – Phase 1,2019,26,233,259,250,0,0,9
+U2017,45,Health,project,Royal Columbian Hospital – Phases 2 & 3,2026,0,1100,1100,1037,0,0,63
+U2017,45,Health,project,Peace Arch Hospital Renewal,2021,1,67,68,8,0,0,60
+U2017,45,Health,project,Centre for Mental Health and Addictions,2019,2,99,101,101,0,0,0
+U2017,45,Health,project,Clinical and systems transformation,2023,207,273,480,480,0,0,0
+U2017,45,Health,project,iHealth Project – Vancouver Island Health Authority,2020,72,28,100,0,0,0,100
+U2017,45,Health,subtotal,Total health facilities,,2381,2928,5309,3269,816,0,1224
+U2017,46,Transportation,project,Evergreen Line Rapid Transit – Direct procurement,2016,426,4,430,215,0,74,141
+U2017,46,Transportation,project,Evergreen Line Rapid Transit – P3 contract,2016,922,0,922,0,292,350,280
+U2017,46,Transportation,project,Port Mann Bridge / Highway 1,2017,3318,1,3319,3319,0,0,0
+U2017,46,Transportation,project,Highway 97 widening from Highway 33 to Edwards Road,2017,42,18,60,42,0,18,0
+U2017,46,Transportation,project,Highway 99 10-Mile Slide,2018,4,56,60,60,0,0,0
+U2017,46,Transportation,project,Highway 91 Alex Fraser Bridge Capacity Improvements,2018,2,68,70,36,0,34,0
+U2017,46,Transportation,project,Highway 1 – Admirals Road/McKenzie Avenue Interchange,2019,36,49,85,52,0,33,0
+U2017,46,Transportation,project,Highway 1 widening and 216th Street Interchange,2019,11,48,59,23,0,22,14
+U2017,46,Transportation,project,Highway 7 Corridor Improvements,2019,2,68,70,48,0,22,0
+U2017,46,Transportation,project,Highway 1 Lower Lynn Corridor Improvements,2021,25,173,198,77,0,66,55
+U2017,46,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor Improvements,2022,0,245,245,80,0,82,83
+U2017,46,Transportation,project,Highway 1 Salmon Arm West,2022,24,139,163,115,0,48,0
+U2017,46,Transportation,project,Highway 1 Hoffmans Bluff to Jade Mountain,2022,10,189,199,144,0,55,0
+U2017,46,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,11,439,450,235,0,215,0
+U2017,46,Transportation,subtotal,Total transportation,,4833,1497,6330,4446,292,1019,573
+U2017,46,Other taxpayer-supported,project,Single Room Occupancy Hotel renewal initiative – Direct procurement,2017,29,0,29,22,0,2,5
+U2017,46,Other taxpayer-supported,project,Single Room Occupancy Hotel renewal initiative – P3 contract,2017,123,0,123,0,96,27,0
+U2017,46,Other taxpayer-supported,project,Abbotsford courthouse,2020,2,155,157,151,0,0,6
+U2017,46,Other taxpayer-supported,project,Natural Resource Permitting Project,2018,61,17,78,78,0,0,0
+U2017,46,Other taxpayer-supported,project,Maples Adolescent Treatment Centre and Provincial Assessment Centre,2019,11,64,75,75,0,0,0
+U2017,46,Other taxpayer-supported,subtotal,Total other,,226,236,462,326,96,29,11
+U2017,46,Total,aggregate,Total taxpayer-supported,,7925,6287,14212,9861,1264,1125,1962
+U2017,47,Power,project,BC Hydro – Mica SF6 gas insulated switchgear replacement,2014,187,4,191,191,0,0,0
+U2017,47,Power,project,BC Hydro – Northwest transmission line,2014,695,9,704,317,0,130,257
+U2017,47,Power,project,BC Hydro – Iskut extension project,2014,169,0,169,110,0,0,59
+U2017,47,Power,project,BC Hydro – Merritt area transmission,2015,58,2,60,60,0,0,0
+U2017,47,Power,project,BC Hydro – Smart metering and infrastructure program,2015,779,1,780,780,0,0,0
+U2017,47,Power,project,BC Hydro – Interior to Lower Mainland Transmission Line,2015,717,26,743,743,0,0,0
+U2017,47,Power,project,BC Hydro – G.M. Shrum units 1 to 5 turbine replacement,2015,176,9,185,185,0,0,0
+U2017,47,Power,project,BC Hydro – Hugh Keenleyside spillway gate reliability upgrade,2015,111,4,115,115,0,0,0
+U2017,47,Power,project,BC Hydro – Upper Columbia capacity additions at Mica units 5 and 6 project,2015,593,12,605,605,0,0,0
+U2017,47,Power,project,BC Hydro – Long Beach area reinforcement,2015,37,1,38,38,0,0,0
+U2017,47,Power,project,BC Hydro – Dawson Creek/Chetwynd area transmission,2015,292,4,296,296,0,0,0
+U2017,47,Power,project,BC Hydro – Surrey area substation project,2016,79,15,94,94,0,0,0
+U2017,47,Power,project,BC Hydro – Big Bend substation,2017,65,7,72,72,0,0,0
+U2017,47,Power,project,BC Hydro – Ruskin Dam safety and powerhouse upgrade,2018,549,199,748,748,0,0,0
+U2017,47,Power,project,BC Hydro – Horne Payne substation upgrade project,2018,35,58,93,93,0,0,0
+U2017,47,Power,project,BC Hydro – John Hart generating station replacement,2019,743,350,1093,1093,0,0,0
+U2017,47,Power,project,BC Hydro – Cheakamus unit 1 and 2 generator replacement,2019,18,56,74,74,0,0,0
+U2017,47,Power,project,BC Hydro – Fort St. John and Taylor Electric Supply,2019,2,51,53,53,0,0,0
+U2017,47,Power,project,BC Hydro – W.A.C. Bennett Dam riprap upgrade project,2019,76,94,170,170,0,0,0
+U2017,47,Power,project,BC Hydro – South Fraser transmission relocation project,2019,17,59,76,76,0,0,0
+U2017,47,Power,project,BC Hydro – Bridge River 2 units 5 and 6 upgrade project,2019,11,75,86,86,0,0,0
+U2017,47,Power,project,BC Hydro – G.M. Shrum G1-G10 control system upgrade,2021,15,45,60,60,0,0,0
+U2017,47,Power,project,BC Hydro – UBC load increase stage 2 project,2021,3,52,55,55,0,0,0
+U2017,47,Power,project,BC Hydro – Mica replace units 1-4 transformers project,2022,0,82,82,82,0,0,0
+U2017,47,Power,project,BC Hydro – Site C clean energy project,2024,1800,6975,8775,8775,0,0,0
+U2017,47,Power,project,Columbia River power projects – Waneta Dam power expansion,2018,329,16,345,345,0,0,0
+U2017,47,Power,subtotal,Total power generation and transmission,,7556,8206,15762,15316,0,130,316
+U2017,47,Other self-supported,project,Liquor Distribution Branch Warehouse,2019,1,56,57,57,0,0,0
+U2017,47,Other self-supported,subtotal,Total other,,1,56,57,57,0,0,0
+U2017,47,Total,aggregate,Total self-supported,,7557,8262,15819,15373,0,130,316
+U2017,47,Total,aggregate,Total $50 million projects,,15482,14549,30031,25234,1264,1255,2278
+B2018,52,Schools,project,Centennial Secondary,2018,47,14,61,61,0,0,0
+B2018,52,Schools,project,Kitsilano Secondary,2018,58,7,65,61,0,0,4
+B2018,52,Schools,project,Salish Secondary,2018,42,13,55,45,0,0,10
+B2018,52,Schools,project,Grandview Heights Secondary,2020,1,60,61,46,0,0,15
+B2018,52,Schools,project,New Westminster Secondary,2021,5,102,107,107,0,0,0
+B2018,52,Schools,project,Willoughby Slope Secondary,2019,6,49,55,35,0,0,20
+B2018,52,Schools,project,Handsworth Secondary,2021,0,62,62,62,0,0,0
+B2018,52,Schools,project,Seismic mitigation program,2030,225,1075,1300,1300,0,0,0
+B2018,52,Schools,subtotal,Total school districts,,384,1382,1766,1717,0,0,49
+B2018,52,Post-secondary,project,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – Direct procurement,2017,15,4,19,15,0,0,4
+B2018,52,Post-secondary,project,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – P3 contract,2017,104,0,104,27,60,0,17
+B2018,52,Post-secondary,project,University of British Columbia – Undergraduate Life Science Teaching Laboratories Redevelopment,2018,31,49,80,12,0,32,36
+B2018,52,Post-secondary,project,Simon Fraser University – Energy Systems Engineering Building,2019,50,76,126,45,0,45,36
+B2018,52,Post-secondary,project,British Columbia Institute of Technology – Health Sciences Centre for Advanced Simulation,2020,0,78,78,66,0,0,12
+B2018,52,Post-secondary,subtotal,Total post secondary institutions,,200,207,407,165,60,77,105
+B2018,52,Health,project,Queen Charlotte/Haida Gwaii Hospital,2016,48,2,50,31,0,0,19
+B2018,52,Health,project,Surrey Emergency/Critical Care Tower – Direct procurement,2018,160,34,194,174,0,0,20
+B2018,52,Health,project,Surrey Emergency/Critical Care Tower – P3 contract,2014,318,0,318,139,179,0,0
+B2018,52,Health,project,Royal Inland Hospital Clinical Services Building,2016,60,3,63,38,0,0,25
+B2018,52,Health,project,Royal Inland Hospital Patient Care Tower,2024,1,416,417,202,0,0,215
+B2018,52,Health,project,Vancouver General Hospital - Jim Pattison Pavilion Operating Rooms,2021,2,100,102,35,0,0,67
+B2018,52,Health,project,North Island Hospitals – Direct procurement,2017,76,50,126,73,0,0,53
+B2018,52,Health,project,North Island Hospitals – P3 contract,2017,475,5,480,60,232,0,188
+B2018,52,Health,project,Interior Heart and Surgical Centre – Direct procurement,2018,157,91,248,213,0,0,35
+B2018,52,Health,project,Interior Heart and Surgical Centre – P3 contract,2015,133,0,133,4,79,0,50
+B2018,52,Health,project,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,2017,71,11,82,57,0,0,25
+B2018,52,Health,project,Children's and Women's Hospital – Direct procurement,2019,199,108,307,177,0,0,130
+B2018,52,Health,project,Children's and Women's Hospital – P3 contract,2017,366,3,369,168,187,0,14
+B2018,52,Health,project,Penticton Regional Hospital – Patient Care Tower – Direct procurement,2021,29,51,80,22,0,0,58
+B2018,52,Health,project,Penticton Regional Hospital – Patient Care Tower – P3 contract,2019,103,129,232,0,139,0,93
+B2018,52,Health,project,Royal Columbian Hospital – Phase 1,2019,59,200,259,250,0,0,9
+B2018,52,Health,project,Royal Columbian Hospital – Phases 2 & 3,2026,1,1099,1100,1037,0,0,63
+B2018,52,Health,project,Peace Arch Hospital Renewal,2021,1,67,68,8,0,0,60
+B2018,52,Health,project,Centre for Mental Health and Addictions,2019,9,92,101,101,0,0,0
+B2018,52,Health,project,Clinical and systems transformation,2023,233,247,480,480,0,0,0
+B2018,52,Health,project,iHealth Project – Vancouver Island Health Authority,2020,85,15,100,0,0,0,100
+B2018,52,Health,subtotal,Total health facilities,,2586,2723,5309,3269,816,0,1224
+B2018,53,Transportation,project,Evergreen Line Rapid Transit – Direct procurement,2016,427,3,430,215,0,74,141
+B2018,53,Transportation,project,Evergreen Line Rapid Transit – P3 contract,2016,922,0,922,0,292,350,280
+B2018,53,Transportation,project,Highway 97 widening from Highway 33 to Edwards Road,2018,58,9,67,49,0,18,0
+B2018,53,Transportation,project,Highway 91 Alex Fraser Bridge Capacity Improvements,2018,9,61,70,36,0,34,0
+B2018,53,Transportation,project,Highway 1 – Admirals Road/McKenzie Avenue Interchange,2019,47,38,85,52,0,33,0
+B2018,53,Transportation,project,Highway 1 widening and 216th Street Interchange,2019,18,41,59,23,0,22,14
+B2018,53,Transportation,project,Highway 7 Corridor Improvements,2019,8,62,70,48,0,22,0
+B2018,53,Transportation,project,Highway 99 10-Mile Slide,2020,8,52,60,60,0,0,0
+B2018,53,Transportation,project,Highway 1 Lower Lynn Corridor Improvements,2021,61,137,198,77,0,66,55
+B2018,53,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor Improvements,2022,0,245,245,80,0,82,83
+B2018,53,Transportation,project,Highway 1 Hoffmans Bluff to Jade Mountain,2022,12,187,199,144,0,55,0
+B2018,53,Transportation,project,Highway 1 Salmon Arm West,2023,26,137,163,115,0,48,0
+B2018,53,Transportation,project,Pattullo Bridge Replacement,2023,0,1377,1377,1377,0,0,0
+B2018,53,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,11,439,450,235,0,215,0
+B2018,53,Transportation,subtotal,Total transportation,,1607,2788,4395,2511,292,1019,573
+B2018,53,Other taxpayer-supported,project,Abbotsford courthouse,2020,3,154,157,151,0,0,6
+B2018,53,Other taxpayer-supported,project,Natural Resource Permitting Project,2018,69,9,78,78,0,0,0
+B2018,53,Other taxpayer-supported,project,Maples Adolescent Treatment Centre and Provincial Assessment Centre,2019,24,51,75,75,0,0,0
+B2018,53,Other taxpayer-supported,subtotal,Total other,,96,214,310,304,0,0,6
+B2018,53,Total,aggregate,Total taxpayer-supported,,4873,7314,12187,7966,1168,1096,1957
+B2018,54,Power,project,BC Hydro – Mica SF6 gas insulated switchgear replacement,2014,187,4,191,191,0,0,0
+B2018,54,Power,project,BC Hydro – Northwest transmission line,2014,697,7,704,317,0,130,257
+B2018,54,Power,project,BC Hydro – Merritt area transmission,2015,58,2,60,60,0,0,0
+B2018,54,Power,project,BC Hydro – Smart metering and infrastructure program,2015,779,1,780,780,0,0,0
+B2018,54,Power,project,BC Hydro – Interior to Lower Mainland Transmission Line,2015,720,23,743,743,0,0,0
+B2018,54,Power,project,BC Hydro – G.M. Shrum units 1 to 5 turbine replacement,2015,178,7,185,185,0,0,0
+B2018,54,Power,project,BC Hydro – Hugh Keenleyside spillway gate reliability upgrade,2015,112,3,115,115,0,0,0
+B2018,54,Power,project,BC Hydro – Upper Columbia capacity additions at Mica units 5 and 6 project,2015,595,10,605,605,0,0,0
+B2018,54,Power,project,BC Hydro – Long Beach area reinforcement,2015,37,1,38,38,0,0,0
+B2018,54,Power,project,BC Hydro – Dawson Creek/Chetwynd area transmission,2015,292,4,296,296,0,0,0
+B2018,54,Power,project,BC Hydro – Surrey area substation project,2016,80,14,94,94,0,0,0
+B2018,54,Power,project,BC Hydro – Big Bend substation,2017,68,4,72,72,0,0,0
+B2018,54,Power,project,BC Hydro – Ruskin Dam safety and powerhouse upgrade,2018,591,157,748,748,0,0,0
+B2018,54,Power,project,BC Hydro – Horne Payne substation upgrade project,2018,48,45,93,93,0,0,0
+B2018,54,Power,project,BC Hydro – Kamloops substation,2018,37,19,56,56,0,0,0
+B2018,54,Power,project,BC Hydro – John Hart generating station replacement,2019,843,250,1093,1093,0,0,0
+B2018,54,Power,project,BC Hydro – Cheakamus unit 1 and 2 generator replacement,2019,26,48,74,74,0,0,0
+B2018,54,Power,project,BC Hydro – Fort St. John and Taylor Electric Supply,2020,3,50,53,53,0,0,0
+B2018,54,Power,project,BC Hydro – W.A.C. Bennett Dam riprap upgrade project,2019,95,75,170,170,0,0,0
+B2018,54,Power,project,BC Hydro – South Fraser transmission relocation project,TBD,28,48,76,76,0,0,0
+B2018,54,Power,project,BC Hydro – Bridge River 2 units 5 and 6 upgrade project,2019,12,74,86,86,0,0,0
+B2018,54,Power,project,BC Hydro – G.M. Shrum G1-G10 control system upgrade - Phases I - III,2022,20,55,75,75,0,0,0
+B2018,54,Power,project,BC Hydro – UBC load increase stage 2 project,2021,4,51,55,55,0,0,0
+B2018,54,Power,project,BC Hydro – Mica replace units 1-4 transformers project,2022,1,81,82,82,0,0,0
+B2018,54,Power,project,BC Hydro – Site C project,2024,2127,8573,10700,10700,0,0,0
+B2018,54,Power,project,Columbia River power projects – Waneta Dam power expansion,2018,329,6,335,335,0,0,0
+B2018,54,Power,subtotal,Total power generation and transmission,,7967,9612,17579,17192,0,130,257
+B2018,54,Other self-supported,project,Liquor Distribution Branch Warehouse,2018,8,49,57,57,0,0,0
+B2018,54,Other self-supported,subtotal,Total other,,8,49,57,57,0,0,0
+B2018,54,Total,aggregate,Total self-supported,,7975,9661,17636,17249,0,130,257
+B2018,54,Total,aggregate,Total $50 million projects,,12848,16975,29823,25215,1168,1226,2214
+B2019,53,Schools,project,Kitsilano Secondary,2018,62,3,65,61,0,0,4
+B2019,53,Schools,project,Salish Secondary,2018,54,1,55,45,0,0,10
+B2019,53,Schools,project,Centennial Secondary,2019,57,4,61,61,0,0,0
+B2019,53,Schools,project,Willoughby Slope Secondary,2019,32,27,59,38,0,0,21
+B2019,53,Schools,project,Argyle Secondary,2020,4,58,62,50,0,0,12
+B2019,53,Schools,project,Grandview Heights Secondary,2021,3,90,93,71,0,0,22
+B2019,53,Schools,project,Handsworth Secondary,2021,1,61,62,62,0,0,0
+B2019,53,Schools,project,New Westminster Secondary,2021,22,85,107,107,0,0,0
+B2019,53,Schools,project,Burnaby North Secondary,2021,0,79,79,79,0,0,0
+B2019,53,Schools,project,Eric Hamber Secondary,2022,1,78,79,79,0,0,0
+B2019,53,Schools,project,South Side Area Elementary,2022,1,53,54,49,0,0,5
+B2019,53,Schools,project,Seismic mitigation program,2030,318,1226,1544,1544,0,0,0
+B2019,53,Schools,subtotal,Total schools,,555,1765,2320,2246,0,0,74
+B2019,53,Post-secondary,project,University of British Columbia – Undergraduate Life Science Teaching Laboratories Redevelopment,2019,77,11,88,12,0,32,44
+B2019,53,Post-secondary,project,Simon Fraser University – Energy Systems Engineering Building,2019,113,13,126,45,0,45,36
+B2019,53,Post-secondary,project,British Columbia Institute of Technology – Health Sciences Centre for Advanced Simulation,2021,1,77,78,66,0,0,12
+B2019,53,Post-secondary,project,Camosun College – Centre for Health Sciences,2019,38,26,64,40,0,13,11
+B2019,53,Post-secondary,project,University of Victoria – Student Housing,2024,0,201,201,123,0,0,78
+B2019,53,Post-secondary,subtotal,Total post-secondary institutions,,229,328,557,286,0,90,181
+B2019,53,Health,project,Queen Charlotte/Haida Gwaii Hospital,2016,48,2,50,31,0,0,19
+B2019,53,Health,project,Surrey Emergency/Critical Care Tower – Direct procurement,2019,164,30,194,174,0,0,20
+B2019,53,Health,project,Surrey Emergency/Critical Care Tower – P3 contract,2014,318,0,318,139,179,0,0
+B2019,53,Health,project,Royal Inland Hospital Clinical Services Building,2016,60,3,63,38,0,0,25
+B2019,53,Health,project,Royal Inland Hospital Patient Care Tower – Direct procurement,2024,4,125,129,38,0,0,91
+B2019,53,Health,project,Royal Inland Hospital Patient Care Tower – P3 contract,2022,0,288,288,0,164,0,124
+B2019,53,Health,project,Vancouver General Hospital - Jim Pattison Pavilion Operating Rooms,2021,6,96,102,35,0,0,67
+B2019,53,Health,project,North Island Hospitals – Direct procurement,2017,109,17,126,73,0,0,53
+B2019,53,Health,project,North Island Hospitals – P3 contract,2017,480,0,480,60,232,0,188
+B2019,53,Health,project,Interior Heart and Surgical Centre – Direct procurement,2018,171,77,248,213,0,0,35
+B2019,53,Health,project,Interior Heart and Surgical Centre – P3 contract,2015,133,0,133,4,79,0,50
+B2019,53,Health,project,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,2017,73,9,82,57,0,0,25
+B2019,53,Health,project,Children's and Women's Hospital – Direct procurement,2020,219,88,307,177,0,0,130
+B2019,53,Health,project,Children's and Women's Hospital – P3 contract,2018,368,1,369,168,187,0,14
+B2019,53,Health,project,Penticton Regional Hospital – Patient Care Tower – Direct procurement,2021,77,3,80,22,0,0,58
+B2019,53,Health,project,Penticton Regional Hospital – Patient Care Tower – P3 contract,2019,167,65,232,0,139,0,93
+B2019,54,Health,project,Royal Columbian Hospital – Phase 1,2019,117,142,259,250,0,0,9
+B2019,54,Health,project,Royal Columbian Hospital – Phases 2 & 3,2026,8,1092,1100,1037,0,0,63
+B2019,54,Health,project,Peace Arch Hospital Renewal,2021,2,82,84,8,0,0,76
+B2019,54,Health,project,Centre for Mental Health and Addictions,2020,18,83,101,101,0,0,0
+B2019,54,Health,project,Dogwood Complex Residential Care,2021,0,51,51,0,0,0,51
+B2019,54,Health,project,Lions Gate Hospital - New Acute Care Facility,2023,0,166,166,0,0,0,166
+B2019,54,Health,project,St Paul's Hospital,2026,0,1915,1915,990,0,0,925
+B2019,54,Health,project,Clinical and systems transformation,2023,294,186,480,480,0,0,0
+B2019,54,Health,project,iHealth Project – Vancouver Island Health Authority,2020,91,9,100,0,0,0,100
+B2019,54,Health,subtotal,Total health facilities,,2927,4530,7457,4095,980,0,2382
+B2019,54,Transportation,project,Highway 97 widening from Highway 33 to Edwards Road,2018,63,3,66,48,0,18,0
+B2019,54,Transportation,project,Highway 1 – Admirals Road/McKenzie Avenue Interchange,2019,67,18,85,52,0,33,0
+B2019,54,Transportation,project,Highway 1 widening and 216th Street Interchange,2019,33,26,59,23,0,22,14
+B2019,54,Transportation,project,Highway 91 Alex Fraser Bridge Capacity Improvements,2019,41,29,70,36,0,34,0
+B2019,54,Transportation,project,Highway 97 Stone Creek to Williams Road,2019,50,15,65,65,0,0,0
+B2019,54,Transportation,project,Highway 7 Williams Lake Indian Reserve to Lexington Road,2019,48,9,57,57,0,0,0
+B2019,54,Transportation,project,Highway 7 Corridor Improvements,2020,28,42,70,48,0,22,0
+B2019,54,Transportation,project,Highway 99 10-Mile Slide,2020,13,47,60,60,0,0,0
+B2019,54,Transportation,project,Highway 1 Lower Lynn Corridor Improvements,2021,100,98,198,77,0,66,55
+B2019,54,Transportation,project,Highway 1 Illecillewaet 4-laning and Brake Check improvements,2022,8,55,63,47,0,16,0
+B2019,54,Transportation,project,Highway 1 Hoffman's Bluff to Jade Mountain,2023,20,179,199,144,0,55,0
+B2019,54,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor Improvements,2023,27,218,245,80,0,82,83
+B2019,54,Transportation,project,Highway 1 Salmon Arm West,2023,28,135,163,115,0,48,0
+B2019,54,Transportation,project,Highway 1 RW Bruhn Bridge,2023,7,218,225,134,0,91,0
+B2019,54,Transportation,project,Pattullo Bridge Replacement,2023,13,1364,1377,1377,0,0,0
+B2019,54,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,16,434,450,235,0,215,0
+B2019,54,Transportation,project,Broadway Subway,2025,18,2809,2827,1830,0,897,100
+B2019,54,Transportation,subtotal,Total transportation,,580,5699,6279,4428,0,1599,252
+B2019,54,Other taxpayer-supported,project,Abbotsford courthouse – Direct procurement,2021,6,12,18,18,0,0,0
+B2019,54,Other taxpayer-supported,project,Abbotsford courthouse – P3 contract,2021,33,101,134,48,80,0,6
+B2019,54,Other taxpayer-supported,project,Natural Resource Permitting Project,2019,82,5,87,87,0,0,0
+B2019,54,Other taxpayer-supported,project,Maples Adolescent Treatment Centre and Provincial Assessment Centre,2019,62,2,64,64,0,0,0
+B2019,54,Other taxpayer-supported,subtotal,Total other,,183,120,303,217,80,0,6
+B2019,54,Total,aggregate,Total taxpayer-supported,,4474,12442,16916,11272,1060,1689,2895
+B2019,55,Power,project,BC Hydro – G.M. Shrum unit 1 to 5 turbine replacement,2015,182,0,182,182,0,0,0
+B2019,55,Power,project,BC Hydro – Hugh Keenleyside spillway gate reliability upgrade,2015,113,2,115,115,0,0,0
+B2019,55,Power,project,BC Hydro – Upper Columbia capacity additions at Mica units 5 and 6 project,2015,599,6,605,605,0,0,0
+B2019,55,Power,project,BC Hydro – Dawson Creek/Chetwynd area transmission,2015,293,3,296,296,0,0,0
+B2019,55,Power,project,BC Hydro – Surrey area substation project,2016,80,14,94,94,0,0,0
+B2019,55,Power,project,BC Hydro – Big Bend substation,2017,68,4,72,72,0,0,0
+B2019,55,Power,project,BC Hydro – Ruskin Dam safety and powerhouse upgrade,2018,621,21,642,642,0,0,0
+B2019,55,Power,project,BC Hydro – Waneta 2/3 interest acquisition,2018,1220,1,1221,1221,0,0,0
+B2019,55,Power,project,BC Hydro – Horne Payne substation upgrade project,2019,63,30,93,93,0,0,0
+B2019,55,Power,project,BC Hydro – Kamloops substation,2018,50,6,56,56,0,0,0
+B2019,55,Power,project,BC Hydro – W.A.C. Bennett Dam riprap upgrade project,2018,118,1,119,119,0,0,0
+B2019,55,Power,project,BC Hydro – John Hart generating station replacement,2019,954,31,985,985,0,0,0
+B2019,55,Power,project,BC Hydro – Cheakamus unit 1 and 2 generator replacement,2019,52,22,74,74,0,0,0
+B2019,55,Power,project,BC Hydro – South Fraser transmission relocation project,TBD,32,44,76,76,0,0,0
+B2019,55,Power,project,BC Hydro – Bridge River 2 units 5 and 6 upgrade project,2019,53,33,86,86,0,0,0
+B2019,55,Power,project,BC Hydro – Downtown Vancouver Electricity Supply: West End strategic property purchase,2020,67,14,81,81,0,0,0
+B2019,55,Power,project,BC Hydro – Fort St. John and Taylor Electric Supply,2020,30,23,53,53,0,0,0
+B2019,55,Power,project,BC Hydro – Supply Chain Applications project,2020,27,41,68,68,0,0,0
+B2019,55,Power,project,BC Hydro – UBC load increase stage 2 project,2021,14,41,55,55,0,0,0
+B2019,55,Power,project,BC Hydro – Peace Region Electricity Supply project,2021,56,229,285,285,0,0,0
+B2019,55,Power,project,BC Hydro – LNG Canada load interconnection project,2021,4,78,82,58,0,0,24
+B2019,55,Power,project,BC Hydro – Mica replace units 1-4 transformers project,2022,4,78,82,82,0,0,0
+B2019,55,Power,project,BC Hydro – G.M. Shrum G1-G10 control system upgrade,2022,31,44,75,75,0,0,0
+B2019,55,Power,project,BC Hydro – Site C project,2024,3206,7494,10700,10700,0,0,0
+B2019,55,Power,project,Columbia River power projects – Waneta Dam power expansion,2018,331,4,335,335,0,0,0
+B2019,55,Power,project,Columbia River power projects – Waneta Dam power expansion - purchase of 51% interest,2019,0,991,991,991,0,0,0
+B2019,55,Power,subtotal,Total power generation and transmission,,8268,9255,17523,17499,0,0,24
+B2019,55,Other self-supported,project,Liquor Distribution Branch Warehouse,2019,43,12,55,55,0,0,0
+B2019,55,Other self-supported,subtotal,Total other,,43,12,55,55,0,0,0
+B2019,55,Total,aggregate,Total self-supported,,8311,9267,17578,17554,0,0,24
+B2019,55,Total,aggregate,Total $50 million projects,,12785,21709,34494,28826,1060,1689,2919
+B2020,59,Schools,project,Kitsilano Secondary,2020,62,3,65,61,0,0,4
+B2020,59,Schools,project,Centennial Secondary,2020,53,8,61,61,0,0,0
+B2020,59,Schools,project,R.E. Mountain Secondary (Willoughby Slope),2020,58,1,59,38,0,0,21
+B2020,59,Schools,project,Argyle Secondary,2020,39,23,62,50,0,0,12
+B2020,59,Schools,project,Grandview Heights Secondary,2021,25,60,85,63,0,0,22
+B2020,59,Schools,project,Handsworth Secondary,2021,3,67,70,70,0,0,0
+B2020,59,Schools,project,New Westminster Secondary,2021,54,53,107,107,0,0,0
+B2020,59,Schools,project,Burnaby North Secondary,2022,3,105,108,99,0,0,9
+B2020,59,Schools,project,Eric Hamber Secondary,2023,2,107,109,97,0,0,12
+B2020,59,Schools,project,South Side Area Elementary Middle,2022,5,49,54,49,0,0,5
+B2020,59,Schools,project,Sheffield Elementary,2021,1,51,52,47,0,0,5
+B2020,59,Schools,project,West Langford Elementary and Middle,2022,2,87,89,89,0,0,0
+B2020,59,Schools,project,Victoria High School,2022,1,79,80,77,0,0,3
+B2020,59,Schools,project,Quesnel Junior School,2022,0,52,52,52,0,0,0
+B2020,59,Schools,project,Cowichan Secondary,2024,0,82,82,80,0,0,2
+B2020,59,Schools,project,Seismic mitigation program,2030,436,1108,1544,1544,0,0,0
+B2020,59,Schools,subtotal,Total schools,,744,1935,2679,2584,0,0,95
+B2020,59,Post-secondary,project,University of British Columbia – Undergraduate Life Science Teaching Laboratories Redevelopment,2019,90,1,91,12,0,32,47
+B2020,59,Post-secondary,project,Simon Fraser University – Energy Systems Engineering Building,2019,123,3,126,45,0,45,36
+B2020,59,Post-secondary,project,British Columbia Institute of Technology – Health Sciences Centre for Advanced Simulation,2021,6,82,88,66,0,0,22
+B2020,59,Post-secondary,project,Camosun College – Centre for Health Sciences,2019,64,0,64,40,0,13,11
+B2020,59,Post-secondary,project,Simon Fraser University – Student Housing,2022,4,100,104,73,0,0,31
+B2020,59,Post-secondary,project,University of Victoria – Student Housing,2023,15,186,201,123,0,0,78
+B2020,59,Post-secondary,subtotal,Total post-secondary institutions,,302,372,674,359,0,90,225
+B2020,59,Health,project,Queen Charlotte/Haida Gwaii Hospital,2016,48,1,49,30,0,0,19
+B2020,59,Health,project,Surrey Emergency/Critical Care Tower – Direct procurement,2019,164,0,164,148,0,0,16
+B2020,59,Health,project,Surrey Emergency/Critical Care Tower – P3 contract,2014,318,0,318,139,179,0,0
+B2020,59,Health,project,Royal Inland Hospital Patient Care Tower – Direct procurement,2024,8,121,129,39,0,0,90
+B2020,59,Health,project,Royal Inland Hospital Patient Care Tower – P3 contract,2022,73,215,288,0,164,0,124
+B2020,59,Health,project,Vancouver General Hospital – Jim Pattison Pavilion Operating Rooms,2021,14,88,102,35,0,0,67
+B2020,59,Health,project,North Island Hospitals – Direct procurement,2017,115,4,119,69,0,0,50
+B2020,59,Health,project,North Island Hospitals – P3 contract,2017,480,0,480,60,232,0,188
+B2020,59,Health,project,Interior Heart and Surgical Centre – Direct procurement,2018,175,73,248,213,0,0,35
+B2020,59,Health,project,Interior Heart and Surgical Centre – P3 contract,2015,133,0,133,4,79,0,50
+B2020,59,Health,project,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,2017,73,1,74,49,0,0,25
+B2020,59,Health,project,Children's and Women's Hospital – Direct procurement,2020,267,41,308,178,0,0,130
+B2020,59,Health,project,Children's and Women's Hospital – P3 contract,2018,368,0,368,167,187,0,14
+B2020,59,Health,project,Penticton Regional Hospital – Patient Care Tower – Direct procurement,2022,27,53,80,22,0,0,58
+B2020,59,Health,project,Penticton Regional Hospital – Patient Care Tower – P3 contract,2019,231,1,232,0,139,0,93
+B2020,60,Health,project,Royal Columbian Hospital – Phase 1,2020,210,49,259,250,0,0,9
+B2020,60,Health,project,Royal Columbian Hospital – Phases 2 & 3,2026,20,1216,1236,1174,0,0,62
+B2020,60,Health,project,Peace Arch Hospital Renewal,2022,8,76,84,8,0,0,76
+B2020,60,Health,project,Centre for Mental Health and Addictions,2021,38,63,101,101,0,0,0
+B2020,60,Health,project,Dogwood Complex Residential Care,2022,0,58,58,0,0,0,58
+B2020,60,Health,project,Lions Gate Hospital – New Acute Care Facility,2024,0,166,166,0,0,0,166
+B2020,60,Health,project,St Paul's Hospital,2026,6,2077,2083,1158,0,0,925
+B2020,60,Health,project,Mills Memorial Hospital,2026,1,446,447,337,0,0,110
+B2020,60,Health,project,Burnaby Hospital Redevelopment - Phase 1,2025,0,547,547,513,0,0,34
+B2020,60,Health,project,Cariboo Memorial Hospital,2026,0,218,218,131,0,0,87
+B2020,60,Health,project,Stuart Lake Hospital,2024,0,116,116,98,0,0,18
+B2020,60,Health,project,Clinical and systems transformation,2023,376,104,480,480,0,0,0
+B2020,60,Health,project,iHealth Project – Vancouver Island Health Authority,2020,95,5,100,0,0,0,100
+B2020,60,Health,subtotal,Total health facilities,,3248,5739,8987,5403,980,0,2604
+B2020,60,Transportation,project,Highway 91 Alex Fraser Bridge Capacity Improvements,2019,63,7,70,37,0,33,0
+B2020,60,Transportation,project,Highway 97 Stone Creek to Williams Road,2019,55,10,65,65,0,0,0
+B2020,60,Transportation,project,Highway 97 Williams Lake Indian Reserve to Lexington Road,2019,55,2,57,57,0,0,0
+B2020,60,Transportation,project,Highway 1 widening and 216th Street Interchange,2020,50,12,62,28,0,22,12
+B2020,60,Transportation,project,Highway 1 – Admirals Road/McKenzie Avenue Interchange,2020,85,11,96,63,0,33,0
+B2020,60,Transportation,project,Highway 7 Corridor Improvements,2020,48,22,70,48,0,22,0
+B2020,60,Transportation,project,Highway 99 10-Mile Slide,2020,20,40,60,60,0,0,0
+B2020,60,Transportation,project,Highway 1 Lower Lynn Corridor Improvements,2021,157,41,198,77,0,66,55
+B2020,60,Transportation,project,Highway 1 Illecillewaet 4-laning and Brake Check improvements,2022,18,67,85,69,0,16,0
+B2020,60,Transportation,project,Highway 14 Corridor improvements,2022,6,80,86,56,0,30,0
+B2020,60,Transportation,project,West Fraser Road Realignment,2023,2,101,103,103,0,0,0
+B2020,60,Transportation,project,Highway 1 Hoffman's Bluff to Jade Mountain,2023,27,172,199,144,0,55,0
+B2020,60,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor Improvements,2023,37,223,260,87,0,82,91
+B2020,60,Transportation,project,Highway 1 Salmon Arm West,2023,42,121,163,115,0,48,0
+B2020,60,Transportation,project,Highway 1 RW Bruhn Bridge,2023,14,211,225,134,0,91,0
+B2020,60,Transportation,project,Pattullo Bridge Replacement,2023,51,1326,1377,1076,301,0,0
+B2020,60,Transportation,project,Quartz Creek Bridge Replacement,2023,7,114,121,71,0,50,0
+B2020,60,Transportation,project,Kootenay Lake ferry service upgrade,2023,2,53,55,38,0,17,0
+B2020,60,Transportation,project,Highway 1 216th - 264th Street widening,2024,4,231,235,99,0,109,27
+B2020,60,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,14,587,601,386,0,215,0
+B2020,60,Transportation,project,Broadway Subway,2025,44,2783,2827,1830,0,897,100
+B2020,60,Transportation,subtotal,Total transportation,,801,6214,7015,4643,301,1786,285
+B2020,60,Other taxpayer-supported,project,Abbotsford courthouse – Direct procurement,2020,7,11,18,18,0,0,0
+B2020,60,Other taxpayer-supported,project,Abbotsford courthouse – P3 contract,2020,83,51,134,48,80,0,6
+B2020,60,Other taxpayer-supported,project,Nanaimo Correctional Centre Replacement,2023,3,154,157,157,0,0,0
+B2020,60,Other taxpayer-supported,project,Stanley New Fountain Hotel (Affordable Rental Housing),2021,12,51,63,20,0,0,43
+B2020,60,Other taxpayer-supported,project,6585 Sussex Ave (Affordable Rental Housing),2021,13,62,75,43,0,0,32
+B2020,60,Other taxpayer-supported,project,Clark & 1st Ave (Affordable Rental Housing),2023,3,97,100,67,0,0,33
+B2020,60,Other taxpayer-supported,subtotal,Total other,,121,426,547,353,80,0,114
+B2020,60,Total,aggregate,Total taxpayer-supported,,5216,14686,19902,13342,1361,1876,3323
+B2020,61,Power,project,BC Hydro – Ruskin Dam safety and powerhouse upgrade,2018,631,11,642,642,0,0,0
+B2020,61,Power,project,BC Hydro – Kamloops substation,2018,51,1,52,52,0,0,0
+B2020,61,Power,project,BC Hydro – Horne Payne substation upgrade project,2019,69,1,70,70,0,0,0
+B2020,61,Power,project,BC Hydro – John Hart generating station replacement,2019,974,6,980,980,0,0,0
+B2020,61,Power,project,BC Hydro – Cheakamus unit 1 and 2 generator replacement,2019,61,1,62,62,0,0,0
+B2020,61,Power,project,BC Hydro – Bridge River 2 units 5 and 6 upgrade project,2019,68,10,78,78,0,0,0
+B2020,61,Power,project,BC Hydro – South Fraser transmission relocation project,TBD,30,46,76,76,0,0,0
+B2020,61,Power,project,BC Hydro – Downtown Vancouver Electricity Supply: West End strategic property purchase,2020,67,14,81,81,0,0,0
+B2020,61,Power,project,BC Hydro – Fort St. John and Taylor Electric Supply,2020,44,9,53,53,0,0,0
+B2020,61,Power,project,BC Hydro – Supply Chain Applications project,2020,54,14,68,68,0,0,0
+B2020,61,Power,project,BC Hydro – UBC load increase stage 2 project,2021,33,22,55,55,0,0,0
+B2020,61,Power,project,BC Hydro – Peace Region Electricity Supply (PRES) project,2021,131,154,285,285,0,0,0
+B2020,61,Power,project,BC Hydro – LNG Canada load interconnection project,2021,29,53,82,58,0,0,24
+B2020,61,Power,project,BC Hydro – Bridge River 2 upgrade units 7 and 8 project,2021,13,73,86,86,0,0,0
+B2020,61,Power,project,BC Hydro – Wahleach refurbish generator project,2021,12,39,51,51,0,0,0
+B2020,61,Power,project,BC Hydro – Mica replace units 1 to 4 generator transformers project,2022,33,49,82,82,0,0,0
+B2020,61,Power,project,BC Hydro – G.M. Shrum G1 to 10 control system upgrade,2022,41,34,75,75,0,0,0
+B2020,61,Power,project,BC Hydro – Mount Lehman substation upgrade project,2022,5,54,59,59,0,0,0
+B2020,61,Power,project,BC Hydro – Capilano substation upgrade project,2024,6,81,87,87,0,0,0
+B2020,61,Power,project,BC Hydro – Sperling substation (SPG) metalclad switchgear replacement project,2024,2,52,54,54,0,0,0
+B2020,61,Power,project,BC Hydro – Site C project,2024,4691,6009,10700,10700,0,0,0
+B2020,61,Power,subtotal,Total power generation and transmission,,7045,6733,13778,13754,0,0,24
+B2020,61,Other self-supported,project,Liquor Distribution Branch Warehouse,2020,44,5,49,49,0,0,0
+B2020,61,Other self-supported,project,Enhanced Care Coverage Program (ICBC),2022,0,92,92,92,0,0,0
+B2020,61,Other self-supported,subtotal,Total other,,44,97,141,141,0,0,0
+B2020,61,Total,aggregate,Total self-supported,,7089,6830,13919,13895,0,0,24
+B2020,61,Total,aggregate,Total $50 million projects,,12305,21516,33821,27237,1361,1876,3347
+B2021,68,Schools,project,Centennial Secondary,2017,58,3,61,61,0,0,0
+B2021,68,Schools,project,Argyle Secondary,2021,61,1,62,50,0,0,12
+B2021,68,Schools,project,Grandview Heights Secondary,2021,57,26,83,63,0,0,20
+B2021,68,Schools,project,Handsworth Secondary,2022,28,41,69,69,0,0,0
+B2021,68,Schools,project,New Westminster Secondary,2021,88,19,107,107,0,0,0
+B2021,68,Schools,project,Burnaby North Secondary,2022,17,91,108,99,0,0,9
+B2021,68,Schools,project,Eric Hamber Secondary,2023,12,94,106,94,0,0,12
+B2021,68,Schools,project,Stitos Elementary Middle,2022,17,37,54,49,0,0,5
+B2021,68,Schools,project,Sheffield Elementary,2022,5,47,52,47,0,0,5
+B2021,68,Schools,project,Pexsisen Elementary and Centre Mountain Lellum Middle,2022,19,70,89,89,0,0,0
+B2021,68,Schools,project,Victoria High School,2022,11,69,80,77,0,0,3
+B2021,68,Schools,project,Quesnel Junior School,2022,6,46,52,52,0,0,0
+B2021,68,Schools,project,Cowichan Secondary,2024,3,79,82,80,0,0,2
+B2021,68,Schools,project,Seismic mitigation program,2030,682,1344,2026,2026,0,0,0
+B2021,68,Schools,subtotal,Total schools,,1064,1967,3031,2963,0,0,68
+B2021,68,Post-secondary,project,Simon Fraser University – Energy Systems Engineering Building,2019,124,2,126,45,0,45,36
+B2021,68,Post-secondary,project,British Columbia Institute of Technology – Health Sciences Centre for Advanced Simulation,2022,29,59,88,66,0,0,22
+B2021,68,Post-secondary,project,Simon Fraser University – Student Housing,2022,14,90,104,73,0,0,31
+B2021,68,Post-secondary,project,University of Victoria – Student Housing,2023,42,190,232,128,0,0,104
+B2021,68,Post-secondary,project,Okanagan College – Student Housing,2023,0,68,68,67,0,0,1
+B2021,68,Post-secondary,project,British Columbia Institute of Technology – Student Housing,2024,0,114,114,108,0,0,6
+B2021,68,Post-secondary,subtotal,Total post-secondary institutions,,209,523,732,487,0,45,200
+B2021,68,Health,project,Royal Inland Hospital Patient Care Tower – Direct procurement,2024,13,116,129,39,0,0,90
+B2021,68,Health,project,Royal Inland Hospital Patient Care Tower – P3 contract,2022,200,88,288,0,164,0,124
+B2021,68,Health,project,Vancouver General Hospital – Jim Pattison Pavilion Operating Rooms,2021,81,21,102,35,0,0,67
+B2021,68,Health,project,Interior Heart and Surgical Centre – Direct procurement,2018,176,67,243,208,0,0,35
+B2021,68,Health,project,Interior Heart and Surgical Centre – P3 contract,2015,133,0,133,4,79,0,50
+B2021,68,Health,project,Children's and Women's Hospital – Direct procurement,2020,286,12,298,168,0,0,130
+B2021,68,Health,project,Children's and Women's Hospital – P3 contract,2018,368,0,368,167,187,0,14
+B2021,68,Health,project,Penticton Regional Hospital – Patient Care Tower – Direct procurement,2022,34,42,76,18,0,0,58
+B2021,68,Health,project,Penticton Regional Hospital – Patient Care Tower – P3 contract,2019,231,1,232,0,139,0,93
+B2021,68,Health,project,Royal Columbian Hospital – Phase 1,2020,242,9,251,242,0,0,9
+B2021,68,Health,project,Royal Columbian Hospital – Phases 2 & 3,2026,59,1185,1244,1182,0,0,62
+B2021,68,Health,project,Peace Arch Hospital Renewal,2022,25,66,91,8,0,0,83
+B2021,68,Health,project,Red Fish Healing Centre for Mental Health and Addiction,2021,93,38,131,131,0,0,0
+B2021,68,Health,project,Dogwood Complex Residential Care,2022,4,54,58,0,0,0,58
+B2021,68,Health,project,Lions Gate Hospital – New Acute Care Facility,2024,2,253,255,89,0,0,166
+B2021,68,Health,project,St Paul's Hospital,2027,11,2163,2174,1327,0,0,847
+B2021,69,Health,project,Mills Memorial Hospital,2026,14,433,447,337,0,0,110
+B2021,69,Health,project,Burnaby Hospital Redevelopment - Phase 1,2025,4,573,577,543,0,0,34
+B2021,69,Health,project,Cariboo Memorial Hospital,2026,0,218,218,131,0,0,87
+B2021,69,Health,project,Stuart Lake Hospital,2024,1,115,116,98,0,0,18
+B2021,69,Health,project,Cowichan District Hospital,2026,0,887,887,605,0,0,282
+B2021,69,Health,project,Dawson Creek & District Hospital,2026,0,378,378,247,0,0,131
+B2021,69,Health,project,New Surrey Hospital and Cancer Centre,2028,0,1660,1660,1660,0,0,0
+B2021,69,Health,project,Clinical and Systems Transformation,2025,488,215,703,702,0,0,1
+B2021,69,Health,project,iHealth Project – Vancouver Island Health Authority,2025,99,56,155,55,0,0,100
+B2021,69,Health,subtotal,Total health facilities,,2564,8650,11214,7996,569,0,2649
+B2021,69,Transportation,project,Highway 91 Alex Fraser Bridge Capacity Improvements,2019,66,4,70,37,0,33,0
+B2021,69,Transportation,project,Highway 1 widening and 216th Street Interchange,2020,60,2,62,28,0,22,12
+B2021,69,Transportation,project,Highway 1 – Admirals Road/McKenzie Avenue Interchange,2020,96,0,96,63,0,33,0
+B2021,69,Transportation,project,Highway 7 Corridor improvements,2020,70,0,70,48,0,22,0
+B2021,69,Transportation,project,Highway 99 10-Mile Slide,2021,45,15,60,60,0,0,0
+B2021,69,Transportation,project,Highway 1 Lower Lynn Corridor improvements,2021,159,39,198,77,0,66,55
+B2021,69,Transportation,project,Highway 1 Illecillewaet Four-Laning and Brake Check improvements,2021,41,44,85,69,0,16,0
+B2021,69,Transportation,project,Highway 14 Corridor improvements,2022,18,59,77,48,0,29,0
+B2021,69,Transportation,project,West Fraser Road Realignment,2023,7,96,103,103,0,0,0
+B2021,69,Transportation,project,Highway 1 Chase Four-Laning,2023,36,184,220,208,0,12,0
+B2021,69,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor improvements,2023,93,167,260,87,0,82,91
+B2021,69,Transportation,project,Highway 1 Salmon Arm West,2023,43,112,155,124,0,31,0
+B2021,69,Transportation,project,Highway 1 RW Bruhn Bridge,2023,23,202,225,134,0,91,0
+B2021,69,Transportation,project,Highway 1 Quartz Creek Bridge Replacement,2023,10,111,121,71,0,50,0
+B2021,69,Transportation,project,Kootenay Lake ferry service upgrade,2023,7,78,85,68,0,17,0
+B2021,69,Transportation,project,Pattullo Bridge Replacement,2024,263,1114,1377,1076,301,0,0
+B2021,69,Transportation,project,Highway 1 216th - 264th Street widening,2024,13,222,235,99,0,109,27
+B2021,69,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,90,511,601,386,0,215,0
+B2021,69,Transportation,project,Broadway Subway,2025,365,2462,2827,1380,450,897,100
+B2021,69,Transportation,subtotal,Total transportation,,1505,5422,6927,4166,751,1725,285
+B2021,69,Other taxpayer-supported,project,Abbotsford courthouse – Direct procurement,2020,15,3,18,18,0,0,0
+B2021,69,Other taxpayer-supported,project,Abbotsford courthouse – P3 contract,2020,134,0,134,48,80,0,6
+B2021,69,Other taxpayer-supported,project,Nanaimo Correctional Centre Replacement,2023,4,163,167,167,0,0,0
+B2021,69,Other taxpayer-supported,project,6585 Sussex Ave (Affordable Rental Housing),2021,30,45,75,43,0,0,32
+B2021,69,Other taxpayer-supported,project,Stanley New Fountain Hotel (Affordable Rental Housing),2022,25,44,69,19,0,0,50
+B2021,69,Other taxpayer-supported,project,Clark & 1st Ave (Affordable Rental Housing),2024,4,105,109,75,0,0,34
+B2021,69,Other taxpayer-supported,project,Royal BC Museum – Collections and Research Building,2024,15,162,177,177,0,0,0
+B2021,69,Other taxpayer-supported,subtotal,Total other,,227,522,749,547,80,0,122
+B2021,69,Total,aggregate,Total taxpayer-supported,,5569,17084,22653,16159,1400,1770,3324
+B2021,70,Power,project,BC Hydro – Horne Payne substation upgrade project,2019,71,1,72,72,0,0,0
+B2021,70,Power,project,BC Hydro – John Hart generating station replacement,2019,977,2,979,979,0,0,0
+B2021,70,Power,project,BC Hydro – Bridge River 2 units 5 and 6 upgrade project,2019,73,1,74,74,0,0,0
+B2021,70,Power,project,BC Hydro – South Fraser transmission relocation project,TBD,30,46,76,76,0,0,0
+B2021,70,Power,project,BC Hydro – Fort St. John and Taylor Electric Supply,2020,51,1,52,52,0,0,0
+B2021,70,Power,project,BC Hydro – Supply Chain Applications project,2020,67,2,69,69,0,0,0
+B2021,70,Power,project,BC Hydro – UBC load increase stage 2 project,2020,48,7,55,55,0,0,0
+B2021,70,Power,project,BC Hydro – Downtown Vancouver Electricity Supply: West End strategic property purchase,2021,67,14,81,81,0,0,0
+B2021,70,Power,project,BC Hydro – Peace Region Electricity Supply (PRES) project,2021,193,92,285,285,0,,0
+B2021,70,Power,project,BC Hydro – LNG Canada load interconnection project,2021,65,17,82,58,0,0,24
+B2021,70,Power,project,BC Hydro – Bridge River 2 upgrade units 7 and 8 project,2021,50,36,86,86,0,0,0
+B2021,70,Power,project,BC Hydro – Wahleach refurbish generator project,2022,24,27,51,51,0,0,0
+B2021,70,Power,project,BC Hydro – Mica replace units 1 to 4 generator transformers project,2022,41,39,80,80,0,0,0
+B2021,70,Power,project,BC Hydro – G.M. Shrum G1 to 10 control system upgrade,2022,51,24,75,75,0,0,0
+B2021,70,Power,project,BC Hydro – Mount Lehman substation upgrade project,2023,20,39,59,59,0,0,0
+B2021,70,Power,project,BC Hydro – Street light replacement program,2023,4,76,80,80,0,0,0
+B2021,70,Power,project,BC Hydro – 5L063 Telkwa relocation project,2023,15,51,66,66,0,0,0
+B2021,70,Power,project,BC Hydro – Mica modernize controls project,2023,26,30,56,56,0,0,0
+B2021,70,Power,project,BC Hydro – Capilano substation upgrade project,2024,11,76,87,87,0,0,0
+B2021,70,Power,project,BC Hydro – Sperling substation (SPG) metalclad switchgear replacement project,2024,5,49,54,54,0,0,0
+B2021,70,Power,project,BC Hydro – Site C project,2025,6455,9545,16000,16000,0,0,0
+B2021,70,Power,subtotal,Total power generation and transmission,,8344,10175,18519,18495,0,0,24
+B2021,70,Other self-supported,project,Enhanced Care Coverage Program (ICBC),2022,63,33,96,96,0,0,0
+B2021,70,Total,aggregate,Total self-supported,,8407,10208,18615,18591,0,0,24
+B2021,70,Total,aggregate,Total $50 million projects,,13976,27292,41268,34750,1400,1770,3348
+B2022,85,Schools,project,Centennial Secondary,2017,59,2,61,61,0,0,0
+B2022,85,Schools,project,Grandview Heights Secondary,2021,74,9,83,63,0,0,20
+B2022,85,Schools,project,New Westminster Secondary,2021,89,18,107,107,0,0,0
+B2022,85,Schools,project,Handsworth Secondary,2022,61,8,69,69,0,0,0
+B2022,85,Schools,project,Pexsisen Elementary and Centre Mountain Lellum Middle,2022,48,41,89,89,0,0,0
+B2022,85,Schools,project,Quesnel Junior School,2022,23,29,52,52,0,0,0
+B2022,85,Schools,project,Coast Salish Elementary,2022,11,41,52,47,0,0,5
+B2022,85,Schools,project,Stitó:s Lá:lém totí:lt Elementary Middle School,2022,36,18,54,49,0,0,5
+B2022,85,Schools,project,Burnaby North Secondary,2023,41,67,108,99,0,0,9
+B2022,85,Schools,project,Eric Hamber Secondary,2023,28,78,106,94,0,0,12
+B2022,85,Schools,project,Victoria High School,2023,33,47,80,77,0,0,3
+B2022,85,Schools,project,Cowichan Secondary,2024,7,79,86,84,0,0,2
+B2022,85,Schools,project,Seismic mitigation program,2030,1032,994,2026,2026,0,0,0
+B2022,85,Schools,subtotal,Total schools,,1542,1431,2973,2917,0,0,56
+B2022,85,Post-secondary,project,Simon Fraser University – Energy Systems Engineering Building,2019,125,1,126,45,0,45,36
+B2022,85,Post-secondary,project,British Columbia Institute of Technology – Health Sciences Centre for Advanced Simulation,2022,61,27,88,66,0,0,22
+B2022,85,Post-secondary,project,Simon Fraser University – Student Housing,2022,49,55,104,73,0,0,31
+B2022,85,Post-secondary,project,Okanagan College – Student Housing,2023,0,68,68,67,0,0,1
+B2022,85,Post-secondary,project,University of Victoria – Student Housing,2023,102,127,229,128,0,0,101
+B2022,85,Post-secondary,project,University of Victoria – Engineering and Computer Science Building Expansion,2024,3,87,90,65,0,0,25
+B2022,85,Post-secondary,project,British Columbia Institute of Technology – Student Housing,2024,2,112,114,108,0,0,6
+B2022,85,Post-secondary,project,British Columbia Institute of Technology – Trades and Technology Complex,2027,0,163,163,137,0,0,26
+B2022,85,Post-secondary,subtotal,Total post-secondary institutions,,342,640,982,689,0,45,248
+B2022,85,Health,project,Children's and Women's Hospital – Direct procurement,2020,289,9,298,168,0,0,130
+B2022,85,Health,project,Children's and Women's Hospital – P3 contract,2018,368,0,368,167,187,0,14
+B2022,85,Health,project,Royal Columbian Hospital – Phase 1,2020,245,6,251,242,0,0,9
+B2022,85,Health,project,Red Fish Healing Centre for Mental Health and Addiction,2021,124,7,131,131,0,0,0
+B2022,85,Health,project,Vancouver General Hospital – Operating Rooms Renewal – Phase 1,2021,93,9,102,35,0,0,67
+B2022,85,Health,project,Dogwood Complex Residential Care,2022,11,47,58,0,0,0,58
+B2022,85,Health,project,Peace Arch Hospital Renewal,2022,67,24,91,8,0,0,83
+B2022,85,Health,project,Penticton Regional Hospital – Patient Care Tower – Direct procurement,2022,51,25,76,18,0,0,58
+B2022,85,Health,project,Penticton Regional Hospital – Patient Care Tower – P3 contract,2019,232,0,232,0,139,0,93
+B2022,85,Health,project,Lions Gate Hospital – New Acute Care Facility,2024,4,306,310,144,0,0,166
+B2022,85,Health,project,Stuart Lake Hospital,2024,5,111,116,98,0,0,18
+B2022,85,Health,project,Royal Inland Hospital Patient Care Tower – Direct procurement,2025,20,109,129,39,0,0,90
+B2022,85,Health,project,Royal Inland Hospital Patient Care Tower – P3 contract,2022,278,10,288,0,164,0,124
+B2022,85,Health,project,Cariboo Memorial Hospital,2026,4,214,218,131,0,0,87
+B2022,86,Health,project,Cowichan District Hospital,2026,15,872,887,605,0,0,282
+B2022,86,Health,project,Dawson Creek and District Hospital,2026,3,375,378,247,0,0,131
+B2022,86,Health,project,Mills Memorial Hospital,2026,98,525,623,513,0,0,110
+B2022,86,Health,project,Royal Columbian Hospital – Phases 2 & 3,2026,186,1058,1244,1182,0,0,62
+B2022,86,Health,project,Burnaby Hospital Redevelopment - Phase 1,2027,14,598,612,578,0,0,34
+B2022,86,Health,project,New Surrey Hospital and Cancer Centre,2027,2,1658,1660,1660,0,0,0
+B2022,86,Health,project,St Paul's Hospital,2027,30,2144,2174,1327,0,0,847
+B2022,86,Health,project,Richmond Hospital,2031,0,861,861,791,0,0,70
+B2022,86,Health,project,Clinical and Systems Transformation,2025,573,130,703,702,0,0,1
+B2022,86,Health,project,iHealth Project – Vancouver Island Health Authority,2025,113,42,155,55,0,0,100
+B2022,86,Health,subtotal,Total health facilities,,2825,9140,11965,8841,490,0,2634
+B2022,86,Transportation,project,Highway 91 Alex Fraser Bridge Capacity Improvements,2019,66,4,70,37,0,33,0
+B2022,86,Transportation,project,Highway 1 Illecillewaet Four-Laning and Brake Check improvements,2021,71,14,85,69,0,16,0
+B2022,86,Transportation,project,Highway 1 Lower Lynn Corridor improvements,2021,173,25,198,77,0,66,55
+B2022,86,Transportation,project,Highway 99 10-Mile Slide,2021,70,14,84,84,0,0,0
+B2022,86,Transportation,project,Highway 4 Kennedy Hill Safety Improvements,2022,41,13,54,40,0,14,0
+B2022,86,Transportation,project,Highway 14 Corridor improvements,2022,43,34,77,48,0,29,0
+B2022,86,Transportation,project,Highway 1 Chase Four-Laning,2023,59,161,220,208,0,12,0
+B2022,86,Transportation,project,Highway 1 Salmon Arm West,2023,67,88,155,124,0,31,0
+B2022,86,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor improvements,2023,157,103,260,87,0,82,91
+B2022,86,Transportation,project,Kootenay Lake ferry service upgrade,2023,36,49,85,68,0,17,0
+B2022,86,Transportation,project,West Fraser Road Realignment,2023,33,70,103,103,0,0,0
+B2022,86,Transportation,project,Highway 1 216th - 264th Street widening,2024,24,211,235,99,0,109,27
+B2022,86,Transportation,project,Highway 1 Ford Road to Tappen Valley Road Four-Laning,2024,5,238,243,161,0,82,0
+B2022,86,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,256,345,601,386,0,215,0
+B2022,86,Transportation,project,Highway 1 Quartz Creek Bridge Replacement,2024,26,95,121,71,0,50,0
+B2022,86,Transportation,project,Pattullo Bridge Replacement,2024,419,958,1377,1076,301,0,0
+B2022,86,Transportation,project,Highway 1 R.W. Bruhn Bridge,2025,28,197,225,134,0,91,0
+B2022,86,Transportation,project,Broadway Subway,2025,633,2194,2827,1380,450,897,100
+B2022,86,Transportation,project,"Highway 99 / Steveston Interchange, Transit & Cycling Improvements",2025,2,135,137,137,0,0,0
+B2022,86,Transportation,project,Fraser River Tunnel Project,2030,3,4145,4148,4148,0,0,0
+B2022,86,Transportation,subtotal,Total transportation,,2212,9093,11305,8537,751,1744,273
+B2022,86,Other taxpayer-supported,project,Nanaimo Correctional Centre Replacement,2024,29,138,167,167,0,0,0
+B2022,86,Other taxpayer-supported,project,6585 Sussex Ave (Affordable Rental Housing),2022,43,32,75,43,0,0,32
+B2022,86,Other taxpayer-supported,project,Stanley New Fountain Hotel (Affordable Rental Housing),2022,51,18,69,19,0,0,50
+B2022,86,Other taxpayer-supported,project,13583 81st Ave (Affordable Rental Housing),2023,19,31,50,37,0,0,13
+B2022,86,Other taxpayer-supported,project,Crosstown (Supportive Housing Fund and Community Housing Fund),2023,7,65,72,61,0,0,11
+B2022,86,Other taxpayer-supported,project,58 W Hastings (Supportive Housing Fund),2024,1,157,158,61,0,19,78
+B2022,86,Other taxpayer-supported,project,Clark & 1st Ave (Affordable Rental Housing),2024,7,102,109,75,0,0,34
+B2022,86,Other taxpayer-supported,project,Royal BC Museum – Collections and Research Building,2025,19,206,224,224,0,0,0
+B2022,86,Other taxpayer-supported,subtotal,Total other,,176,749,924,687,0,19,218
+B2022,86,Total,aggregate,Total taxpayer-supported,,7097,21053,28149,21671,1241,1808,3429
+B2022,87,Power,project,BC Hydro – John Hart generating station replacement,2019,978,1,979,979,0,0,0
+B2022,87,Power,project,BC Hydro – South Fraser transmission relocation project,TBD,27,0,27,27,0,0,0
+B2022,87,Power,project,BC Hydro – Supply Chain Applications project,2020,68,0,68,68,0,0,0
+B2022,87,Power,project,BC Hydro – Fort St. John and Taylor Electric Supply,2020,51,1,52,52,0,0,0
+B2022,87,Power,project,BC Hydro – UBC load increase stage 2 project,2020,52,4,56,56,0,0,0
+B2022,87,Power,project,BC Hydro – Peace Region Electricity Supply (PRES) project,2021,214,2,216,216,0,,0
+B2022,87,Power,project,BC Hydro – LNG Canada load interconnection project,2021,79,3,82,58,0,0,24
+B2022,87,Power,project,BC Hydro – Bridge River 2 upgrade units 7 and 8 project,2021,71,7,78,78,0,0,0
+B2022,87,Power,project,BC Hydro – Downtown Vancouver Electricity Supply: West End strategic property purchase,2022,68,13,81,81,0,0,0
+B2022,87,Power,project,BC Hydro – Wahleach refurbish generator project,2022,35,16,51,51,0,0,0
+B2022,87,Power,project,BC Hydro – Mica replace units 1 to 4 generator transformers project,2022,57,23,80,80,0,0,0
+B2022,87,Power,project,BC Hydro – G.M. Shrum G1 to 10 control system upgrade,2022,60,15,75,75,0,0,0
+B2022,87,Power,project,BC Hydro – Mount Lehman substation upgrade project,2023,40,18,58,58,0,0,0
+B2022,87,Power,project,BC Hydro – Street light replacement program,2023,27,48,75,75,0,0,0
+B2022,87,Power,project,BC Hydro – 5L063 Telkwa relocation project,2023,25,41,66,66,0,0,0
+B2022,87,Power,project,BC Hydro – Mica modernize controls project,2023,37,19,56,56,0,0,0
+B2022,87,Power,project,BC Hydro – Capilano substation upgrade project,2024,26,61,87,87,0,0,0
+B2022,87,Power,project,BC Hydro – Vancouver Island radio system project,2024,31,22,53,53,0,0,0
+B2022,87,Power,project,BC Hydro – Sperling substation (SPG) metalclad switchgear replacement project,2025,11,43,54,54,0,0,0
+B2022,87,Power,project,BC Hydro – Natal - 60-138 kV switchyard upgrade project,2025,5,79,84,84,0,0,0
+B2022,87,Power,project,BC Hydro – Site C project,2025,8359,7641,16000,16000,0,0,0
+B2022,87,Power,subtotal,Total power generation and transmission,,10321,8057,18378,18354,0,0,24
+B2022,87,Other self-supported,project,Enhanced Care Coverage Program (ICBC),2022,91,1,92,92,0,0,0
+B2022,87,Total,aggregate,Total self-supported,,10412,8058,18470,18446,0,0,24
+B2022,87,Total,aggregate,Total $50 million projects,,17509,29111,46619,40117,1241,1808,3453
+B2023,68,Schools,project,Centennial Secondary,2017,59,2,61,61,0,0,0
+B2023,68,Schools,project,Grandview Heights Secondary,2021,77,6,83,63,0,0,20
+B2023,68,Schools,project,New Westminster Secondary,2021,90,17,107,107,0,0,0
+B2023,68,Schools,project,Handsworth Secondary,2022,65,4,69,69,0,0,0
+B2023,68,Schools,project,Pexsisen Elementary and Centre Mountain Lellum Middle,2022,87,2,89,89,0,0,0
+B2023,68,Schools,project,Quesnel Junior School,2022,44,8,52,52,0,0,0
+B2023,68,Schools,project,Stitó:s Lá:lém totí:lt Elementary Middle School,2022,51,3,54,49,0,0,5
+B2023,68,Schools,project,Burnaby North Secondary,2023,81,27,108,99,0,0,9
+B2023,68,Schools,project,Coast Salish Elementary,2023,19,24,43,38,0,0,5
+B2023,68,Schools,project,Eric Hamber Secondary,2024,53,53,106,94,0,0,12
+B2023,68,Schools,project,Victoria High School,2024,64,36,100,97,0,0,3
+B2023,68,Schools,project,Cowichan Secondary,2024,28,58,86,84,0,0,2
+B2023,68,Schools,project,Burke Mountain Secondary,2026,1,159,160,135,0,0,25
+B2023,68,Schools,project,Pineview Valley Elementary,2026,0,65,65,65,0,0,0
+B2023,68,Schools,project,George Pringle Secondary (formerly Westside Secondary),2027,5,101,106,103,0,0,3
+B2023,68,Schools,project,Seismic mitigation program,2030,1293,733,2026,2026,0,0,0
+B2023,68,Schools,subtotal,Total schools,,2017,1298,3315,3231,0,0,84
+B2023,68,Post-secondary,project,British Columbia Institute of Technology – Health Sciences Centre for Advanced Simulation,2022,82,7,89,66,0,0,23
+B2023,68,Post-secondary,project,Simon Fraser University – Student Housing,2023,110,2,112,73,0,0,39
+B2023,68,Post-secondary,project,University of Victoria – Student Housing,2023,143,88,231,128,0,0,103
+B2023,68,Post-secondary,project,Okanagan College – Student Housing,2024,5,70,75,74,0,0,1
+B2023,68,Post-secondary,project,British Columbia Institute of Technology – Student Housing,2024,14,106,120,108,0,0,12
+B2023,68,Post-secondary,project,Capilano University – Student Housing,2024,3,55,58,41,0,0,17
+B2023,68,Post-secondary,project,North Island College – Student Housing,2024,1,77,78,76,0,0,2
+B2023,68,Post-secondary,project,Royal Roads University - West Shore Learning Centre,2024,24,76,100,80,0,0,20
+B2023,68,Post-secondary,project,University of the Fraser Valley – Student Housing,2024,0,75,75,63,0,0,12
+B2023,68,Post-secondary,project,University of Victoria – Engineering and Computer Science Building Expansion,2024,5,85,90,65,0,0,25
+B2023,68,Post-secondary,project,The University of British Columbia – School of Biomedical Engineering,2025,10,129,139,25,0,0,114
+B2023,68,Post-secondary,project,Vancouver Island University – Student Housing and Dining,2025,0,88,88,87,0,0,1
+B2023,68,Post-secondary,project,Douglas College – Academic and Student Housing,2027,0,293,293,203,0,0,90
+B2023,68,Post-secondary,project,British Columbia Institute of Technology – Trades and Technology Complex,2027,0,178,178,152,0,0,26
+B2023,68,Post-secondary,subtotal,Total post-secondary institutions,,397,1329,1726,1241,0,0,485
+B2023,68,Health,project,Royal Columbian Hospital Redevelopment – Phase 1,2020,247,4,251,242,0,0,9
+B2023,68,Health,project,Red Fish Healing Centre for Mental Health and Addiction,2021,127,4,131,131,0,0,0
+B2023,68,Health,project,Vancouver General Hospital – Operating Rooms Renewal – Phase 1,2021,101,1,102,35,0,0,67
+B2023,68,Health,project,Peace Arch Hospital Renewal,2022,85,6,91,8,0,0,83
+B2023,68,Health,project,Penticton Regional Hospital Patient Care Tower – Direct procurement,2022,63,13,76,18,0,0,58
+B2023,68,Health,project,Penticton Regional Hospital Patient Care Tower – P3 contract,2019,232,0,232,0,139,0,93
+B2023,68,Health,project,Dogwood Lodge Long-term Care Home Replacement,2023,44,21,65,0,0,0,65
+B2023,68,Health,project,Lions Gate Hospital – New Acute Care Facility,2024,86,224,310,144,0,0,166
+B2023,68,Health,project,Stuart Lake Hospital Replacement,2024,38,120,158,140,0,0,18
+B2023,68,Health,project,Nanaimo Regional General Hospital ICU/HAU Redevelopment,2024,20,40,60,22,0,0,38
+B2023,68,Health,project,Royal Inland Hospital Phil and Jennie Gaglardi Tower – Direct procurement,2026,104,25,129,39,0,0,90
+B2023,68,Health,project,Royal Inland Hospital Phil and Jennie Gaglardi Tower – P3 contract,2022,286,2,288,0,164,0,124
+B2023,68,Health,project,Mills Memorial Hospital Replacement,2026,303,330,633,513,0,0,120
+B2023,69,Health,project,Royal Columbian Hospital Redevelopment Phases 2 & 3,2026,338,906,1244,1182,0,0,62
+B2023,69,Health,project,Cowichan District Hospital Replacement,2027,31,1415,1446,1148,0,0,298
+B2023,69,Health,project,New St Paul's Hospital,2027,437,1743,2180,1327,0,0,853
+B2023,69,Health,project,Burnaby Hospital Redevelopment - Phase 1,2027,34,578,612,578,0,0,34
+B2023,69,Health,project,Dawson Creek and District Hospital Replacement,2027,13,365,378,247,0,0,131
+B2023,69,Health,project,New Surrey Hospital and BC Cancer Centre,2027,7,1717,1724,1664,0,0,60
+B2023,69,Health,project,Western Communities Long Term Care,2027,0,224,224,157,0,0,67
+B2023,69,Health,project,Centre for Children and Youth Living with Health Complexity,2028,1,221,222,193,0,0,29
+B2023,69,Health,project,Cariboo Memorial Hospital Redevelopment,2028,12,355,367,270,0,0,97
+B2023,69,Health,project,St. Vincent's Heather Long-Term Care,2028,0,207,207,207,0,0,0
+B2023,69,Health,project,Vancouver General Hospital – Operating Rooms Renewal – Phase 2,2028,0,332,332,312,0,0,20
+B2023,69,Health,project,Richmond Hospital Redevelopment,2031,2,859,861,791,0,0,70
+B2023,69,Health,project,Clinical and Systems Transformation,2025,650,104,754,702,0,0,52
+B2023,69,Health,project,iHealth Project – Vancouver Island Health Authority,2025,131,24,155,55,0,0,100
+B2023,69,Health,subtotal,Total health facilities,,3392,9840,13232,10125,303,0,2804
+B2023,69,Transportation,project,Highway 91 Alex Fraser Bridge Capacity Improvements,2019,66,4,70,37,0,33,0
+B2023,69,Transportation,project,Highway 1 Illecillewaet Four-Laning and Brake Check improvements,2021,73,2,75,59,0,16,0
+B2023,69,Transportation,project,Highway 1 Lower Lynn Corridor improvements,2021,174,0,174,77,0,66,31
+B2023,69,Transportation,project,Highway 99 10-Mile Slide,2021,72,12,84,84,0,0,0
+B2023,69,Transportation,project,Highway 4 Kennedy Hill Safety Improvements,2022,52,2,54,40,0,14,0
+B2023,69,Transportation,project,Highway 14 Corridor improvements,2023,62,15,77,48,0,29,0
+B2023,69,Transportation,project,Highway 1 Chase Four-Laning,2023,84,136,220,208,0,12,0
+B2023,69,Transportation,project,Highway 1 Salmon Arm West,2023,85,70,155,124,0,31,0
+B2023,69,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor improvements,2023,235,25,260,87,0,82,91
+B2023,69,Transportation,project,Kootenay Lake ferry service upgrade,2023,44,41,85,68,0,17,0
+B2023,69,Transportation,project,West Fraser Road Realignment,2023,58,45,103,103,0,0,0
+B2023,69,Transportation,project,Highway 1 Quartz Creek Bridge Replacement,2024,55,66,121,71,0,50,0
+B2023,69,Transportation,project,Highway 1 Ford Road to Tappen Valley Road Four-Laning,2024,34,209,243,161,0,82,0
+B2023,69,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,440,161,601,386,0,215,0
+B2023,69,Transportation,project,Pattullo Bridge Replacement,2024,638,739,1377,1076,301,0,0
+B2023,69,Transportation,project,Highway 5 Corridor,2024,58,292,350,350,0,0,0
+B2023,69,Transportation,project,BC Transit Victoria HandyDART Facility,2025,17,43,60,26,0,21,13
+B2023,69,Transportation,project,Highway 1 216th - 264th Street widening,2025,45,300,345,226,0,96,23
+B2023,69,Transportation,project,Highway 1 R.W. Bruhn Bridge,2025,33,192,225,134,0,91,0
+B2023,69,Transportation,project,Highway 7 Widening - 266th St to 287th St,2025,16,90,106,77,0,29,0
+B2023,69,Transportation,project,"Highway 99 / Steveston Interchange, Transit & Cycling Improvements",2025,30,107,137,137,0,0,0
+B2023,69,Transportation,project,Highway 17 Keating Cross Overpass,2025,10,67,77,58,0,17,2
+B2023,69,Transportation,project,Broadway Subway,2026,983,1844,2827,1380,450,897,100
+B2023,69,Transportation,project,Surrey Langley Skytrain Project,2028,53,3957,4010,2476,0,1306,228
+B2023,69,Transportation,project,Fraser River Tunnel Project,2030,39,4109,4148,4148,0,0,0
+B2023,69,Transportation,subtotal,Total transportation,,3456,12528,15984,11641,751,3104,488
+B2023,69,Other taxpayer-supported,project,Stanley New Fountain Hotel (Affordable Rental Housing),2023,69,0,69,19,0,0,50
+B2023,69,Other taxpayer-supported,project,13583 81st Ave (Affordable Rental Housing),2023,37,13,50,37,0,0,13
+B2023,69,Other taxpayer-supported,project,Crosstown - Supportive Housing Fund and Community Housing Fund,2024,32,40,72,61,0,0,11
+B2023,69,Other taxpayer-supported,project,58 W Hastings (Supportive Housing Fund),2024,16,142,158,61,0,19,78
+B2023,69,Other taxpayer-supported,project,Clark & 1st Ave (Affordable Rental Housing),2026,7,102,109,75,0,0,34
+B2023,69,Other taxpayer-supported,project,Nanaimo Correctional Centre Replacement,2024,74,107,181,181,0,0,0
+B2023,69,Other taxpayer-supported,project,Royal BC Museum – Collections and Research Building,2025,21,203,224,224,0,0,0
+B2023,69,Other taxpayer-supported,subtotal,Total other,,256,607,863,658,0,19,186
+B2023,69,Total,aggregate,Total taxpayer-supported,,9518,25602,35120,26896,1054,3123,4047
+B2023,70,Power,project,BC Hydro – UBC load increase stage 2 project,2020,53,3,56,56,0,0,0
+B2023,70,Power,project,BC Hydro – Bridge River 2 upgrade units 7 and 8 project,2021,74,4,78,78,0,0,0
+B2023,70,Power,project,BC Hydro – LNG Canada load interconnection project,2021,81,1,82,58,0,0,24
+B2023,70,Power,project,BC Hydro – Peace Region Electricity Supply (PRES) project,2021,217,2,219,219,0,,0
+B2023,70,Power,project,BC Hydro – Mica replace units 1 to 4 generator transformers project,2022,72,8,80,80,0,0,0
+B2023,70,Power,project,BC Hydro – G.M. Shrum G1 to 10 control system upgrade,2023,67,8,75,75,0,0,0
+B2023,70,Power,project,BC Hydro – 5L063 Telkwa relocation project,2023,44,22,66,66,0,0,0
+B2023,70,Power,project,BC Hydro – Lake Buntzen 1 Coquitlam Tunnel Gates Refurbishment project,2023,38,29,67,67,0,0,0
+B2023,70,Power,project,BC Hydro – Mount Lehman substation upgrade project,2023,51,7,58,58,0,0,0
+B2023,70,Power,project,BC Hydro – Street light replacement program,2023,51,24,75,75,0,0,0
+B2023,70,Power,project,BC Hydro – Various Sites - NERC Critical Infrastructure Protection implementation project for cyber assets,2023,36,24,60,60,0,0,0
+B2023,70,Power,project,BC Hydro – Wahleach refurbish generator project,2023,41,10,51,51,0,0,0
+B2023,70,Power,project,BC Hydro – Capilano substation upgrade project,2024,52,35,87,87,0,0,0
+B2023,70,Power,project,BC Hydro – Mica modernize controls project,2024,44,12,56,56,0,0,0
+B2023,70,Power,project,BC Hydro – Vancouver Island radio system project,2024,39,14,53,53,0,0,0
+B2023,70,Power,project,BC Hydro – Natal - 60-138 kV switchyard upgrade project,2025,19,65,84,84,0,0,0
+B2023,70,Power,project,BC Hydro – Site C project,2025,10464,5536,16000,16000,0,0,0
+B2023,70,Power,project,BC Hydro – Sperling substation (SPG) metalclad switchgear replacement project,2026,32,44,76,76,0,0,0
+B2023,70,Power,project,BC Hydro – Treaty Creek Terminal - Transmission Load Interconnection (KSM) project,2026,25,84,109,72,0,0,37
+B2023,70,Power,project,BC Hydro – Mainwaring station upgrade project,2026,10,144,154,154,0,0,0
+B2023,70,Power,subtotal,Total power generation and transmission,,11510,6076,17586,17525,0,0,61
+B2023,70,Total,aggregate,Total self-supported,,11510,6076,17586,17525,0,0,61
+B2023,70,Total,aggregate,Total $50 million projects,,21028,31678,52706,44421,1054,3123,4108
+B2024,59,Schools,project,Centennial Secondary,2017,59,2,61,61,0,0,0
+B2024,59,Schools,project,Grandview Heights Secondary,2021,79,4,83,63,0,0,20
+B2024,59,Schools,project,New Westminster Secondary,2021,95,12,107,107,0,0,0
+B2024,59,Schools,project,Handsworth Secondary,2022,67,2,69,69,0,0,0
+B2024,59,Schools,project,Pexsisen Elementary and Centre Mountain Lellum Middle,2022,89,0,89,89,0,0,0
+B2024,59,Schools,project,Quesnel Junior School,2022,47,5,52,52,0,0,0
+B2024,59,Schools,project,Stitó:s Lá:lém totí:lt Elementary Middle School,2022,52,2,54,49,0,0,5
+B2024,59,Schools,project,Coast Salish Elementary,2023,26,17,43,38,0,0,5
+B2024,59,Schools,project,Burnaby North Secondary,2024,99,9,108,99,0,0,9
+B2024,59,Schools,project,Cowichan Secondary,2024,56,30,86,84,0,0,2
+B2024,59,Schools,project,Eric Hamber Secondary,2024,82,24,106,94,0,0,12
+B2024,59,Schools,project,Victoria High School,2024,93,7,100,97,0,0,3
+B2024,59,Schools,project,Cedar Hill Middle,2025,6,48,54,50,0,0,4
+B2024,59,Schools,project,North East Latimer Elementary,2025,1,51,52,52,0,0,0
+B2024,59,Schools,project,Burke Mountain Secondary,2026,9,151,160,135,0,0,25
+B2024,59,Schools,project,Carson Elementary,2026,0,61,61,61,0,0,0
+B2024,59,Schools,project,New East Side Elementary,2026,0,59,59,59,0,0,0
+B2024,59,Schools,project,New Cloverley Elementary,2026,1,63,64,61,0,0,3
+B2024,59,Schools,project,Pineview Valley Elementary,2026,1,64,65,65,0,0,0
+B2024,59,Schools,project,George Pringle Secondary (formerly Westside Secondary),2027,8,116,124,121,0,0,3
+B2024,59,Schools,project,La Vallée (Pemberton) Elementary,2027,0,66,66,66,0,0,0
+B2024,59,Schools,project,Prince Rupert Middle,2027,0,127,127,127,0,0,0
+B2024,59,Schools,project,Guildford Park Secondary,2028,0,65,65,60,0,0,5
+B2024,59,Schools,project,Tamanawis Secondary,2028,0,57,57,52,0,0,5
+B2024,59,Schools,project,Seismic mitigation program,2030,1482,544,2026,2026,0,0,0
+B2024,59,Schools,subtotal,Total schools,,2352,1586,3938,3837,0,0,101
+B2024,59,Post-secondary,project,Simon Fraser University – Student Housing,2023,111,0,111,73,0,0,38
+B2024,59,Post-secondary,project,University of Victoria – Student Housing,2023,229,12,241,128,0,0,113
+B2024,59,Post-secondary,project,Capilano University – Student Housing,2024,6,52,58,41,0,0,17
+B2024,59,Post-secondary,project,Okanagan College – Student Housing,2024,29,46,75,74,0,0,1
+B2024,59,Post-secondary,project,The University of British Columbia – Brock Commons Phase 2- Student Housing,2024,125,40,165,2,0,0,163
+B2024,59,Post-secondary,project,The University of British Columbia – The Gateway Building,2024,96,99,195,0,0,0,195
+B2024,59,Post-secondary,project,The University of British Columbia – Recreation Centre North,2024,37,31,68,0,0,0,68
+B2024,59,Post-secondary,project,British Columbia Institute of Technology – Student Housing,2025,56,86,142,129,0,0,13
+B2024,59,Post-secondary,project,North Island College – Student Housing,2025,13,65,78,76,0,0,2
+B2024,59,Post-secondary,project,Royal Roads University – West Shore Learning Centre,2025,49,57,106,80,0,0,26
+B2024,59,Post-secondary,project,The University of British Columbia – School of Biomedical Engineering,2025,51,88,139,25,0,0,114
+B2024,59,Post-secondary,project,University of the Fraser Valley – Student Housing,2025,2,103,105,88,0,0,17
+B2024,59,Post-secondary,project,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,2026,18,101,119,0,0,0,119
+B2024,59,Post-secondary,project,University of Victoria – Engineering and Computer Science Building Expansion,2026,6,144,150,97,0,0,53
+B2024,59,Post-secondary,project,Vancouver Island University – Student Housing and Dining,2026,1,87,88,87,0,0,1
+B2024,59,Post-secondary,project,British Columbia Institute of Technology – Trades and Technology Complex,2027,3,175,178,152,0,0,26
+B2024,59,Post-secondary,project,Douglas College – Academic and Student Housing,2027,7,286,293,203,0,0,90
+B2024,59,Post-secondary,project,The University of British Columbia – Sauder School of Business Power House Expansion,2027,2,145,147,0,0,0,147
+B2024,60,Post-secondary,project,The University of British Columbia – UBCO Downtown Kelowna Project,2027,18,36,54,0,0,0,54
+B2024,60,Post-secondary,project,Vancouver Community College – Centre for Clean Energy & Automotive Innovation,2027,0,291,291,271,0,0,20
+B2024,60,Post-secondary,subtotal,Total post-secondary institutions,,859,1944,2803,1526,0,0,1277
+B2024,60,Health,project,Royal Columbian Hospital Redevelopment – Phase 1,2020,247,4,251,242,0,0,9
+B2024,60,Health,project,Red Fish Healing Centre for Mental Health and Addiction,2021,129,2,131,131,0,0,0
+B2024,60,Health,project,Peace Arch Hospital Renewal,2022,86,1,87,8,0,0,79
+B2024,60,Health,project,Penticton Regional Hospital Patient Care Tower – Direct procurement,2022,65,11,76,18,0,0,58
+B2024,60,Health,project,Penticton Regional Hospital Patient Care Tower – P3 contract,2019,232,0,232,0,139,0,93
+B2024,60,Health,project,Dogwood Lodge Long-term Care Home Replacement,2023,61,4,65,0,0,0,65
+B2024,60,Health,project,Lions Gate Hospital – New Acute Care Facility,2024,204,106,310,144,0,0,166
+B2024,60,Health,project,Stuart Lake Hospital Replacement,2024,98,60,158,140,0,0,18
+B2024,60,Health,project,Clinical and Systems Transformation,2025,747,52,799,702,0,0,97
+B2024,60,Health,project,iHealth Project – Vancouver Island Health Authority,2025,139,16,155,55,0,0,100
+B2024,60,Health,project,Nanaimo Regional General Hospital – ICU/HAU Redevelopment,2025,33,27,60,22,0,0,38
+B2024,60,Health,project,University Hospital of Northern BC Redevelopment – Phase 1 (Site Preparation),2025,0,103,103,62,0,0,41
+B2024,60,Health,project,Mills Memorial Hospital Replacement,2026,526,107,633,513,0,0,120
+B2024,60,Health,project,Royal Columbian Hospital Redevelopment Phases 2 & 3,2026,618,626,1244,1182,0,0,62
+B2024,60,Health,project,Abbotsford Long-Term Care,2027,0,211,211,157,0,0,54
+B2024,60,Health,project,Campbell River Long-Term Care,2027,0,134,134,80,0,0,54
+B2024,60,Health,project,Cowichan District Hospital Replacement,2027,139,1307,1446,1148,0,0,298
+B2024,60,Health,project,Dawson Creek and District Hospital Replacement,2027,73,517,590,413,0,0,177
+B2024,60,Health,project,Delta Long-Term Care,2027,0,180,180,162,0,0,18
+B2024,60,Health,project,Nanaimo Long-Term Care,2027,0,286,286,172,0,0,114
+B2024,60,Health,project,New St. Paul's Hospital,2027,688,1492,2180,1327,0,0,853
+B2024,60,Health,project,Richmond Long-Term Care,2027,0,178,178,178,0,0,0
+B2024,60,Health,project,Royal Inland Hospital Phil and Jennie Gaglardi Tower – Direct procurement,2027,73,56,129,39,0,0,90
+B2024,60,Health,project,Royal Inland Hospital Phil and Jennie Gaglardi Tower – P3 contract,2022,288,0,288,0,164,0,124
+B2024,60,Health,project,Western Communities Long-Term Care,2027,0,224,224,157,0,0,67
+B2024,60,Health,project,Burnaby Hospital Redevelopment – Phase 1,2028,141,542,683,633,0,0,50
+B2024,60,Health,project,Centre for Children and Youth Living with Health Complexity,2028,3,264,267,224,0,0,43
+B2024,60,Health,project,St. Vincent's Heather Long-Term Care,2028,3,204,207,207,0,0,0
+B2024,60,Health,project,Cariboo Memorial Hospital Redevelopment,2029,40,327,367,257,0,0,110
+B2024,60,Health,project,Dr. F.W. Green Memorial Home,2029,0,156,156,94,0,0,62
+B2024,60,Health,project,New Surrey Hospital and BC Cancer Centre,2029,248,2633,2881,2816,0,0,65
+B2024,60,Health,project,St. Paul's Hospital Clinical Support and Research Centre,2029,0,638,638,332,0,0,306
+B2024,60,Health,project,Vancouver General Hospital – Operating Rooms Renewal – Phase 2,2029,23,309,332,312,0,0,20
+B2024,60,Health,project,Burnaby Hospital Redevelopment – Phase 2 and BC Cancer Centre,2030,0,1731,1731,1703,0,0,28
+B2024,60,Health,project,Richmond Hospital Redevelopment,2031,15,846,861,791,0,0,70
+B2024,60,Health,subtotal,Total health facilities,,4919,13354,18273,14421,303,0,3549
+B2024,61,Transportation,project,Highway 91 Alex Fraser Bridge Capacity Improvements,2019,67,3,70,37,0,33,0
+B2024,61,Transportation,project,Highway 1 Illecillewaet Four-Laning and Brake Check improvements,2021,74,0,74,58,0,16,0
+B2024,61,Transportation,project,Highway 99 10-Mile Slide,2021,82,2,84,84,0,0,0
+B2024,61,Transportation,project,Highway 4 Kennedy Hill Safety Improvements,2022,54,0,54,40,0,14,0
+B2024,61,Transportation,project,Highway 14 Corridor improvements,2023,68,9,77,48,0,29,0
+B2024,61,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor improvements,2023,243,17,260,87,0,82,91
+B2024,61,Transportation,project,West Fraser Road Realignment,2023,69,25,94,94,0,0,0
+B2024,61,Transportation,project,Highway 1 Corridor – Falls Creek,2024,34,109,143,143,0,0,0
+B2024,61,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,571,30,601,386,0,215,0
+B2024,61,Transportation,project,Highway 1 Quartz Creek Bridge Replacement,2024,82,37,119,69,0,50,0
+B2024,61,Transportation,project,Highway 5 Corridor,2024,207,143,350,350,0,0,0
+B2024,61,Transportation,project,Pattullo Bridge Replacement,2024,821,556,1377,1076,301,0,0
+B2024,61,Transportation,project,BC Transit Victoria HandyDART Facility,2025,33,51,84,41,0,21,22
+B2024,61,Transportation,project,Highway 1 Chase Four-Laning,2025,116,80,196,184,0,12,0
+B2024,61,Transportation,project,Highway 1 Corridor – Nicomen Bridge,2025,18,126,144,144,0,0,0
+B2024,61,Transportation,project,Highway 1 Salmon Arm West,2025,90,50,140,109,0,31,0
+B2024,61,Transportation,project,Highway 7 Widening – 266th St. to 287th St.,2025,42,88,130,101,0,29,0
+B2024,61,Transportation,project,Highway 17 Keating Cross Overpass,2025,24,53,77,58,0,17,2
+B2024,61,Transportation,project,"Highway 99 / Steveston Interchange, Transit & Cycling Improvements",2025,53,84,137,137,0,0,0
+B2024,61,Transportation,project,Kootenay Lake ferry service upgrade,2025,58,27,85,68,0,17,0
+B2024,61,Transportation,project,Blackwater North Fraser Slide,2026,2,201,203,203,0,0,0
+B2024,61,Transportation,project,Broadway Subway,2026,1346,1481,2827,1380,450,897,100
+B2024,61,Transportation,project,Cottonwood Hill at Highway 97 Slide,2026,3,332,335,335,0,0,0
+B2024,61,Transportation,project,Highway 1 216th St. to 264th St. widening,2026,79,266,345,226,0,96,23
+B2024,61,Transportation,project,Highway 1 Ford Road to Tappen Valley Road Four-Laning,2026,61,182,243,161,0,82,0
+B2024,61,Transportation,project,Highway 1 Fraser Valley Corridor Improvements Mount Lehman Road to Highway 11 Site Preparation,2026,0,100,100,100,0,0,0
+B2024,61,Transportation,project,Highway 1 Selkirk,2026,5,124,129,97,0,32,0
+B2024,61,Transportation,project,Highway 95 Bridge Replacement,2026,0,90,90,61,0,29,0
+B2024,61,Transportation,project,Belleville Terminal Redevelopment,2027,4,300,304,262,0,42,0
+B2024,61,Transportation,project,Highway 1 Goldstream Safety Improvements,2027,15,147,162,162,0,0,0
+B2024,61,Transportation,project,Highway 1 Jumping Creek to MacDonald,2027,12,233,245,199,0,46,0
+B2024,61,Transportation,project,Highway 1 R.W. Bruhn Bridge,2027,41,214,255,164,0,91,0
+B2024,61,Transportation,project,Highway 1 Fraser Valley Corridor Improvements 264th St. to Mount Lehman Road,2028,48,2292,2340,2340,0,0,0
+B2024,61,Transportation,project,Surrey Langley SkyTrain Project,2028,191,3819,4010,2476,0,1306,228
+B2024,61,Transportation,project,Fraser River Tunnel Project,2030,77,4071,4148,4148,0,0,0
+B2024,61,Transportation,subtotal,Total transportation,,4690,15342,20032,15628,751,3187,466
+B2024,61,Housing,project,Stanley New Fountain,2023,77,1,78,9,0,0,69
+B2024,61,Housing,project,Crosstown,2024,54,18,72,61,0,0,11
+B2024,61,Housing,project,58 W Hastings,2024,63,95,158,67,0,19,72
+B2024,61,Housing,project,1015 Hastings St. Development,2025,29,122,151,110,0,22,19
+B2024,61,Housing,project,128 to 134 East Cordova St.,2025,10,156,166,36,0,27,103
+B2024,61,Housing,project,320 Hastings St. E. Redevelopment,2025,0,86,86,49,0,5,32
+B2024,61,Housing,project,Clark & 1st Ave,2026,8,101,109,75,0,0,34
+B2024,61,Housing,subtotal,Total housing,,241,579,820,407,0,73,340
+B2024,62,Other taxpayer-supported,project,Nanaimo Correctional Centre Replacement,2024,160,21,181,181,0,0,0
+B2024,62,Other taxpayer-supported,project,Royal BC Museum – Collections and Research Building,2025,63,207,270,270,0,0,0
+B2024,62,Other taxpayer-supported,subtotal,Total other taxpayer-supported,,223,228,451,451,0,0,0
+B2024,62,Total,aggregate,Total taxpayer-supported,,13284,33033,46317,36270,1054,3260,5733
+B2024,62,Power,project,BC Hydro – LNG Canada load interconnection project,2021,81,1,82,58,0,0,24
+B2024,62,Power,project,BC Hydro – Mica replace units 1 - 4 generator transformers project,2022,77,12,89,89,0,0,0
+B2024,62,Power,project,BC Hydro – 5L063 Telkwa relocation project,2023,50,3,53,53,0,0,0
+B2024,62,Power,project,BC Hydro – Street light replacement program,2023,58,5,63,63,0,0,0
+B2024,62,Power,project,BC Hydro – Various Sites - NERC Critical Infrastructure Protection implementation project for cyber assets,2023,50,6,56,56,0,0,0
+B2024,62,Power,project,BC Hydro – Lake Buntzen 1 Coquitlam Tunnel Gates Refurbishment project,2023,59,8,67,67,0,0,0
+B2024,62,Power,project,BC Hydro – Wahleach refurbish generator project,2023,54,7,61,61,0,0,0
+B2024,62,Power,project,BC Hydro – Capilano substation upgrade project,2024,66,21,87,87,0,0,0
+B2024,62,Power,project,BC Hydro – G.M. Shrum G1 to 10 control system upgrade,2024,69,6,75,75,0,0,0
+B2024,62,Power,project,BC Hydro – Mica modernize controls project,2024,51,5,56,56,0,0,0
+B2024,62,Power,project,BC Hydro – Vancouver Island radio system project,2024,46,7,53,53,0,0,0
+B2024,62,Power,project,BC Hydro – Natal - 60-138 kV switchyard upgrade project,2025,46,55,101,101,0,0,0
+B2024,62,Power,project,BC Hydro – Ruskin - left abutment slope sinkhole remediation project,2025,18,53,71,71,0,0,0
+B2024,62,Power,project,BC Hydro – Site C project,2025,12893,3107,16000,16000,0,0,0
+B2024,62,Power,project,BC Hydro – Burrard switchyard - control building upgrade project,2026,4,53,57,57,0,0,0
+B2024,62,Power,project,BC Hydro – Mainwaring station upgrade project,2026,25,129,154,154,0,0,0
+B2024,62,Power,project,BC Hydro – Sperling substation metalclad switchgear replacement project,2026,45,31,76,76,0,0,0
+B2024,62,Power,project,BC Hydro – Treaty Creek Terminal - Transmission Load Interconnection (KSM) project,2027,41,68,109,72,0,0,37
+B2024,62,Power,project,BC Hydro – Kootenay Canal modernize controls project,2028,6,55,61,61,0,0,0
+B2024,62,Power,project,BC Hydro – Peace to Kelly Lake stations sustainment project,2028,52,292,344,344,0,0,0
+B2024,62,Power,project,BC Hydro – Prince George to Terrace capacitors project,2028,27,555,582,481,0,97,4
+B2024,62,Power,project,BC Hydro – John Hart dam seismic upgrade project,2029,161,752,913,913,0,0,0
+B2024,62,Power,project,BC Hydro – Bridge River 1 replace units 1-4 generators / governors project,2030,16,297,313,313,0,0,0
+B2024,62,Power,subtotal,Total power generation and transmission,,13995,5528,19523,19361,0,97,65
+B2024,62,Other self-supported,project,ICBC Head Office Relocation,2028,0,164,164,164,0,0,0
+B2024,62,Total,aggregate,Total self-supported,,13995,5692,19687,19525,0,97,65
+B2024,62,Total,aggregate,Total $50 million projects,,27279,38725,66004,55795,1054,3357,5798
+B2025,54,Schools,project,Centennial Secondary,2017,60,1,61,61,0,0,0
+B2025,54,Schools,project,New Westminster Secondary,2021,97,10,107,107,0,0,0
+B2025,54,Schools,project,Handsworth Secondary,2022,68,0,68,68,0,0,0
+B2025,54,Schools,project,Quesnel Junior School,2022,48,4,52,52,0,0,0
+B2025,54,Schools,project,Stitó:s Lá:lém totí:lt Elementary Middle School,2022,52,2,54,49,0,0,5
+B2025,54,Schools,project,Coast Salish Elementary,2023,28,15,43,38,0,0,5
+B2025,54,Schools,project,Burnaby North Secondary,2024,117,0,117,108,0,0,9
+B2025,54,Schools,project,Eric Hamber Secondary,2024,93,13,106,94,0,0,12
+B2025,54,Schools,project,Victoria High School,2024,99,1,100,97,0,0,3
+B2025,54,Schools,project,Cedar Hill Middle,2025,27,27,54,50,0,0,4
+B2025,54,Schools,project,Cowichan Secondary,2025,81,5,86,84,0,0,2
+B2025,54,Schools,project,Henry Hudson Elementary,2025,29,31,60,49,0,0,11
+B2025,54,Schools,project,North East Latimer Elementary,2025,17,35,52,52,0,0,0
+B2025,54,Schools,project,Burke Mountain Secondary,2026,59,101,160,135,0,0,25
+B2025,54,Schools,project,Carson Elementary,2026,12,49,61,61,0,0,0
+B2025,54,Schools,project,New East Side Elementary,2026,1,58,59,59,0,0,0
+B2025,54,Schools,project,New Cloverley Elementary,2026,8,56,64,61,0,0,3
+B2025,54,Schools,project,Sníne Elementary - (formerly Pineview Valley Elementary),2026,16,49,65,65,0,0,0
+B2025,54,Schools,project,George Pringle Secondary - (formerly Westside Secondary),2027,28,96,124,121,0,0,3
+B2025,54,Schools,project,La Vallée (Pemberton) Elementary,2027,2,64,66,66,0,0,0
+B2025,54,Schools,project,Prince Rupert Middle,2027,3,124,127,127,0,0,0
+B2025,54,Schools,project,Smith Middle and Secondary,2027,0,306,306,306,0,0,0
+B2025,54,Schools,project,Cameron Elementary,2028,0,68,68,68,0,0,0
+B2025,54,Schools,project,Guildford Park Secondary,2028,1,64,65,60,0,0,5
+B2025,54,Schools,project,John Diefenbaker Elementary,2028,0,53,53,53,0,0,0
+B2025,54,Schools,project,Mission Secondary,2028,1,175,176,175,0,0,1
+B2025,54,Schools,project,Montgomery Middle,2028,0,87,87,87,0,0,0
+B2025,54,Schools,project,Pitt Meadows Secondary,2028,0,144,144,144,0,0,0
+B2025,54,Schools,project,Tamanawis Secondary,2028,2,55,57,52,0,0,5
+B2025,54,Schools,project,Fleetwood Park Secondary,2029,0,79,79,79,0,0,0
+B2025,54,Schools,project,Olympic Village Elementary,2029,1,150,151,151,0,0,0
+B2025,54,Schools,project,Seismic mitigation program,2030,1764,262,2026,2026,0,0,0
+B2025,54,Schools,subtotal,Total schools,,2714,2184,4898,4805,0,0,93
+B2025,55,Post-secondary,project,Simon Fraser University – Student Housing,2023,114,1,115,73,0,0,42
+B2025,55,Post-secondary,project,University of Victoria – Student Housing,2023,242,1,243,128,0,0,115
+B2025,55,Post-secondary,project,The University of British Columbia – Brock Commons Phase 2 - Student Housing,2024,162,0,162,2,0,0,160
+B2025,55,Post-secondary,project,British Columbia Institute of Technology – Student Housing,2025,120,24,144,129,0,0,15
+B2025,55,Post-secondary,project,Capilano University – Student Housing,2025,24,34,58,41,0,0,17
+B2025,55,Post-secondary,project,North Island College – Student Housing,2025,46,32,78,76,0,0,2
+B2025,55,Post-secondary,project,Okanagan College – Student Housing,2025,57,18,75,73,0,0,2
+B2025,55,Post-secondary,project,Royal Roads University – West Shore Learning Centre,2025,81,27,108,80,0,0,28
+B2025,55,Post-secondary,project,Simon Fraser University – Digital Research Infrastructure Refresh - CEDAR,2025,22,64,86,25,0,41,20
+B2025,55,Post-secondary,project,The University of British Columbia – Recreation Centre North,2025,57,11,68,0,0,0,68
+B2025,55,Post-secondary,project,The University of British Columbia – School of Biomedical Engineering,2025,120,19,139,25,0,0,114
+B2025,55,Post-secondary,project,The University of British Columbia – The Gateway Building,2025,140,55,195,0,0,0,195
+B2025,55,Post-secondary,project,University of the Fraser Valley – Student Housing,2025,44,61,105,88,0,0,17
+B2025,55,Post-secondary,project,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,2026,41,78,119,0,0,0,119
+B2025,55,Post-secondary,project,University of Victoria – Engineering and Computer Science Building Expansion,2026,28,122,150,97,0,0,53
+B2025,55,Post-secondary,project,British Columbia Institute of Technology – Trades and Technology Complex,2027,8,210,218,186,0,1,31
+B2025,55,Post-secondary,project,Camosun College - Student Housing,2027,0,155,155,152,0,0,3
+B2025,55,Post-secondary,project,Capilano University – Squamish Student Housing,2027,43,12,55,48,0,0,7
+B2025,55,Post-secondary,project,Douglas College – Academic and Student Housing,2027,38,294,332,232,0,0,100
+B2025,55,Post-secondary,project,"Okanagan College – Centre for Food, Wine and Tourism",2027,1,56,57,52,0,0,5
+B2025,55,Post-secondary,project,Simon Fraser University – Student Housing Phase 3,2027,0,188,188,132,0,0,56
+B2025,55,Post-secondary,project,The University of British Columbia – Sauder School of Business Power House Expansion,2027,7,144,151,0,0,0,151
+B2025,55,Post-secondary,project,The University of British Columbia – UBCO Downtown Kelowna Project,2027,22,32,54,0,0,0,54
+B2025,55,Post-secondary,project,Vancouver Community College – Centre for Clean Energy & Automotive Innovation,2027,11,304,315,295,0,0,20
+B2025,55,Post-secondary,project,Vancouver Island University – Student Housing and Dining,2027,4,103,107,106,0,0,1
+B2025,55,Post-secondary,project,The University of British Columbia – Student Housing - Lower Mall Precinct,2029,1,559,560,300,0,0,260
+B2025,55,Post-secondary,project,The University of British Columbia – Canada's Immuno-Engineering and Biomanufacturing Hub: Advanced Therapeutics Manufacturing Facility,2030,5,65,70,22,0,42,6
+B2025,55,Post-secondary,subtotal,Total post-secondary institutions,,1438,2669,4107,2362,0,84,1661
+B2025,55,Health,project,Royal Columbian Hospital Redevelopment – Phase 1,2020,247,4,251,242,0,0,9
+B2025,55,Health,project,Red Fish Healing Centre for Mental Health and Addiction,2021,129,2,131,131,0,0,0
+B2025,55,Health,project,Penticton Regional Hospital Patient Care Tower – Direct procurement,2022,65,11,76,18,0,0,58
+B2025,55,Health,project,Penticton Regional Hospital Patient Care Tower – P3 contract,2019,232,0,232,0,139,0,93
+B2025,55,Health,project,Dogwood Lodge Long-term Care Home Replacement,2023,63,2,65,0,0,0,65
+B2025,55,Health,project,Lions Gate Hospital – New Acute Care Facility,2024,265,61,326,160,0,0,166
+B2025,56,Health,project,Stuart Lake Hospital Replacement,2024,143,15,158,140,0,0,18
+B2025,56,Health,project,Clinical and Systems Transformation,2025,803,0,803,702,0,0,101
+B2025,56,Health,project,iHealth Project – Vancouver Island Health Authority,2025,155,0,155,55,0,0,100
+B2025,56,Health,project,Nanaimo Regional General Hospital – ICU/HAU Redevelopment,2025,38,22,60,22,0,0,38
+B2025,56,Health,project,Surrey Memorial Hospital - Hemodialysis Renal Centre,2025,13,72,85,84,0,0,1
+B2025,56,Health,project,Surrey Memorial Hospital – Interventional Cardiology and Interventional Radiology,2025,3,94,97,97,0,0,0
+B2025,56,Health,project,Burnaby Hospital Redevelopment – Phase 1,2026,304,329,633,599,0,0,34
+B2025,56,Health,project,Mills Memorial Hospital Replacement,2026,585,48,633,513,0,0,120
+B2025,56,Health,project,Royal Columbian Hospital Redevelopment Phases 2 & 3,2026,779,465,1244,1182,0,0,62
+B2025,56,Health,project,University Hospital of Northern BC Redevelopment Phase 1 – Site Preparation,2026,11,92,103,62,0,0,41
+B2025,56,Health,project,Abbotsford Long-Term Care,2027,22,189,211,157,0,0,54
+B2025,56,Health,project,Campbell River Long-Term Care,2027,0,134,134,80,0,0,54
+B2025,56,Health,project,Cowichan District Hospital Replacement,2027,425,1021,1446,1148,0,0,298
+B2025,56,Health,project,Dawson Creek and District Hospital Replacement,2027,225,365,590,413,0,0,177
+B2025,56,Health,project,Delta Long-Term Care,2027,3,177,180,162,0,0,18
+B2025,56,Health,project,Immunization BC Digital Platform,2027,53,22,75,75,0,0,0
+B2025,56,Health,project,Nanaimo Long-Term Care,2027,1,285,286,172,0,0,114
+B2025,56,Health,project,New St. Paul's Hospital,2027,1402,778,2180,1327,0,0,853
+B2025,56,Health,project,Richmond Long-Term Care,2027,0,178,178,178,0,0,0
+B2025,56,Health,project,Royal Inland Hospital Phil and Jennie Gaglardi Tower – Direct procurement,2027,108,61,169,79,0,0,90
+B2025,56,Health,project,Royal Inland Hospital Phil and Jennie Gaglardi Tower – P3 contract,2022,288,0,288,0,164,0,124
+B2025,56,Health,project,Western Communities Long-Term Care,2027,2,222,224,157,0,0,67
+B2025,56,Health,project,Centre for Children and Youth Living with Health Complexity,2028,21,289,310,224,0,0,86
+B2025,56,Health,project,East Kootenay Regional Hospital – Oncology and Renal Redevelopment,2028,0,59,59,0,0,0,59
+B2025,56,Health,project,Kamloops Cancer Centre,2028,0,359,359,314,0,0,45
+B2025,56,Health,project,Nanaimo Cancer Centre,2028,0,289,289,289,0,0,0
+B2025,56,Health,project,St. Vincent's Heather Long-Term Care,2028,5,202,207,207,0,0,0
+B2025,56,Health,project,Cariboo Memorial Hospital Redevelopment,2029,95,272,367,257,0,0,110
+B2025,56,Health,project,Chilliwack Long-Term Care,2029,7,267,274,246,0,0,28
+B2025,56,Health,project,Cottonwoods Long-Term Care Replacement,2029,0,187,187,112,0,0,75
+B2025,56,Health,project,Dr. F.W. Green Memorial Home,2029,1,155,156,94,0,0,62
+B2025,56,Health,project,New Surrey Hospital and BC Cancer Centre,2029,701,2180,2881,2816,0,0,65
+B2025,56,Health,project,St. Paul's Hospital Clinical Support and Research Centre,2029,18,620,638,332,0,0,306
+B2025,56,Health,project,Vancouver General Hospital – Operating Rooms Renewal - Phase 2,2029,63,269,332,312,0,0,20
+B2025,56,Health,project,Burnaby Hospital Redevelopment – Phase 2 and BC Cancer Centre,2030,8,1807,1815,1771,0,0,44
+B2025,56,Health,project,Squamish (Hilltop) Long-Term Care,2030,0,286,286,286,0,0,0
+B2025,56,Health,project,University Hospital of Northern BC Redevelopment Phase 2 – Acute Care Tower,2031,0,1579,1579,1246,0,0,333
+B2025,56,Health,project,Richmond Hospital Redevelopment,2033,31,1928,1959,1889,0,0,70
+B2025,56,Health,subtotal,Total health facilities,,7314,15397,22711,18350,303,0,4058
+B2025,57,Transportation,project,Highway 99 10-Mile Slide,2021,83,5,88,88,0,0,0
+B2025,57,Transportation,project,Highway 4 Kennedy Hill Safety Improvements,2022,56,11,67,53,0,14,0
+B2025,57,Transportation,project,Highway 14 Corridor improvements,2023,75,2,77,48,0,29,0
+B2025,57,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor improvements,2023,250,10,260,87,0,82,91
+B2025,57,Transportation,project,West Fraser Road Realignment,2023,77,17,94,82,0,12,0
+B2025,57,Transportation,project,Highway 1 Corridor – Falls Creek,2024,85,58,143,72,0,71,0
+B2025,57,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,592,9,601,386,0,215,0
+B2025,57,Transportation,project,Highway 1 Quartz Creek Bridge Replacement,2024,100,19,119,69,0,50,0
+B2025,57,Transportation,project,Highway 5 Corridor,2024,245,105,350,119,0,231,0
+B2025,57,Transportation,project,BC Transit Victoria HandyDART Facility,2025,65,19,84,41,0,21,22
+B2025,57,Transportation,project,Highway 1 Chase Four-Laning,2025,140,56,196,184,0,12,0
+B2025,57,Transportation,project,Highway 1 Corridor – Nicomen Bridge,2025,72,72,144,89,0,55,0
+B2025,57,Transportation,project,Highway 1 Salmon Arm West,2025,92,48,140,109,0,31,0
+B2025,57,Transportation,project,Highway 7 Widening – 266th St. to 287th St.,2025,68,62,130,101,0,29,0
+B2025,57,Transportation,project,Highway 17 Keating Cross Overpass,2025,46,31,77,58,0,17,2
+B2025,57,Transportation,project,"Highway 99 / Steveston Interchange, Transit & Cycling Improvements",2025,66,71,137,137,0,0,0
+B2025,57,Transportation,project,Pattullo Bridge Replacement,2025,1022,615,1637,1637,0,0,0
+B2025,57,Transportation,project,Blackwater North Fraser Slide,2026,9,194,203,197,0,6,0
+B2025,57,Transportation,project,Cottonwood Hill at Highway 97 Slide,2026,21,314,335,323,0,12,0
+B2025,57,Transportation,project,Highway 1 216th St. to 264th St. widening,2026,90,255,345,249,0,96,0
+B2025,57,Transportation,project,Highway 1 Corridor – Tank Hill,2026,29,264,293,273,0,20,0
+B2025,57,Transportation,project,Highway 1 Ford Road to Tappen Valley Road Four-Laning,2026,121,122,243,161,0,82,0
+B2025,57,Transportation,project,Highway 1 Selkirk,2026,8,121,129,97,0,32,0
+B2025,57,Transportation,project,Highway 95 Bridge Replacement,2026,18,72,90,61,0,29,0
+B2025,57,Transportation,project,Kootenay Lake ferry service upgrade,2026,73,44,117,100,0,17,0
+B2025,57,Transportation,project,Broadway Subway,2027,1736,1218,2954,1957,0,897,100
+B2025,57,Transportation,project,Highway 1 Bus on Shoulder McKenzie to Colwood Interchange,2027,5,90,95,68,0,27,0
+B2025,57,Transportation,project,Highway 1 Goldstream Safety Improvements,2027,17,145,162,162,0,0,0
+B2025,57,Transportation,project,Highway 1 Jumping Creek to MacDonald,2027,43,202,245,199,0,46,0
+B2025,57,Transportation,project,Highway 1 R.W. Bruhn Bridge,2027,55,205,260,169,0,91,0
+B2025,57,Transportation,project,Belleville Terminal Redevelopment,2028,16,315,331,289,0,42,0
+B2025,57,Transportation,project,Highway 1 Fraser Valley Corridor Improvements 264th St. to Mount Lehman Road,2028,198,2142,2340,2340,0,0,0
+B2025,57,Transportation,project,Surrey Langley SkyTrain Project,2029,913,5083,5996,4441,0,1306,249
+B2025,57,Transportation,project,Fraser River Tunnel Project,2030,200,3948,4148,4148,0,0,0
+B2025,57,Transportation,project,Highway 1 Fraser Valley Corridor Improvements Mount Lehman Road to Highway 11,2031,49,2602,2651,2651,0,0,0
+B2025,57,Transportation,subtotal,Total transportation,,6735,18546,25281,21245,0,3572,464
+B2025,58,Housing,project,Stanley New Fountain,2023,77,1,78,9,0,0,69
+B2025,58,Housing,project,58 W Hastings,2024,153,7,160,67,0,21,72
+B2025,58,Housing,project,1015 Hastings St. Development,2025,77,74,151,110,0,22,19
+B2025,58,Housing,project,320 Hastings St. E. Redevelopment,2025,40,46,86,49,0,5,32
+B2025,58,Housing,project,Crosstown,2025,69,3,72,61,0,0,11
+B2025,58,Housing,project,128 to 134 East Cordova St.,2026,30,136,166,36,0,27,103
+B2025,58,Housing,project,1410 E King Edward Ave,2026,3,76,79,73,0,0,6
+B2025,58,Housing,project,296 Angela Drive,2026,85,136,221,142,0,48,31
+B2025,58,Housing,project,2086-2098 W 7th Ave,2027,3,105,108,92,0,0,16
+B2025,58,Housing,project,Clark & 1st Ave,2028,10,178,188,32,0,121,35
+B2025,58,Housing,project,1451 Bertram St,2029,1,119,120,120,0,0,0
+B2025,58,Housing,project,926 & 930 Pandora Ave,2029,2,138,140,130,0,0,10
+B2025,58,Housing,subtotal,Total housing,,550,1019,1569,921,0,244,404
+B2025,58,Other taxpayer-supported,project,Nanaimo Correctional Centre Replacement,2024,176,5,181,181,0,0,0
+B2025,58,Other taxpayer-supported,project,FIFA World Cup 2026 - Stadium Capital Improvements,2026,32,77,109,109,0,0,0
+B2025,58,Other taxpayer-supported,project,Royal BC Museum – Collections and Research Building,2026,133,137,270,270,0,0,0
+B2025,58,Other taxpayer-supported,project,Connect the Basin – high-speed internet infrastructure,2027,1,75,76,43,0,29,4
+B2025,58,Other taxpayer-supported,subtotal,Total other taxpayer-supported,,342,294,636,603,0,29,4
+B2025,58,Total,aggregate,Total taxpayer-supported,,19093,40109,59202,48286,303,3929,6684
+B2025,58,Power,project,BC Hydro – Mica replace units 1-4 generator transformers project,2022,79,10,89,89,0,0,0
+B2025,58,Power,project,BC Hydro – Various Sites - NERC Critical Infrastructure Protection implementation project for cyber assets,2023,55,6,61,61,0,0,0
+B2025,58,Power,project,BC Hydro – Lake Buntzen 1 Coquitlam tunnel gates refurbishment project,2023,63,11,74,74,0,0,0
+B2025,58,Power,project,BC Hydro – Wahleach refurbish generator project,2023,57,4,61,61,0,0,0
+B2025,58,Power,project,BC Hydro – Bridge River 1 - penstock concrete foundation refurbishment project,2024,56,9,65,65,0,0,0
+B2025,58,Power,project,BC Hydro – Capilano substation upgrade project,2024,72,5,77,77,0,0,0
+B2025,58,Power,project,BC Hydro – G.M. Shrum G1 to 10 control system upgrade,2024,71,5,76,76,0,0,0
+B2025,58,Power,project,BC Hydro – Mica modernize controls project,2025,55,1,56,56,0,0,0
+B2025,58,Power,project,BC Hydro – Natal - 60-138 kV switchyard upgrade project,2025,69,32,101,101,0,0,0
+B2025,58,Power,project,BC Hydro – Site C project,2025,14229,1771,16000,16000,0,0,0
+B2025,58,Power,project,BC Hydro – Vancouver Island radio system project,2025,51,7,58,57,0,0,1
+B2025,58,Power,project,BC Hydro – Various Sites - EV charging infrastructure implementation program,2025,67,6,73,55,0,10,8
+B2025,59,Power,project,BC Hydro – Mainwaring station upgrade project,2026,62,92,154,154,0,0,0
+B2025,59,Power,project,BC Hydro – Ruskin - left abutment slope sinkhole remediation project,2026,45,26,71,71,0,0,0
+B2025,59,Power,project,BC Hydro – Sperling substation metalclad switchgear replacement project,2026,56,20,76,76,0,0,0
+B2025,59,Power,project,BC Hydro – Fleetwood - Distribution load interconnection (SLS Servicing) project,2027,2,156,158,77,0,0,81
+B2025,59,Power,project,BC Hydro – Long Lake terminal station - transmission load interconnection project,2027,6,74,80,79,0,0,1
+B2025,59,Power,project,BC Hydro – Materials classification facility project,2027,21,55,76,76,0,0,0
+B2025,59,Power,project,BC Hydro – Minette - transmission load interconnection project,2027,4,68,72,52,0,0,20
+B2025,59,Power,project,BC Hydro – Ladore spillway seismic upgrade project,2028,37,336,373,373,0,0,0
+B2025,59,Power,project,BC Hydro – Treaty Creek Terminal - transmission load interconnection (KSM) project,2028,47,121,168,81,0,0,87
+B2025,59,Power,project,BC Hydro – Northwest - substations outage mitigation project,2028,22,67,89,87,0,0,2
+B2025,59,Power,project,BC Hydro – Peace to Kelly Lake stations sustainment project,2028,102,242,344,344,0,0,0
+B2025,59,Power,project,BC Hydro – Prince George to Terrace capacitors project,2028,121,461,582,481,0,97,4
+B2025,59,Power,project,BC Hydro – Burrard switchyard - control building upgrade project,2029,5,52,57,57,0,0,0
+B2025,59,Power,project,BC Hydro – John Hart dam seismic upgrade project,2029,303,609,912,912,0,0,0
+B2025,59,Power,project,BC Hydro – Kootenay Canal modernize controls project,2029,18,43,61,61,0,0,0
+B2025,59,Power,project,BC Hydro – Bridge River 1 replace units 1-4 generators/ governors project,2032,19,294,313,313,0,0,0
+B2025,59,Power,subtotal,Total power generation and transmission,,15794,4583,20377,20066,0,107,204
+B2025,59,Other self-supported,project,ICBC Head Office Relocation,2028,0,162,162,162,0,0,0
+B2025,59,Total,aggregate,Total self-supported,,15794,4745,20539,20228,0,107,204
+B2025,59,Total,aggregate,Total projects over $50 million,,34887,44854,79741,68514,303,4036,6888
+B2026,70,Schools,project,Centennial Secondary,2017,60,1,61,61,0,0,0
+B2026,70,Schools,project,New Westminster Secondary,2021,98,9,107,107,0,0,0
+B2026,70,Schools,project,Quesnel Junior School,2022,48,1,49,49,0,0,0
+B2026,70,Schools,project,Stitó:s Lá:lém totí:lt Elementary Middle School,2022,53,0,53,48,0,0,5
+B2026,70,Schools,project,Coast Salish Elementary,2023,28,10,38,33,0,0,5
+B2026,70,Schools,project,Burnaby North Secondary,2024,117,0,117,108,0,0,9
+B2026,70,Schools,project,Eric Hamber Secondary,2024,94,12,106,94,0,0,12
+B2026,70,Schools,project,Victoria High School,2024,100,0,100,97,0,0,3
+B2026,70,Schools,project,Cedar Hill Middle,2025,39,15,54,50,0,0,4
+B2026,70,Schools,project,Cowichan Secondary,2025,85,1,86,84,0,0,2
+B2026,70,Schools,project,Henry Hudson Elementary,2025,41,19,60,49,0,0,11
+B2026,70,Schools,project,North East Latimer Elementary,2025,37,15,52,52,0,0,0
+B2026,70,Schools,project,Carson Elementary,2026,33,28,61,61,0,0,0
+B2026,70,Schools,project,New Cloverley Elementary,2026,31,33,64,61,0,0,3
+B2026,70,Schools,project,Sníne Elementary - (formerly Pineview Valley Elementary),2026,39,26,65,65,0,0,0
+B2026,70,Schools,project,Burke Mountain Secondary,2027,86,74,160,135,0,0,25
+B2026,70,Schools,project,George Pringle Secondary - (formerly Westside Secondary),2027,73,51,124,121,0,0,3
+B2026,70,Schools,project,La Vallée (Pemberton) Elementary,2027,21,45,66,66,0,0,0
+B2026,70,Schools,project,New East Side Elementary,2027,11,48,59,59,0,0,0
+B2026,70,Schools,project,Prince Rupert Middle,2027,18,109,127,127,0,0,0
+B2026,70,Schools,project,Smith Middle and Secondary,2027,25,281,306,306,0,0,0
+B2026,70,Schools,project,Cameron Elementary,2028,4,64,68,68,0,0,0
+B2026,70,Schools,project,Guildford Park Secondary,2028,8,57,65,60,0,0,5
+B2026,70,Schools,project,John Diefenbaker Elementary,2028,3,50,53,53,0,0,0
+B2026,70,Schools,project,Mission Secondary,2028,7,169,176,175,0,0,1
+B2026,70,Schools,project,Montgomery Middle,2028,2,85,87,87,0,0,0
+B2026,70,Schools,project,Simcoe Elementary,2028,1,64,65,65,0,0,0
+B2026,70,Schools,project,Tamanawis Secondary,2028,7,50,57,52,0,0,5
+B2026,70,Schools,project,Clayton Heights Secondary,2029,0,90,90,89,0,0,1
+B2026,70,Schools,project,Fleetwood Park Secondary,2029,1,78,79,79,0,0,0
+B2026,70,Schools,project,Olympic Village Elementary,2029,2,149,151,151,0,0,0
+B2026,70,Schools,project,Pitt Meadows Secondary,2029,1,143,144,144,0,0,0
+B2026,70,Schools,project,Beausoleil (Landsdowne),2030,0,73,73,73,0,0,0
+B2026,70,Schools,project,Burtch Road Middle School,2030,0,101,101,101,0,0,0
+B2026,70,Schools,project,North Langford Secondary,2030,0,219,219,219,0,0,0
+B2026,70,Schools,project,Seismic mitigation program,2030,1910,116,2026,2026,0,0,0
+B2026,70,Schools,subtotal,Total schools,,3083,2286,5369,5275,0,0,94
+B2026,70,Post-secondary,project,University of Victoria – Student Housing,2023,243,0,243,128,0,0,115
+B2026,70,Post-secondary,project,Okanagan College – Student Housing,2024,72,2,74,73,0,0,1
+B2026,70,Post-secondary,project,British Columbia Institute of Technology – Student Housing,2025,143,1,144,129,0,0,15
+B2026,70,Post-secondary,project,North Island College – Student Housing,2025,77,1,78,76,0,0,2
+B2026,70,Post-secondary,project,Royal Roads University – West Shore Learning Centre,2025,103,5,108,88,0,0,20
+B2026,70,Post-secondary,project,Simon Fraser University – Digital Research Infrastructure Refresh - CEDAR,2025,88,3,91,25,0,41,25
+B2026,70,Post-secondary,project,University of the Fraser Valley – Student Housing,2025,101,6,107,88,0,0,19
+B2026,71,Post-secondary,project,The University of British Columbia – Recreation Centre North,2025,72,0,72,0,0,0,72
+B2026,71,Post-secondary,project,The University of British Columbia – School of Biomedical Engineering,2025,137,1,138,25,0,0,113
+B2026,71,Post-secondary,project,The University of British Columbia – The Gateway Building,2025,199,9,208,0,0,0,208
+B2026,71,Post-secondary,project,Capilano University – Student Housing,2026,44,14,58,41,0,0,17
+B2026,71,Post-secondary,project,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,2026,67,52,119,0,0,0,119
+B2026,71,Post-secondary,project,University of Victoria – Engineering and Computer Science Building Expansion,2026,79,71,150,97,0,0,53
+B2026,71,Post-secondary,project,Douglas College – Academic and Student Housing,2027,94,238,332,232,0,0,100
+B2026,71,Post-secondary,project,"Okanagan College – Centre for Food, Wine and Tourism",2027,12,46,58,52,0,0,6
+B2026,71,Post-secondary,project,Simon Fraser University – Student Housing Phase 3,2027,33,164,197,132,0,0,65
+B2026,71,Post-secondary,project,The University of British Columbia – Sauder School of Business Power House Expansion,2027,33,118,151,0,0,0,151
+B2026,71,Post-secondary,project,The University of British Columbia – UBCO Downtown Kelowna Project,2027,0,54,54,0,0,0,54
+B2026,71,Post-secondary,project,Vancouver Island University – Student Housing and Dining,2027,36,71,107,106,0,0,1
+B2026,71,Post-secondary,project,British Columbia Institute of Technology – Trades and Technology Complex,2028,18,200,218,186,0,1,31
+B2026,71,Post-secondary,project,Camosun College - Student Housing,2028,3,152,155,152,0,0,3
+B2026,71,Post-secondary,project,Capilano University – Squamish Student Housing,2028,53,2,55,48,0,0,7
+B2026,71,Post-secondary,project,The University of British Columbia – Canada's Immuno-Engineering and Biomanufacturing Hub: Advanced Therapeutics Manufacturing Facility,2028,6,64,70,22,0,42,6
+B2026,71,Post-secondary,project,Vancouver Community College – Centre for Clean Energy & Automotive Innovation,2028,75,240,315,295,0,0,20
+B2026,71,Post-secondary,project,The University of British Columbia – Student Housing - Lower Mall Precinct,2029,8,552,560,300,0,0,260
+B2026,71,Post-secondary,project,Kwantlen Polytechnic University – Student Housing and Dining,2030,1,142,143,118,0,0,25
+B2026,71,Post-secondary,project,Simon Fraser University – Medical School Permanent Facility,2030,1,520,521,496,0,0,25
+B2026,71,Post-secondary,subtotal,Total post-secondary institutions,,1798,2728,4526,2909,0,84,1533
+B2026,71,Health,project,Red Fish Healing Centre for Mental Health and Addiction,2021,130,1,131,131,0,0,0
+B2026,71,Health,project,Clinical and Systems Transformation,2025,844,0,844,702,0,0,142
+B2026,71,Health,project,iHealth Project – Vancouver Island Health Authority,2025,165,0,165,55,0,0,110
+B2026,71,Health,project,Lions Gate Hospital – New Acute Care Facility,2025,293,33,326,160,0,0,166
+B2026,71,Health,project,Ksyen Regional Hospital (formerly Mills Memorial Hospital Replacement),2025,627,6,633,510,0,0,123
+B2026,71,Health,project,Nanaimo Regional General Hospital – ICU/HAU Redevelopment,2025,45,15,60,22,0,0,38
+B2026,71,Health,project,Nats'oojeh Hospital and Health Centre (formerly Stuart Lake Hospital Replacement),2025,150,8,158,140,0,0,18
+B2026,71,Health,project,Surrey Memorial Hospital – Hemodialysis Renal Centre,2026,46,39,85,84,0,0,1
+B2026,71,Health,project,Surrey Memorial Hospital – Interventional Cardiology and Interventional Radiology,2026,42,55,97,97,0,0,0
+B2026,71,Health,project,University Hospital of Northern BC Redevelopment Phase 1 – Site Preparation,2026,45,58,103,62,0,0,41
+B2026,72,Health,project,Burnaby Hospital Redevelopment – Phase 1,2027,480,153,633,599,0,0,34
+B2026,72,Health,project,Cowichan District Hospital Replacement,2027,786,660,1446,1148,0,0,298
+B2026,72,Health,project,Dawson Creek and District Hospital Replacement,2027,388,202,590,413,0,0,177
+B2026,72,Health,project,Immunization BC Digital Platform,2027,64,11,75,75,0,0,0
+B2026,72,Health,project,New St. Paul's Hospital,2027,1795,471,2266,1413,0,0,853
+B2026,72,Health,project,Richmond Long-Term Care,2027,2,176,178,178,0,0,0
+B2026,72,Health,project,Royal Inland Hospital Phil and Jennie Gaglardi Tower – Direct procurement,2027,143,59,202,112,0,0,90
+B2026,72,Health,project,Royal Inland Hospital Phil and Jennie Gaglardi Tower – P3 contract,2022,288,0,288,0,164,0,124
+B2026,72,Health,project,Centre for Children and Youth Living with Health Complexity,2028,59,251,310,224,0,0,86
+B2026,72,Health,project,East Kootenay Regional Hospital – Oncology and Renal Redevelopment,2028,0,59,59,0,0,0,59
+B2026,72,Health,project,Kamloops Cancer Centre,2028,22,364,386,341,0,0,45
+B2026,72,Health,project,Nanaimo Cancer Centre,2028,18,311,329,307,0,0,22
+B2026,72,Health,project,St. Vincent's Heather Long-Term Care,2028,28,281,309,309,0,0,0
+B2026,72,Health,project,Cariboo Memorial Hospital Redevelopment,2029,194,173,367,257,0,0,110
+B2026,72,Health,project,Nanaimo Long-Term Care,2029,2,348,350,236,0,0,114
+B2026,72,Health,project,New Surrey Hospital and BC Cancer Centre,2029,1030,1851,2881,2816,0,0,65
+B2026,72,Health,project,Royal Columbian Hospital Redevelopment Phases 2 & 3,2029,977,882,1859,1782,0,0,77
+B2026,72,Health,project,St. Paul's Hospital Clinical Support and Research Centre,2029,86,704,790,476,0,0,314
+B2026,72,Health,project,Vancouver General Hospital – Operating Rooms Renewal - Phase 2,2029,126,297,423,396,0,0,27
+B2026,72,Health,project,Victoria General Hospital - Electrical Energy Centre,2029,0,76,76,33,0,0,43
+B2026,72,Health,project,Western Communities Long-Term Care,2029,3,322,325,258,0,0,67
+B2026,72,Health,project,Dr. F.W. Green Memorial Home,2030,6,230,236,143,0,0,93
+B2026,72,Health,project,University Hospital of Northern BC Redevelopment Phase 2 – Acute Care Tower,2031,5,1574,1579,1246,0,0,333
+B2026,72,Health,project,Richmond Hospital Redevelopment,2033,47,1912,1959,1889,0,0,70
+B2026,72,Health,subtotal,Total health facilities,,8936,11582,20518,16614,164,0,3740
+B2026,72,Transportation,project,Highway 99 10-Mile Slide,2021,82,2,84,84,0,0,0
+B2026,72,Transportation,project,Highway 4 Kennedy Hill Safety Improvements,2022,57,10,67,53,0,14,0
+B2026,72,Transportation,project,Highway 91 to Highway 17 and Deltaport Way Corridor improvements,2023,250,10,260,87,0,82,91
+B2026,72,Transportation,project,West Fraser Road Realignment,2023,84,0,84,72,0,12,0
+B2026,72,Transportation,project,Highway 1 Corridor – Falls Creek,2024,86,3,89,5,0,84,0
+B2026,72,Transportation,project,Highway 1 Kicking Horse Canyon Phase 4,2024,595,6,601,386,0,215,0
+B2026,72,Transportation,project,Highway 1 Quartz Creek Bridge Replacement,2024,103,16,119,69,0,50,0
+B2026,72,Transportation,project,Highway 5 Corridor,2024,253,10,263,24,0,239,0
+B2026,72,Transportation,project,BC Transit Victoria HandyDART Facility,2025,73,11,84,41,0,21,22
+B2026,72,Transportation,project,Highway 1 Chase Four-Laning,2025,159,37,196,184,0,12,0
+B2026,72,Transportation,project,Highway 1 Corridor – Nicomen Bridge,2025,94,6,100,20,0,80,0
+B2026,72,Transportation,project,Highway 1 Corridor – Tank Hill,2026,145,148,293,218,0,75,0
+B2026,72,Transportation,project,Highway 1 Ford Road to Tappen Valley Road Four-Laning,2026,190,53,243,161,0,82,0
+B2026,72,Transportation,project,Highway 7 Widening – 266th St. to 287th St.,2026,107,23,130,101,0,29,0
+B2026,72,Transportation,project,Highway 17 Keating Cross Overpass,2026,67,10,77,58,0,17,2
+B2026,72,Transportation,project,"Highway 99 / Steveston Interchange, Transit & Cycling Improvements",2026,85,52,137,137,0,0,0
+B2026,73,Transportation,project,Highway 8 Corridor,2026,57,173,230,220,0,10,0
+B2026,73,Transportation,project,Kootenay Lake ferry service upgrade,2026,84,33,117,100,0,17,0
+B2026,73,Transportation,project,Pattullo Bridge Replacement,2026,1197,440,1637,1637,0,0,0
+B2026,73,Transportation,project,Quesnel-Hydraulic Road Slide,2026,5,75,80,80,0,0,0
+B2026,73,Transportation,project,Blackwater North Fraser Slide,2027,18,185,203,192,0,11,0
+B2026,73,Transportation,project,Broadway Subway,2027,2106,848,2954,1957,0,897,100
+B2026,73,Transportation,project,Cottonwood Hill at Highway 97 Slide,2027,34,301,335,313,0,22,0
+B2026,73,Transportation,project,Highway 1 Salmon Arm West,2027,93,47,140,109,0,31,0
+B2026,73,Transportation,project,Highway 1 Bus on Shoulder McKenzie to Colwood Interchange,2027,19,76,95,68,0,27,0
+B2026,73,Transportation,project,Highway 1 Jumping Creek to MacDonald,2027,101,144,245,199,0,46,0
+B2026,73,Transportation,project,Highway 1 R.W. Bruhn Bridge,2027,138,122,260,169,0,91,0
+B2026,73,Transportation,project,Highway 1 Sackum Overhead Bridge Replacement,2027,12,81,93,93,0,0,0
+B2026,73,Transportation,project,Highway 1 Selkirk,2027,29,100,129,97,0,32,0
+B2026,73,Transportation,project,Highway 95 Bridge Replacement,2027,38,52,90,61,0,29,0
+B2026,73,Transportation,project,Belleville Terminal Redevelopment,2028,71,345,416,371,0,45,0
+B2026,73,Transportation,project,Highway 1 Fraser Valley Corridor Improvements 264th St. to Mount Lehman Road,2028,474,1776,2250,2250,0,0,0
+B2026,73,Transportation,project,Agassiz-Rosedale Bridge Repair Project,2029,0,64,64,64,0,0,0
+B2026,73,Transportation,project,Highway 1 216th St. to 264th St. widening,2029,156,324,480,383,0,97,0
+B2026,73,Transportation,project,Surrey Langley SkyTrain Project,2029,2067,3929,5996,4441,0,1306,249
+B2026,73,Transportation,project,Fraser River Tunnel Project,2030,398,3750,4148,4148,0,0,0
+B2026,73,Transportation,project,Highway 1 Fraser Valley Corridor Improvements Mount Lehman Road to Highway 11,2031,116,2535,2651,2601,0,0,50
+B2026,73,Transportation,subtotal,Total transportation,,9643,15797,25440,21253,0,3673,514
+B2026,73,Housing,project,58 W Hastings,2024,154,6,160,67,0,21,72
+B2026,73,Housing,project,1015 Hastings St. Development,2026,131,20,151,95,0,37,19
+B2026,73,Housing,project,128 to 134 East Cordova St.,2026,65,108,173,36,0,27,110
+B2026,73,Housing,project,320 Hastings St. E. Redevelopment,2026,73,13,86,49,0,5,32
+B2026,73,Housing,project,Vancouver Parkside,2026,51,3,54,54,0,0,0
+B2026,73,Housing,project,296 Angela Drive,2027,146,75,221,150,0,42,29
+B2026,73,Housing,project,1410 E King Edward Ave,2028,3,76,79,73,0,0,6
+B2026,73,Housing,project,Clark & 1st Ave,2028,45,143,188,32,0,121,35
+B2026,73,Housing,project,1451 Bertram St,2029,2,118,120,120,0,0,0
+B2026,73,Housing,project,926 & 930 Pandora Ave,2029,6,147,153,132,0,6,15
+B2026,73,Housing,project,343 W Pender St.,2029,0,71,71,58,0,0,13
+B2026,73,Housing,subtotal,Total housing,,676,780,1456,866,0,259,331
+B2026,73,Other taxpayer-supported,project,Nanaimo Correctional Centre Replacement,2024,180,1,181,181,0,0,0
+B2026,73,Other taxpayer-supported,project,FIFA World Cup 2026 - Stadium Capital Improvements,2026,79,30,109,109,0,0,0
+B2026,73,Other taxpayer-supported,project,"Provincial Archives, Research and Collections Campus (formerly RBCM Collections and Research Building)",2026,213,57,270,270,0,0,0
+B2026,73,Other taxpayer-supported,project,Connect the Basin – high-speed internet infrastructure,2027,3,93,96,63,0,29,4
+B2026,73,Other taxpayer-supported,project,Plant and Animal Health Centre,2031,0,496,496,496,0,0,0
+B2026,73,Other taxpayer-supported,subtotal,Total other taxpayer-supported,,475,677,1152,1119,0,29,4
+B2026,74,Adjusted timelines,project,Abbotsford Long-Term Care,TBC,25,186,211,157,0,0,54
+B2026,74,Adjusted timelines,project,Burnaby Hospital Redevelopment – Phase 2 and BC Cancer Centre,TBC,45,1770,1815,1771,0,0,44
+B2026,74,Adjusted timelines,project,Campbell River Long-Term Care,TBC,1,133,134,80,0,0,54
+B2026,74,Adjusted timelines,project,Chilliwack Long-Term Care,TBC,8,266,274,246,0,0,28
+B2026,74,Adjusted timelines,project,Cottonwoods Long-Term Care Replacement,TBC,2,185,187,112,0,0,75
+B2026,74,Adjusted timelines,project,Delta Long-Term Care,TBC,15,165,180,162,0,0,18
+B2026,74,Adjusted timelines,project,Fort St. John Long-Term Care,TBC,0,155,155,109,0,0,46
+B2026,74,Adjusted timelines,project,Squamish (Hilltop) Long-Term Care,TBC,0,286,286,286,0,0,0
+B2026,74,Adjusted timelines,project,University of Victoria – Student Housing Expansion,2034,3,175,178,121,0,0,57
+B2026,74,Adjusted timelines,subtotal,Total approved projects with adjusted timelines,,99,3321,3420,3044,0,0,376
+B2026,74,Total,aggregate,Total taxpayer-supported,,24710,37171,61881,51080,164,4045,6592
+B2026,74,Power,project,BC Hydro – Mica replace units 1-4 generator transformers project,2022,85,1,86,86,0,0,0
+B2026,74,Power,project,BC Hydro – Lake Buntzen 1 Coquitlam tunnel gates refurbishment project,2023,65,9,74,74,0,0,0
+B2026,74,Power,project,BC Hydro – Wahleach refurbish generator project,2023,58,3,61,61,0,0,0
+B2026,74,Power,project,BC Hydro – Bridge River 1 - penstock concrete foundation refurbishment project,2024,63,0,63,63,0,0,0
+B2026,74,Power,project,BC Hydro – Capilano substation upgrade project,2024,76,1,77,77,0,0,0
+B2026,74,Power,project,BC Hydro – G.M. Shrum G1 to 10 control system upgrade,2024,73,3,76,76,0,0,0
+B2026,74,Power,project,BC Hydro – Natal - 60-138 kV switchyard upgrade project,2025,77,8,85,85,0,0,0
+B2026,74,Power,project,BC Hydro – Site C project,2025,14822,1178,16000,16000,0,0,0
+B2026,74,Power,project,BC Hydro – Vancouver Island radio system project,2025,55,3,58,57,0,0,1
+B2026,74,Power,project,BC Hydro – Various Sites - EV charging infrastructure implementation program,2025,72,0,72,54,0,10,8
+B2026,74,Power,project,BC Hydro – 2L143 - cable replacement project,2026,28,72,100,100,0,0,0
+B2026,74,Power,project,BC Hydro – 2L333 - load interconnection - Enbridge APP CS16,2026,65,67,132,71,0,15,46
+B2026,74,Power,project,BC Hydro – Cheakamus recoat units 1 and 2 penstocks (interior and exterior) project,2026,46,7,53,53,0,0,0
+B2026,74,Power,project,BC Hydro – Comox - Puntledge flow control improvements project,2026,50,3,53,53,0,0,0
+B2026,74,Power,project,BC Hydro – Fort Nelson - regional reliability improvement project,2026,38,20,58,58,0,0,0
+B2026,74,Power,project,BC Hydro – Goldstream - property purchase,2026,1,60,61,61,0,0,0
+B2026,74,Power,project,BC Hydro – Mainwaring station upgrade project,2026,95,59,154,154,0,0,0
+B2026,74,Power,project,BC Hydro – Mica townsite apartment accommodation project,2026,41,26,67,67,0,0,0
+B2026,74,Power,project,BC Hydro – Ruskin - left abutment slope sinkhole remediation project,2026,76,53,129,129,0,0,0
+B2026,74,Power,project,BC Hydro – 1L037 Jervis and Agamemnon crossings project,2027,16,48,64,64,0,0,0
+B2026,74,Power,project,BC Hydro – 1L243 transmission load increase (HVC) project,2027,38,104,142,139,0,0,3
+B2026,74,Power,project,BC Hydro – Distribution design modernization project,2027,14,40,54,54,0,0,0
+B2026,74,Power,project,BC Hydro – Fleetwood - Distribution load interconnection (SLS Servicing) project,2027,27,131,158,77,0,0,81
+B2026,74,Power,project,BC Hydro – Kimberley to Marysville - substation relocation project,2027,8,65,73,73,0,0,0
+B2026,74,Power,project,BC Hydro – Long Lake terminal station - transmission load interconnection project,2027,33,47,80,79,0,0,1
+B2026,74,Power,project,BC Hydro – Materials classification facility project,2027,35,41,76,76,0,0,0
+B2026,74,Power,project,BC Hydro – Minette - transmission load interconnection project,2027,23,49,72,52,0,0,20
+B2026,74,Power,project,BC Hydro – Public EV charging - light-duty program,2027,55,75,130,130,0,,
+B2026,74,Power,project,BC Hydro – Sperling substation metalclad switchgear replacement project,2027,65,18,83,83,0,0,0
+B2026,75,Power,project,BC Hydro – Clayburn - substation upgrade (2nd phase) project,2028,6,51,57,57,0,0,0
+B2026,75,Power,project,BC Hydro – Ladore spillway seismic upgrade project,2028,116,257,373,373,0,0,0
+B2026,75,Power,project,BC Hydro – Mica - U1 - U4 circuit breaker and iso-phase bus replacement project,2028,41,135,176,176,0,0,0
+B2026,75,Power,project,BC Hydro – Northwest - substations outage mitigation project,2028,27,62,89,87,0,0,2
+B2026,75,Power,project,BC Hydro – Peace to Kelly Lake stations sustainment project,2028,148,196,344,344,0,0,0
+B2026,75,Power,project,BC Hydro – Prince George to Terrace capacitors project,2028,252,330,582,481,0,97,4
+B2026,75,Power,project,BC Hydro – Treaty Creek Terminal - transmission load interconnection (KSM) project,2028,100,68,168,81,0,0,87
+B2026,75,Power,project,BC Hydro – Burrard switchyard - control building upgrade project,2029,6,51,57,57,0,0,0
+B2026,75,Power,project,BC Hydro – John Hart dam seismic upgrade project,2029,436,476,912,912,0,0,0
+B2026,75,Power,project,BC Hydro – Kootenay Canal modernize controls project,2029,30,31,61,61,0,0,0
+B2026,75,Power,project,BC Hydro – McLellan - substation upgrade project,2029,12,65,77,77,0,0,0
+B2026,75,Power,project,BC Hydro – Mount Pleasant substation - transformer and feeder sections addition project,2029,6,84,90,90,0,0,0
+B2026,75,Power,project,BC Hydro – Victoria secondary network replacement project,2029,2,113,115,115,0,0,0
+B2026,75,Power,project,BC Hydro – Bridge River 1 - recoat penstocks 1-4 project,2030,8,118,126,126,0,0,0
+B2026,75,Power,project,BC Hydro – Strathcona discharge upgrade project,2030,76,490,566,566,0,0,0
+B2026,75,Power,project,BC Hydro – Newell substation upgrade project,2031,14,181,195,195,0,0,0
+B2026,75,Power,project,BC Hydro – Bridge River 1 replace units 1-4 generators/ governors project,2032,30,283,313,313,0,0,0
+B2026,75,Power,subtotal,Total power generation and transmission,,17510,5182,22692,22317,0,122,253
+B2026,75,Other self-supported,project,ICBC Head Office Relocation,2028,2,150,152,152,0,0,0
+B2026,75,Total,aggregate,Total self-supported,,17512,5332,22844,22469,0,122,253
+B2026,75,Total,aggregate,Total projects over $50 million,,42222,42503,84725,73549,164,4167,6845

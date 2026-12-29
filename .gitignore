@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+source/*/pdf/
+source/*/originals/
+*.pdf.tmp
+source/yearend/*.pdf
