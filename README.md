@@ -1,17 +1,17 @@
 # B.C. Capital Ledger
 
-**[Offline edition](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v3.0.0) · [Explore the ledger](https://jaysonhoran.github.io/bc-capital-ledger/) · [Paper](Capital-Ledger.pdf) · [One-page brief](Brief.pdf) · [Unified database](inventory/combined.sqlite) · [Directory CSV](inventory/directory.csv)**
+**[Offline edition](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v3.1.0) · [Explore the ledger](https://jaysonhoran.github.io/bc-capital-ledger/) · [Paper](Capital-Ledger.pdf) · [One-page brief](Brief.pdf) · [Unified database](inventory/combined.sqlite) · [Directory CSV](inventory/directory.csv)**
 
 Independent research by [Jayson M.S. Horan](https://jaysonhoran.github.io/)
 
-The [unified project directory](https://jaysonhoran.github.io/bc-capital-ledger/#projects) searches **2,339 entries** across both Province of British Columbia primary series, with filters for source, funding level, sector, region, construction status, cost band and last appearance. Underlying figures from both sources are preserved unchanged and labelled by source.
+The [unified project directory](https://jaysonhoran.github.io/bc-capital-ledger/#projects) searches **3,760 entries** across both Province of British Columbia primary series from 2006 through 2026, with filters for source, funding level, sector, region, construction status, cost band and reporting period. Underlying figures from both sources are preserved unchanged and labelled by source.
 
-- **Financial reports:** 413 histories and 7,084 observations across 85 provincial publications from 2006 through 2026. Before 2016 the directory covers [provincial financial reports only](history/README.md).
-- **Major Projects Inventory:** 2,188 raw inventory IDs and 34,729 observations of public and private construction across 36 quarterly workbooks from Q1 2016 through Q3 2025 (missing Q2 2024, Q3 2024 and Q1 2025).
-- **Crosswalk & unified layer:** [links.csv](inventory/links.csv) records 262 cross-references touching 245 financial histories and 245 inventory IDs (207 direct `project` matches, 14 `duplicate_id` matches where B.C. assigned multiple MPI IDs to one project, and 41 `related` links for split contracts, phases and sequential proposals). Connected records share one unified entry in [combined.sqlite](inventory/combined.sqlite) (`directory_entries`, `directory_members` and the 41,813-row `unified_observations` view) and open in a single side-by-side project view without artificially summing raw figures.
+- **Financial reports:** 413 histories and 7,084 observations across 85 provincial publications from 2006 through 2026 ([2006–2015](history/README.md) and [2016–2026](Data.md)). The first seven reports (Budget 2006 – Q1 2007/08) list B.C.’s provincial share only and remain separate from full project costs.
+- **Major Projects Inventory:** 3,709 raw inventory IDs and 71,674 observations of public and private construction across 76 quarterly workbooks from Q1 2006 through Q3 2025 (all 40 quarters from 2006–2015 and 36 of 39 quarters from 2016–2025; Q2 2024, Q3 2024 and Q1 2025 are missing from this collection, and Q3 2025 was the final issue). Earlier spreadsheets omit project categories (before Q3 2011) and funding flags (`Public` begins Q2 2012; separate government levels begin Q2 2018).
+- **Crosswalk & unified layer:** [links.csv](inventory/links.csv) records 362 cross-references touching 342 financial histories and 309 inventory IDs (253 direct `project` matches, 15 `duplicate_id` matches where B.C. assigned multiple MPI IDs to one project, and 94 `related` links for split contracts, phases and sequential proposals). Connected records share one unified entry in [combined.sqlite](inventory/combined.sqlite) (`directory_entries`, `directory_members` and the 78,758-row `unified_observations` view) and open in a single side-by-side project view without artificially summing raw figures.
 
 - [Download the unified database](inventory/combined.sqlite) or [directory CSV](inventory/directory.csv).
-- [Browse publications](https://jaysonhoran.github.io/bc-capital-ledger/#reports) (85 financial reports and 36 inventory workbooks).
+- [Browse publications](https://jaysonhoran.github.io/bc-capital-ledger/#reports) (85 financial reports and 76 inventory workbooks).
 - [Compare two financial reports from 2016–2026](https://jaysonhoran.github.io/bc-capital-ledger/#compare) by cost or financing source.
 - [Read the research](https://jaysonhoran.github.io/bc-capital-ledger/#analysis) or [inspect coverage and methods](inventory/README.md).
 
@@ -59,7 +59,7 @@ The original [fiscal database](data/ledger.sqlite) and v1 research outputs remai
 
 ## Citation and corrections
 
-Jayson M.S. Horan. *B.C. Capital Ledger*. Version 3.0.0, December 2026. [Edition, paper, code and data](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v3.0.0).
+Jayson M.S. Horan. *B.C. Capital Ledger*. Version 3.1.0, December 2026. [Edition, paper, code and data](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v3.1.0).
 
 The provincial tables and reports are the work of the Province of British Columbia. The links identify the original publishers. This independent analysis is unaffiliated with the Province and the Board of Trade.
 

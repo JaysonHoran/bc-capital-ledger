@@ -288,7 +288,11 @@ details[open]{padding-bottom:16px}
 #study,#hospital,#review{width:100%}
 #records td,#records th,#five th,#pairs th{overflow-wrap:anywhere}
 #overlap{margin:0 0 26px}
-#scope,#counting{scroll-margin-top:14px}
+#scope,#counting,#coverage{scroll-margin-top:14px}
+.covList{margin:12px 0 6px;padding-left:20px;max-width:80ch}
+.covList li{margin:8px 0}
+.covTable td:last-child,.covTable th:last-child{text-align:left;white-space:normal;font-size:13.5px;color:var(--muted)}
+.covTable .covTotal th,.covTable .covTotal td{font-weight:700;color:var(--ink);border-top:2px solid #b5c6d4;background:var(--wash)}
 
 @media(max-width:1040px){
  nav{gap:22px}

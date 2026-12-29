@@ -4,7 +4,7 @@
 
 Ten budgets, ten year-end financial reviews, 19 quarterly reports and two budget updates supply 1,842 project records. The September 2009 update covers the June quarter. The June 2013 update and the 2013 financial review both report costs through March 31. They remain separate publications.
 
-These records belong to 143 financial histories. Of those, 58 continue into the 2016–2026 collection and 85 are new. Some histories describe separate components of the same construction project. The directory groups them into 136 entries. It covers the province’s major capital tables in these years. The wider Major Projects Inventory series in this archive begins in 2016.
+These records belong to 143 financial histories. Of those, 58 continue into the 2016–2026 collection and 85 appear only in 2006–2015. Some histories describe separate procurement components of the same construction project. In the unified directory, these 143 financial histories are grouped into 102 entries alongside their linked [Major Projects Inventory](../inventory/README.md) histories from 2006 onward (2,420 directory entries in total have at least one 2006–2015 record across either primary series).
 
 ## Reading the figures
 

@@ -1,5 +1,745 @@
 through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fiscal_m,difference_m,page,source_row
-2016-03-31,2016Q1,1103,Site C Clean Energy_x000D_ Project,8335.0,Y2016,bc-4f98c47fd1,BC Hydro – Site C clean energy project,8775,440.0,45,690
+2007-09-30,2007Q3,162,Vancouver Convention Centre Expansion,883.0,Q2007B,bc-74d5f768fa,Vancouver Convention Centre expansion project,883,0.0,51,499
+2007-09-30,2007Q3,508,Brilliant Expansion Power Project,205.0,Q2007B,bc-366bfb0881,Brilliant Dam power expansion,205,0.0,51,709
+2007-09-30,2007Q3,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,198.0,Q2007B,bc-0a2c5335f8,Pitt River Bridge,198,0.0,51,319
+2007-09-30,2007Q3,1498,Revelstoke Unit 5 Generation Project,315.0,Q2007B,bc-8cea43b748,Revelstoke Unit 5 project,330,15.0,51,676
+2007-09-30,2007Q3,1499,Mica Generator Improvement,77.0,Q2007B,bc-8046a16aa8,Mica Dam – generator stator replacement,76,-1.0,51,677
+2007-09-30,2007Q3,1538,Aberfeldie Redevelopment Project,83.0,Q2007B,bc-49de529918,Aberfeldie redevelopment,92,9.0,51,711
+2007-09-30,2007Q3,1844,Coquitlam Dam - Seismic Upgrade,64.0,Q2007B,bc-437ab1a268,Coquitlam Dam seismic upgrade,66,2.0,51,222
+2007-12-31,2007Q4,162,Vancouver Convention Centre Expansion,883.0,B2008,bc-74d5f768fa,Vancouver Convention Centre expansion project,883,0.0,85,488
+2007-12-31,2007Q4,890,UBC - Marine Drive Student Housing,136.0,B2008,bc-a6f59b7b31,University of British Columbia – Marine Drive student housing,103,-33.0,85,484
+2007-12-31,2007Q4,1034,Vancouver Community College Expansion - King Edward Campus,49.0,B2008,bc-59629c189c,Vancouver City College – Broadway (King Edward) Campus expansion,56,7.0,85,524
+2007-12-31,2007Q4,1078,"University of Victoria Ocean, Earth and Atmospheric Sciences Building",67.0,B2008,bc-5e7956380a,University of Victoria – Science building,67,0.0,85,136
+2007-12-31,2007Q4,1329,Vancouver Island Transmission Reinforcement Project,248.0,B2008,bc-4947f97fc0,Vancouver Island Transmission Reinforcement,287,39.0,85,413
+2007-12-31,2007Q4,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,198.0,B2008,bc-0a2c5335f8,Pitt River Bridge,198,0.0,85,314
+2007-12-31,2007Q4,1498,Revelstoke Unit 5 Generation Project,330.0,B2008,bc-8cea43b748,Revelstoke Unit 5 project,350,20.0,85,684
+2007-12-31,2007Q4,1499,Mica Generating Station Improvement,77.0,B2008,bc-8046a16aa8,Mica Dam – generator stator replacement,97,20.0,85,683
+2007-12-31,2007Q4,1538,Aberfeldie Redevelopment Project,92.0,B2008,bc-49de529918,Aberfeldie redevelopment,95,3.0,85,720
+2007-12-31,2007Q4,1838,Mission and Matsqui Area Substations,43.0,B2008,bc-44688664c5,Mission and Matsqui Area Supply,57,14.0,85,265
+2007-12-31,2007Q4,1844,Coquitlam Dam - Seismic Upgrade,65.0,B2008,bc-437ab1a268,Coquitlam Dam seismic upgrade,66,1.0,85,225
+2008-03-31,2008Q1,162,Vancouver Convention Centre Expansion,883.0,Y2008,bc-74d5f768fa,Vancouver Convention Centre expansion project,883,0.0,106,500
+2008-03-31,2008Q1,890,UBC - Marine Drive Student Housing,136.0,Y2008,bc-a6f59b7b31,University of British Columbia – Marine Drive student housing,103,-33.0,106,494
+2008-03-31,2008Q1,1034,Vancouver Community College Expansion - King Edward Campus,56.0,Y2008,bc-59629c189c,Vancouver City College – Broadway (King Edward) Campus expansion,57,1.0,106,534
+2008-03-31,2008Q1,1078,"University of Victoria Ocean, Earth and Atmospheric Sciences Building",67.0,Y2008,bc-5e7956380a,University of Victoria – Science building,67,0.0,106,148
+2008-03-31,2008Q1,1329,Vancouver Island Transmission Reinforcement Project,287.0,Y2008,bc-4947f97fc0,Vancouver Island Transmission Reinforcement,294,7.0,106,427
+2008-03-31,2008Q1,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,198.0,Y2008,bc-0a2c5335f8,Pitt River Bridge,198,0.0,106,331
+2008-03-31,2008Q1,1498,Revelstoke Unit 5 Generation Project,346.0,Y2008,bc-8cea43b748,Revelstoke Unit 5 project,350,4.0,106,696
+2008-03-31,2008Q1,1499,Mica Generating Station Improvement,77.0,Y2008,bc-8046a16aa8,Mica Dam – generator stator replacement,97,20.0,106,697
+2008-03-31,2008Q1,1538,Aberfeldie Redevelopment Project,92.0,Y2008,bc-49de529918,Aberfeldie redevelopment,95,3.0,106,736
+2008-03-31,2008Q1,1838,Mission and Matsqui Area Substations,43.0,Y2008,bc-44688664c5,Mission and Matsqui Area Supply,57,14.0,106,284
+2008-06-30,2008Q2,162,Vancouver Convention Centre Expansion,883.0,Q2008,bc-74d5f768fa,Vancouver Convention Centre expansion project,883,0.0,59,518
+2008-06-30,2008Q2,890,UBC - Marine Drive Student Housing,136.0,Q2008,bc-a6f59b7b31,University of British Columbia – Marine Drive student housing,103,-33.0,59,516
+2008-06-30,2008Q2,1034,Vancouver Community College Expansion - King Edward Campus,56.0,Q2008,bc-59629c189c,Vancouver City College – Broadway (King Edward) Campus expansion,53,-3.0,59,552
+2008-06-30,2008Q2,1078,"University of Victoria Ocean, Earth and Atmospheric Sciences Building",67.0,Q2008,bc-5e7956380a,University of Victoria – Science building,67,0.0,59,149
+2008-06-30,2008Q2,1329,Vancouver Island Transmission Reinforcement Project,287.0,Q2008,bc-4947f97fc0,Vancouver Island Transmission Reinforcement,294,7.0,59,437
+2008-06-30,2008Q2,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,198.0,Q2008,bc-0a2c5335f8,Pitt River Bridge,198,0.0,59,340
+2008-06-30,2008Q2,1498,Revelstoke Unit 5 Generation Project,346.0,Q2008,bc-8cea43b748,Revelstoke Unit 5 project,350,4.0,59,708
+2008-06-30,2008Q2,1499,Mica Generating Station Improvement,77.0,Q2008,bc-8046a16aa8,Mica Dam – generator stator replacement,97,20.0,59,707
+2008-06-30,2008Q2,1538,Aberfeldie Redevelopment Project,92.0,Q2008,bc-49de529918,Aberfeldie redevelopment,95,3.0,59,748
+2008-06-30,2008Q2,1838,Mission and Matsqui Area Substations,43.0,Q2008,bc-44688664c5,Mission and Matsqui Area Supply,56,13.0,59,298
+2008-09-30,2008Q3,162,Vancouver Convention Centre Expansion,883.0,Q2008B,bc-74d5f768fa,Vancouver Convention Centre expansion project,883,0.0,26,513
+2008-09-30,2008Q3,890,UBC - Marine Drive Student Housing,103.0,Q2008B,bc-a6f59b7b31,University of British Columbia – Marine Drive student housing,103,0.0,26,510
+2008-09-30,2008Q3,1034,Vancouver Community College Expansion - King Edward Campus,57.0,Q2008B,bc-59629c189c,Vancouver City College – Broadway (King Edward) Campus expansion,56,-1.0,26,545
+2008-09-30,2008Q3,1078,"University of Victoria Ocean, Earth and Atmospheric Sciences Building",67.0,Q2008B,bc-5e7956380a,University of Victoria – Science building,67,0.0,26,151
+2008-09-30,2008Q3,1329,Vancouver Island Transmission Reinforcement Project,294.0,Q2008B,bc-4947f97fc0,Vancouver Island transmission reinforcement,298,4.0,26,431
+2008-09-30,2008Q3,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,198.0,Q2008B,bc-0a2c5335f8,Pitt River Bridge,198,0.0,26,337
+2008-09-30,2008Q3,1494,Interior - Lower Mainland Transmission Line Expansion,602.0,Q2008B,bc-3d3bddedc0,Interior to Lower Mainland transmission line,602,0.0,26,183
+2008-09-30,2008Q3,1498,Revelstoke Unit 5 Generation Project,350.0,Q2008B,bc-8cea43b748,Revelstoke Unit 5 generation,350,0.0,26,711
+2008-09-30,2008Q3,1499,Mica Generating Station Improvement,97.0,Q2008B,bc-8046a16aa8,Mica Dam – generator stator replacement,97,0.0,26,710
+2008-09-30,2008Q3,1538,Aberfeldie Redevelopment Project,95.0,Q2008B,bc-49de529918,Aberfeldie redevelopment,95,0.0,26,751
+2008-09-30,2008Q3,1838,Mission and Matsqui Area Substations,57.0,Q2008B,bc-44688664c5,Mission and Matsqui transmission and distribution,56,-1.0,26,296
+2008-09-30,2008Q3,2100,Central Vancouver Island Reinforcement Project,82.0,Q2008B,bc-513cb444f5,Central Vancouver Island transmission line,94,12.0,26,75
+2008-12-31,2008Q4,162,Vancouver Convention Centre Expansion,883.0,B2009,bc-74d5f768fa,Vancouver Convention Centre expansion project,883,0.0,47,510
+2008-12-31,2008Q4,890,UBC - Marine Drive Student Housing,103.0,B2009,bc-a6f59b7b31,University of British Columbia – Marine Drive student housing,103,0.0,47,508
+2008-12-31,2008Q4,1034,Vancouver Community College Expansion - King Edward Campus,56.0,B2009,bc-59629c189c,Vancouver Community College – Broadway (King Edward) Campus expansion,56,0.0,47,548
+2008-12-31,2008Q4,1078,"University of Victoria Ocean, Earth and Atmospheric Sciences Building",67.0,B2009,bc-5e7956380a,University of Victoria – Science building,67,0.0,47,158
+2008-12-31,2008Q4,1329,Vancouver Island Transmission Reinforcement Project,298.0,B2009,bc-4947f97fc0,Vancouver Island transmission reinforcement,298,0.0,47,425
+2008-12-31,2008Q4,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,198.0,B2009,bc-0a2c5335f8,Pitt River Bridge,198,0.0,47,330
+2008-12-31,2008Q4,1494,Interior - Lower Mainland Transmission Line Expansion,725.0,B2009,bc-3d3bddedc0,Interior to Lower Mainland transmission line,602,-123.0,47,182
+2008-12-31,2008Q4,1498,Revelstoke Unit 5 Generation Project,350.0,B2009,bc-8cea43b748,Revelstoke Unit 5 generation,350,0.0,47,705
+2008-12-31,2008Q4,1499,Mica Generating Station Improvement,97.0,B2009,bc-8046a16aa8,Mica Dam – generator stator replacement,97,0.0,47,704
+2008-12-31,2008Q4,1538,Aberfeldie Redevelopment Project,95.0,B2009,bc-49de529918,Aberfeldie redevelopment,95,0.0,47,746
+2008-12-31,2008Q4,1838,Mission and Matsqui Area Substations,56.0,B2009,bc-44688664c5,Mission and Matsqui transmission and distribution,56,0.0,47,291
+2008-12-31,2008Q4,2100,Central Vancouver Island Reinforcement Project,94.0,B2009,bc-513cb444f5,Central Vancouver Island transmission line,94,0.0,47,74
+2009-03-31,2009Q1,162,Vancouver Convention Centre Expansion,883.0,Y2009,bc-74d5f768fa,Vancouver Convention Centre expansion project,829,-54.0,122,527
+2009-03-31,2009Q1,890,UBC - Marine Drive Student Housing,103.0,Y2009,bc-a6f59b7b31,University of British Columbia – Marine Drive student housing,103,0.0,122,525
+2009-03-31,2009Q1,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Y2009,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,123,289
+2009-03-31,2009Q1,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,198.0,Y2009,bc-0a2c5335f8,Pitt River Bridge,202,4.0,122,347
+2009-03-31,2009Q1,1494,Interior - Lower Mainland Transmission Line Expansion,602.0,Y2009,bc-3d3bddedc0,Interior to Lower Mainland transmission line,602,0.0,123,190
+2009-03-31,2009Q1,1498,Revelstoke Unit 5 Generation Project,350.0,Y2009,bc-8cea43b748,Revelstoke Unit 5 generation,350,0.0,123,728
+2009-03-31,2009Q1,1499,Mica Generating Station Improvement,97.0,Y2009,bc-8046a16aa8,Mica Dam – generator stator replacement,97,0.0,123,727
+2009-03-31,2009Q1,1538,Aberfeldie Redevelopment Project,95.0,Y2009,bc-49de529918,Aberfeldie redevelopment,95,0.0,123,768
+2009-03-31,2009Q1,2100,Central Vancouver Island Reinforcement Project,94.0,Y2009,bc-513cb444f5,Central Vancouver Island transmission line,92,-2.0,123,76
+2009-03-31,2009Q1,2353,Cheakamus Dam Upgrades,72.0,Y2009,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,73,1.0,123,214
+2009-03-31,2009Q1,2362,Sierra Yoyo Desan Road Upgrades,187.0,Y2009,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,122,894
+2009-06-30,2009Q2,162,Vancouver Convention Centre Expansion,883.0,U2009,bc-74d5f768fa,Vancouver Convention Centre expansion project,829,-54.0,46,553
+2009-06-30,2009Q2,890,UBC - Marine Drive Student Housing,103.0,U2009,bc-a6f59b7b31,University of British Columbia – Marine Drive student housing,103,0.0,46,520
+2009-06-30,2009Q2,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,U2009,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,47,291
+2009-06-30,2009Q2,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,198.0,U2009,bc-0a2c5335f8,Pitt River Bridge,202,4.0,46,347
+2009-06-30,2009Q2,1494,Interior - Lower Mainland Transmission Line Expansion,602.0,U2009,bc-3d3bddedc0,Interior to Lower Mainland transmission line,602,0.0,47,195
+2009-06-30,2009Q2,1498,Revelstoke Unit 5 Generation Project,350.0,U2009,bc-8cea43b748,Revelstoke Unit 5 generation,350,0.0,47,722
+2009-06-30,2009Q2,1499,Mica Generating Station Improvement,97.0,U2009,bc-8046a16aa8,Mica Dam – generator stator replacement,97,0.0,47,723
+2009-06-30,2009Q2,1538,Aberfeldie Redevelopment Project,95.0,U2009,bc-49de529918,Aberfeldie redevelopment,95,0.0,47,763
+2009-06-30,2009Q2,2081,Revelstoke Secondary and New Elementary School Replacement,48.0,U2009,bc-64b1cee90b,Revelstoke Elementary and Secondary,61,13.0,46,721
+2009-06-30,2009Q2,2100,Central Vancouver Island Reinforcement Project,94.0,U2009,bc-513cb444f5,Central Vancouver Island transmission line,92,-2.0,47,79
+2009-06-30,2009Q2,2179,Centennial Secondary School,50.0,U2009,bc-c8a4f6c7a2,Centennial Secondary,62,12.0,46,243
+2009-06-30,2009Q2,2180,Alberni District Secondary School,51.0,U2009,bc-fe1ca07082,Alberni District Secondary,58,7.0,46,89
+2009-06-30,2009Q2,2181,Burnaby Central Secondary School Upgrades,51.0,U2009,bc-44900b2f9c,Burnaby Central Secondary,64,13.0,46,204
+2009-06-30,2009Q2,2210,Southern Interior Series Compensation (SISC) Project,62.0,U2009,bc-243a9d0c8a,Southern Interior series compensation,63,1.0,47,734
+2009-06-30,2009Q2,2308,Chilliwack Senior Secondary Replacement,52.0,U2009,bc-0af73867d4,Chilliwack Secondary,58,6.0,46,225
+2009-06-30,2009Q2,2353,Cheakamus Dam Upgrades,72.0,U2009,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,73,1.0,47,217
+2009-06-30,2009Q2,2362,Sierra Yoyo Desan Road Upgrades,187.0,U2009,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,46,893
+2009-09-30,2009Q3,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Q2009B,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,45,286
+2009-09-30,2009Q3,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,202.0,Q2009B,bc-0a2c5335f8,Pitt River Bridge,202,0.0,44,341
+2009-09-30,2009Q3,1494,Interior - Lower Mainland Transmission Line Expansion,602.0,Q2009B,bc-3d3bddedc0,Interior to Lower Mainland transmission line,599,-3.0,45,193
+2009-09-30,2009Q3,1498,Revelstoke Unit 5 Generation Project,350.0,Q2009B,bc-8cea43b748,Revelstoke Unit 5 generation,350,0.0,45,717
+2009-09-30,2009Q3,1499,Mica Generating Station Improvement,97.0,Q2009B,bc-8046a16aa8,Mica Dam – generator stator replacement,97,0.0,45,716
+2009-09-30,2009Q3,2058,Northwest Transmission Line,404.0,Q2009B,bc-23e8d178a3,Northwest transmission line,404,0.0,45,865
+2009-09-30,2009Q3,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,Q2009B,bc-64b1cee90b,Revelstoke Elementary and Secondary,61,6.0,44,715
+2009-09-30,2009Q3,2100,Central Vancouver Island Reinforcement Project,92.0,Q2009B,bc-513cb444f5,Central Vancouver Island transmission line,91,-1.0,45,76
+2009-09-30,2009Q3,2179,Centennial Secondary School,50.0,Q2009B,bc-c8a4f6c7a2,Centennial Secondary,62,12.0,44,240
+2009-09-30,2009Q3,2180,Alberni District Secondary School,51.0,Q2009B,bc-fe1ca07082,Alberni District Secondary,58,7.0,44,85
+2009-09-30,2009Q3,2181,Burnaby Central Secondary School Upgrades,51.0,Q2009B,bc-44900b2f9c,Burnaby Central Secondary,64,13.0,44,202
+2009-09-30,2009Q3,2210,Southern Interior Series Compensation (SISC) Project,63.0,Q2009B,bc-243a9d0c8a,Southern Interior series compensation,61,-2.0,45,727
+2009-09-30,2009Q3,2308,Chilliwack Senior Secondary Replacement,52.0,Q2009B,bc-0af73867d4,Chilliwack Secondary,58,6.0,44,222
+2009-09-30,2009Q3,2353,Cheakamus Dam Upgrades,73.0,Q2009B,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,73,0.0,45,214
+2009-09-30,2009Q3,2362,Sierra Yoyo Desan Road Upgrades,187.0,Q2009B,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,44,891
+2009-09-30,2009Q3,2456,UBC Pharmaceutical Science Building,133.0,Q2009B,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,44,432
+2009-09-30,2009Q3,2458,Fort Nelson Generating Station Upgrade,165.0,Q2009B,bc-438b077bdd,Fort Nelson generating station upgrade,165,0.0,45,890
+2009-09-30,2009Q3,2459,Columbia Valley Transmission Project,145.0,Q2009B,bc-6aa2d04784,Columbia Valley transmission,145,0.0,45,583
+2009-09-30,2009Q3,2460,Mica Dam Gas Insulated Switchgear Replacement,200.0,Q2009B,bc-93e5f85918,Mica Dam gas insulated switchgear replacement,200,0.0,45,712
+2009-12-31,2009Q4,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,B2010,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,51,279
+2009-12-31,2009Q4,1385,Gateway Program - Pitt River Bridge and Mary Hill Interchange Project,198.0,B2010,bc-0a2c5335f8,Pitt River Bridge,207,9.0,50,341
+2009-12-31,2009Q4,1494,Interior - Lower Mainland Transmission Line Expansion,599.0,B2010,bc-3d3bddedc0,Interior to Lower Mainland transmission line,599,0.0,51,187
+2009-12-31,2009Q4,1498,Revelstoke Unit 5 Generation Project,350.0,B2010,bc-8cea43b748,Revelstoke Unit 5 generation,350,0.0,51,711
+2009-12-31,2009Q4,1499,Mica Generating Station Improvement,97.0,B2010,bc-8046a16aa8,Mica Dam – generator stator replacement,89,-8.0,51,710
+2009-12-31,2009Q4,2058,Northwest Transmission Line,404.0,B2010,bc-23e8d178a3,Northwest transmission line,404,0.0,51,866
+2009-12-31,2009Q4,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,B2010,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,50,709
+2009-12-31,2009Q4,2100,Central Vancouver Island Reinforcement Project,91.0,B2010,bc-513cb444f5,Central Vancouver Island transmission line,91,0.0,51,76
+2009-12-31,2009Q4,2179,Centennial Secondary School,50.0,B2010,bc-c8a4f6c7a2,Centennial Secondary,62,12.0,50,232
+2009-12-31,2009Q4,2180,Alberni District Secondary School,51.0,B2010,bc-fe1ca07082,Alberni District Secondary,58,7.0,50,85
+2009-12-31,2009Q4,2181,Burnaby Central Secondary School Upgrades,51.0,B2010,bc-44900b2f9c,Burnaby Central Secondary,64,13.0,50,197
+2009-12-31,2009Q4,2210,Southern Interior Series Compensation (SISC) Project,61.0,B2010,bc-243a9d0c8a,Southern Interior series compensation,61,0.0,51,721
+2009-12-31,2009Q4,2308,Chilliwack Senior Secondary Replacement,52.0,B2010,bc-0af73867d4,Chilliwack Secondary,58,6.0,50,215
+2009-12-31,2009Q4,2353,Cheakamus Dam Upgrades,73.0,B2010,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,73,0.0,51,207
+2009-12-31,2009Q4,2362,Sierra Yoyo Desan Road Upgrades,187.0,B2010,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,50,891
+2009-12-31,2009Q4,2365,Capacitor Station 5L71/5L72 Project,65.0,B2010,bc-7d4c613e69,Seymour Arm series capacitor,58,-7.0,51,576
+2009-12-31,2009Q4,2386,Dawson Creek Reinforcement,65.0,B2010,bc-a3721d95df,Dawson Creek area reinforcement,132,67.0,51,884
+2009-12-31,2009Q4,2456,UBC Pharmaceutical Science Building,133.0,B2010,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,50,434
+2009-12-31,2009Q4,2458,Fort Nelson Generating Station Upgrade,165.0,B2010,bc-438b077bdd,Fort Nelson generating station upgrade,165,0.0,51,890
+2009-12-31,2009Q4,2459,Columbia Valley Transmission Project,145.0,B2010,bc-6aa2d04784,Columbia Valley transmission,145,0.0,51,582
+2009-12-31,2009Q4,2460,Mica Dam Gas Insulated Switchgear Replacement,200.0,B2010,bc-93e5f85918,Mica Dam gas insulated switchgear replacement,200,0.0,51,706
+2010-03-31,2010Q1,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Y2010,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,59,273
+2010-03-31,2010Q1,1494,Interior - Lower Mainland Transmission Line Expansion,599.0,Y2010,bc-3d3bddedc0,Interior to Lower Mainland transmission line,599,0.0,59,184
+2010-03-31,2010Q1,1498,Revelstoke Generating Facility,350.0,Y2010,bc-8cea43b748,Revelstoke Unit 5 generation,280,-70.0,59,718
+2010-03-31,2010Q1,1499,Mica Generating Station Improvement,97.0,Y2010,bc-8046a16aa8,Mica Dam – generator stator replacement,89,-8.0,59,717
+2010-03-31,2010Q1,2058,Northwest Transmission Line,404.0,Y2010,bc-23e8d178a3,Northwest transmission line,404,0.0,59,877
+2010-03-31,2010Q1,2081,Revelstoke Secondary and New Elementary School Replacement,60.0,Y2010,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,0.0,58,716
+2010-03-31,2010Q1,2100,Central Vancouver Island Reinforcement Project,91.0,Y2010,bc-513cb444f5,Central Vancouver Island transmission line,91,0.0,59,75
+2010-03-31,2010Q1,2179,Centennial Secondary School,62.0,Y2010,bc-c8a4f6c7a2,Centennial Secondary,62,0.0,58,227
+2010-03-31,2010Q1,2180,Alberni District Secondary School,58.0,Y2010,bc-fe1ca07082,Alberni District Secondary,58,0.0,58,84
+2010-03-31,2010Q1,2181,Burnaby Central Secondary School Upgrades,64.0,Y2010,bc-44900b2f9c,Burnaby Central Secondary,64,0.0,58,193
+2010-03-31,2010Q1,2210,Southern Interior Series Compensation (SISC) Project,61.0,Y2010,bc-243a9d0c8a,Southern Interior series compensation,61,0.0,59,728
+2010-03-31,2010Q1,2308,Chilliwack Senior Secondary Replacement,58.0,Y2010,bc-0af73867d4,Chilliwack Secondary,58,0.0,58,211
+2010-03-31,2010Q1,2353,Cheakamus Dam Upgrades,73.0,Y2010,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,73,0.0,59,203
+2010-03-31,2010Q1,2362,Sierra Yoyo Desan Road Upgrades,187.0,Y2010,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,58,902
+2010-03-31,2010Q1,2365,Capacitor Station 5L71/5L72 Project,65.0,Y2010,bc-7d4c613e69,Seymour Arm series capacitor,58,-7.0,59,588
+2010-03-31,2010Q1,2386,Dawson Creek Reinforcement,132.0,Y2010,bc-a3721d95df,Dawson Creek area reinforcement,132,0.0,59,896
+2010-03-31,2010Q1,2456,UBC Pharmaceutical Science Building,133.0,Y2010,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,58,449
+2010-03-31,2010Q1,2458,Fort Nelson Generating Station Upgrade,165.0,Y2010,bc-438b077bdd,Fort Nelson generating station upgrade,165,0.0,59,901
+2010-03-31,2010Q1,2459,Columbia Valley Transmission Project,145.0,Y2010,bc-6aa2d04784,Columbia Valley transmission,145,0.0,59,594
+2010-03-31,2010Q1,2460,Mica Dam Gas Insulated Switchgear Replacement,200.0,Y2010,bc-93e5f85918,Mica Dam gas insulated switchgear replacement,200,0.0,59,713
+2010-06-30,2010Q2,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Q2010,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,65,293
+2010-06-30,2010Q2,1494,Interior - Lower Mainland Transmission Line Expansion,599.0,Q2010,bc-3d3bddedc0,Interior to Lower Mainland transmission line,599,0.0,65,184
+2010-06-30,2010Q2,1498,Revelstoke Generating Facility,350.0,Q2010,bc-8cea43b748,Revelstoke Unit 5 generation,250,-100.0,65,737
+2010-06-30,2010Q2,1499,Mica Generating Station Improvement,97.0,Q2010,bc-8046a16aa8,Mica Dam – generator stator replacement,89,-8.0,65,736
+2010-06-30,2010Q2,1850,Mica Generating Facility Upgrade - Unit 5 and Unit 6,1000.0,Q2010,bc-513d9eb685,Mica units 5 and 6 project,800,-200.0,65,735
+2010-06-30,2010Q2,2058,Northwest Transmission Line,404.0,Q2010,bc-23e8d178a3,Northwest transmission line,404,0.0,65,895
+2010-06-30,2010Q2,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,Q2010,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,64,739
+2010-06-30,2010Q2,2097,Ruskin Dam Seismic Improvement Project,112.0,Q2010,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,52,-60.0,65,305
+2010-06-30,2010Q2,2100,Central Vancouver Island Reinforcement Project,91.0,Q2010,bc-513cb444f5,Central Vancouver Island transmission line,91,0.0,65,75
+2010-06-30,2010Q2,2179,Centennial Secondary School,50.0,Q2010,bc-c8a4f6c7a2,Centennial Secondary,62,12.0,64,236
+2010-06-30,2010Q2,2180,Alberni District Secondary School,51.0,Q2010,bc-fe1ca07082,Alberni District Secondary,58,7.0,64,85
+2010-06-30,2010Q2,2181,Burnaby Central Secondary School Upgrades,51.0,Q2010,bc-44900b2f9c,Burnaby Central Secondary,64,13.0,64,203
+2010-06-30,2010Q2,2210,Southern Interior Series Compensation (SISC) Project,61.0,Q2010,bc-243a9d0c8a,Southern Interior series compensation,61,0.0,65,746
+2010-06-30,2010Q2,2308,Chilliwack Senior Secondary Replacement,52.0,Q2010,bc-0af73867d4,Chilliwack Secondary,58,6.0,64,221
+2010-06-30,2010Q2,2353,Cheakamus Dam Upgrades,73.0,Q2010,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,73,0.0,65,213
+2010-06-30,2010Q2,2362,Sierra Yoyo Desan Road Upgrades,187.0,Q2010,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,64,922
+2010-06-30,2010Q2,2365,Capacitor Station 5L71/5L72 Project,65.0,Q2010,bc-7d4c613e69,Seymour Arm series capacitor,58,-7.0,65,609
+2010-06-30,2010Q2,2386,Dawson Creek Reinforcement,132.0,Q2010,bc-a3721d95df,Dawson Creek area reinforcement,132,0.0,65,916
+2010-06-30,2010Q2,2456,UBC Pharmaceutical Science Building,133.0,Q2010,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,64,472
+2010-06-30,2010Q2,2458,Fort Nelson Generating Station Upgrade,165.0,Q2010,bc-438b077bdd,Fort Nelson generating station upgrade,165,0.0,65,921
+2010-06-30,2010Q2,2459,Columbia Valley Transmission Project,155.0,Q2010,bc-6aa2d04784,Columbia Valley transmission,145,-10.0,65,615
+2010-06-30,2010Q2,2460,Mica Dam Gas Insulated Switchgear Replacement,200.0,Q2010,bc-93e5f85918,Mica Dam gas insulated switchgear replacement,200,0.0,65,733
+2010-06-30,2010Q2,2508,Stave Falls Spillway Gate Upgrades,,Q2010,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,72,,65,307
+2010-06-30,2010Q2,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,,Q2010,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,102,,65,774
+2010-09-30,2010Q3,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Q2010B,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,46,296
+2010-09-30,2010Q3,1494,Interior - Lower Mainland Transmission Line Expansion,599.0,Q2010B,bc-3d3bddedc0,Interior to Lower Mainland transmission line,599,0.0,46,188
+2010-09-30,2010Q3,1498,Revelstoke Generating Facility,250.0,Q2010B,bc-8cea43b748,Revelstoke Unit 5 generation,250,0.0,46,762
+2010-09-30,2010Q3,1499,Mica Generating Station Improvement,97.0,Q2010B,bc-8046a16aa8,Mica Dam – generator stator replacement,89,-8.0,46,761
+2010-09-30,2010Q3,1850,Mica Generating Facility Upgrade - Unit 5 and Unit 6,858.0,Q2010B,bc-513d9eb685,Mica units 5 and 6 project,800,-58.0,46,760
+2010-09-30,2010Q3,2058,Northwest Transmission Line,404.0,Q2010B,bc-23e8d178a3,Northwest transmission line,404,0.0,46,916
+2010-09-30,2010Q3,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,Q2010B,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,44,764
+2010-09-30,2010Q3,2097,Ruskin Dam Seismic Improvement Project,112.0,Q2010B,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,52,-60.0,46,307
+2010-09-30,2010Q3,2100,Central Vancouver Island Reinforcement Project,91.0,Q2010B,bc-513cb444f5,Central Vancouver Island transmission line,91,0.0,46,78
+2010-09-30,2010Q3,2179,Centennial Secondary School,51.0,Q2010B,bc-c8a4f6c7a2,Centennial Secondary,62,11.0,44,239
+2010-09-30,2010Q3,2180,Alberni District Secondary School,58.0,Q2010B,bc-fe1ca07082,Alberni District Secondary,58,0.0,44,88
+2010-09-30,2010Q3,2181,Burnaby Central Secondary School Upgrades,51.0,Q2010B,bc-44900b2f9c,Burnaby Central Secondary,64,13.0,44,207
+2010-09-30,2010Q3,2210,Southern Interior Series Compensation (SISC) Project,61.0,Q2010B,bc-243a9d0c8a,Southern Interior series compensation,61,0.0,46,770
+2010-09-30,2010Q3,2308,Chilliwack Senior Secondary Replacement,52.0,Q2010B,bc-0af73867d4,Chilliwack Secondary,58,6.0,44,226
+2010-09-30,2010Q3,2353,Cheakamus Dam Upgrades,73.0,Q2010B,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,73,0.0,46,217
+2010-09-30,2010Q3,2362,Sierra Yoyo Desan Road Upgrades,187.0,Q2010B,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,44,944
+2010-09-30,2010Q3,2365,Capacitor Station 5L71/5L72 Project,65.0,Q2010B,bc-7d4c613e69,Seymour Arm series capacitor,58,-7.0,46,633
+2010-09-30,2010Q3,2386,Dawson Creek Reinforcement,132.0,Q2010B,bc-a3721d95df,Dawson Creek area reinforcement,132,0.0,46,938
+2010-09-30,2010Q3,2456,UBC Pharmaceutical Science Building,133.0,Q2010B,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,44,568
+2010-09-30,2010Q3,2458,Fort Nelson Generating Station Upgrade,165.0,Q2010B,bc-438b077bdd,Fort Nelson generating station upgrade,165,0.0,46,943
+2010-09-30,2010Q3,2459,Columbia Valley Transmission Project,145.0,Q2010B,bc-6aa2d04784,Columbia Valley transmission,145,0.0,46,639
+2010-09-30,2010Q3,2460,Mica Dam Gas Insulated Switchgear Replacement,200.0,Q2010B,bc-93e5f85918,Mica Dam gas insulated switchgear replacement,200,0.0,46,758
+2010-09-30,2010Q3,2508,Stave Falls Spillway Gate Upgrades,72.0,Q2010B,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,72,0.0,46,308
+2010-09-30,2010Q3,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,102.0,Q2010B,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,102,0.0,46,796
+2010-09-30,2010Q3,2676,George M Shrum Turbine Upgrade,314.0,Q2010B,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,314,0.0,46,952
+2010-09-30,2010Q3,2681,Vancouver City Central Transmission Expansion,,Q2010B,bc-61aa945122,Vancouver City Central transmission,201,,46,491
+2010-12-31,2010Q4,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,B2011,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,39,303
+2010-12-31,2010Q4,1494,Interior - Lower Mainland Transmission Project,599.0,B2011,bc-3d3bddedc0,Interior to Lower Mainland transmission line,600,1.0,39,190
+2010-12-31,2010Q4,1498,Revelstoke Generating Facility,250.0,B2011,bc-8cea43b748,Revelstoke Unit 5 generation,250,0.0,39,771
+2010-12-31,2010Q4,1850,Mica Generating Facility Upgrade - Unit 5 and Unit 6,858.0,B2011,bc-513d9eb685,Mica units 5 and 6 project,800,-58.0,39,769
+2010-12-31,2010Q4,2058,Northwest Transmission Line (NTL) Project,404.0,B2011,bc-23e8d178a3,Northwest transmission line,395,-9.0,39,923
+2010-12-31,2010Q4,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,B2011,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,38,773
+2010-12-31,2010Q4,2097,Ruskin Dam Seismic Improvement Project,112.0,B2011,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,52,-60.0,39,315
+2010-12-31,2010Q4,2100,Central Vancouver Island Transmission Project,91.0,B2011,bc-513cb444f5,Central Vancouver Island transmission line,66,-25.0,39,74
+2010-12-31,2010Q4,2179,Centennial Secondary School,51.0,B2011,bc-c8a4f6c7a2,Centennial Secondary,62,11.0,38,243
+2010-12-31,2010Q4,2180,Alberni District Secondary School,58.0,B2011,bc-fe1ca07082,Alberni District Secondary,58,0.0,38,84
+2010-12-31,2010Q4,2181,Burnaby Central Secondary School Upgrades,51.0,B2011,bc-44900b2f9c,Burnaby Central Secondary,64,13.0,38,210
+2010-12-31,2010Q4,2210,Southern Interior Series Compensation (SISC) Project,61.0,B2011,bc-243a9d0c8a,Southern Interior series compensation,61,0.0,39,779
+2010-12-31,2010Q4,2308,Chilliwack Senior Secondary Replacement,52.0,B2011,bc-0af73867d4,Chilliwack Secondary,58,6.0,38,230
+2010-12-31,2010Q4,2353,Cheakamus Dam Upgrades,73.0,B2011,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,64,-9.0,39,223
+2010-12-31,2010Q4,2362,Sierra Yoyo Desan Road Upgrades,187.0,B2011,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,38,953
+2010-12-31,2010Q4,2365,Capacitor Station 5L71/5L72 Project,65.0,B2011,bc-7d4c613e69,Seymour Arm series capacitor,58,-7.0,39,638
+2010-12-31,2010Q4,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,132.0,B2011,bc-a3721d95df,Dawson Creek area reinforcement,132,0.0,39,948
+2010-12-31,2010Q4,2456,UBC Pharmaceutical Science Building,133.0,B2011,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,38,565
+2010-12-31,2010Q4,2458,Fort Nelson Generating Station Upgrade,165.0,B2011,bc-438b077bdd,Fort Nelson generating station upgrade,139,-26.0,39,955
+2010-12-31,2010Q4,2459,Columbia Valley Transmission Project,145.0,B2011,bc-6aa2d04784,Columbia Valley transmission,154,9.0,39,645
+2010-12-31,2010Q4,2460,Mica Dam Gas Insulated Switchgear Replacement,200.0,B2011,bc-93e5f85918,Mica Dam gas insulated switchgear replacement,180,-20.0,39,767
+2010-12-31,2010Q4,2508,Stave Falls Spillway Gate Upgrades,72.0,B2011,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,65,-7.0,39,316
+2010-12-31,2010Q4,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,102.0,B2011,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,101,-1.0,39,802
+2010-12-31,2010Q4,2676,George M Shrum Turbine Upgrade,314.0,B2011,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,312,-2.0,39,962
+2010-12-31,2010Q4,2681,Vancouver City Central Transmission (VCCT) Project,201.0,B2011,bc-61aa945122,Vancouver City Central transmission,186,-15.0,39,563
+2011-03-31,2011Q1,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Y2011,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,57,302
+2011-03-31,2011Q1,1494,Interior - Lower Mainland Transmission Project,599.0,Y2011,bc-3d3bddedc0,Interior to Lower Mainland transmission line,600,1.0,57,186
+2011-03-31,2011Q1,1498,Revelstoke Generating Facility,250.0,Y2011,bc-8cea43b748,Revelstoke Unit 5 generation,250,0.0,57,776
+2011-03-31,2011Q1,1850,Mica Generating Facility Upgrade - Unit 5 and Unit 6,858.0,Y2011,bc-513d9eb685,Mica units 5 and 6 project,800,-58.0,57,774
+2011-03-31,2011Q1,2058,Northwest Transmission Line (NTL) Project,404.0,Y2011,bc-23e8d178a3,Northwest transmission line,395,-9.0,57,930
+2011-03-31,2011Q1,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,Y2011,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,56,778
+2011-03-31,2011Q1,2097,Ruskin Dam and Powerhouse Seismic Improvement Project,800.0,Y2011,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,847,47.0,57,312
+2011-03-31,2011Q1,2179,Centennial Secondary School,51.0,Y2011,bc-c8a4f6c7a2,Centennial Secondary,62,11.0,56,240
+2011-03-31,2011Q1,2180,Alberni District Secondary School,58.0,Y2011,bc-fe1ca07082,Alberni District Secondary,58,0.0,56,81
+2011-03-31,2011Q1,2181,Burnaby Central Secondary School Upgrades,51.0,Y2011,bc-44900b2f9c,Burnaby Central Secondary,64,13.0,56,204
+2011-03-31,2011Q1,2210,Southern Interior Series Compensation (SISC) Project,61.0,Y2011,bc-243a9d0c8a,Southern Interior series compensation,61,0.0,57,784
+2011-03-31,2011Q1,2308,Chilliwack Senior Secondary Replacement,52.0,Y2011,bc-0af73867d4,Chilliwack Secondary,58,6.0,56,226
+2011-03-31,2011Q1,2353,Cheakamus Dam Upgrades,73.0,Y2011,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,72,-1.0,57,219
+2011-03-31,2011Q1,2362,Sierra Yoyo Desan Road Upgrades,187.0,Y2011,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,56,961
+2011-03-31,2011Q1,2365,Capacitor Station 5L71/5L72 Project,65.0,Y2011,bc-7d4c613e69,Seymour Arm series capacitor,58,-7.0,57,645
+2011-03-31,2011Q1,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,132.0,Y2011,bc-a3721d95df,Dawson Creek area reinforcement,132,0.0,57,957
+2011-03-31,2011Q1,2456,UBC Pharmaceutical Science Building,133.0,Y2011,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,56,572
+2011-03-31,2011Q1,2458,Fort Nelson Generating Station Upgrade,165.0,Y2011,bc-438b077bdd,Fort Nelson generating station upgrade,139,-26.0,57,963
+2011-03-31,2011Q1,2459,Columbia Valley Transmission Project,145.0,Y2011,bc-6aa2d04784,Columbia Valley transmission,154,9.0,57,652
+2011-03-31,2011Q1,2460,Mica Dam Gas Insulated Switchgear Replacement,200.0,Y2011,bc-93e5f85918,Mica Dam gas insulated switchgear replacement,199,-1.0,57,772
+2011-03-31,2011Q1,2508,Stave Falls Spillway Gate Upgrades,72.0,Y2011,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,70,-2.0,57,314
+2011-03-31,2011Q1,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,102.0,Y2011,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,101,-1.0,57,805
+2011-03-31,2011Q1,2676,George M Shrum Turbine Upgrade,314.0,Y2011,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,312,-2.0,57,969
+2011-03-31,2011Q1,2681,Vancouver City Central Transmission (VCCT) Project,201.0,Y2011,bc-61aa945122,Vancouver City Central transmission,186,-15.0,57,569
+2011-06-30,2011Q2,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Q2011,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,53,313
+2011-06-30,2011Q2,1494,Interior - Lower Mainland Transmission Project,780.0,Q2011,bc-3d3bddedc0,Interior to Lower Mainland transmission line,600,-180.0,53,195
+2011-06-30,2011Q2,1498,Revelstoke Unit 5 Project,250.0,Q2011,bc-8cea43b748,Revelstoke Unit 5 generation,250,0.0,53,799
+2011-06-30,2011Q2,1850,Mica Generating Facility Upgrade - Unit 5 and Unit 6,800.0,Q2011,bc-513d9eb685,Mica units 5 and 6 project,800,0.0,53,796
+2011-06-30,2011Q2,2058,Northwest Transmission Line (NTL) Project,404.0,Q2011,bc-23e8d178a3,Northwest transmission line,395,-9.0,53,950
+2011-06-30,2011Q2,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,Q2011,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,52,798
+2011-06-30,2011Q2,2095,John Hart Replacement,1000.0,Q2011,bc-41d091afa1,John Hart replacement,1350,350.0,53,2
+2011-06-30,2011Q2,2097,Ruskin Dam and Powerhouse Seismic Improvement Project,867.0,Q2011,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,847,-20.0,53,324
+2011-06-30,2011Q2,2179,Centennial Secondary School,51.0,Q2011,bc-c8a4f6c7a2,Centennial Secondary,62,11.0,52,251
+2011-06-30,2011Q2,2180,Alberni District Secondary School,58.0,Q2011,bc-fe1ca07082,Alberni District Secondary,58,0.0,52,90
+2011-06-30,2011Q2,2181,Burnaby Central Secondary School Upgrades,51.0,Q2011,bc-44900b2f9c,Burnaby Central Secondary,64,13.0,52,213
+2011-06-30,2011Q2,2210,Southern Interior Series Compensation (SISC) Project,82.0,Q2011,bc-243a9d0c8a,Southern Interior series compensation,61,-21.0,53,805
+2011-06-30,2011Q2,2308,Chilliwack Senior Secondary Replacement,52.0,Q2011,bc-0af73867d4,Chilliwack Secondary,58,6.0,52,238
+2011-06-30,2011Q2,2353,Cheakamus Dam Upgrades,73.0,Q2011,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,72,-1.0,53,228
+2011-06-30,2011Q2,2362,Sierra Yoyo Desan Road Upgrades,187.0,Q2011,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,52,979
+2011-06-30,2011Q2,2365,Seymour Arm Series (Capacitor Station 5L71/5L72 Project),100.0,Q2011,bc-7d4c613e69,Seymour Arm series capacitor,58,-42.0,53,669
+2011-06-30,2011Q2,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,250.0,Q2011,bc-a3721d95df,Dawson Creek area reinforcement,132,-118.0,53,976
+2011-06-30,2011Q2,2456,UBC Pharmaceutical Science Building,133.0,Q2011,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,52,591
+2011-06-30,2011Q2,2458,Fort Nelson Generating Station Upgrade,150.0,Q2011,bc-438b077bdd,Fort Nelson generating station upgrade,139,-11.0,53,981
+2011-06-30,2011Q2,2459,Columbia Valley Transmission Project,209.0,Q2011,bc-6aa2d04784,Columbia Valley transmission,154,-55.0,53,677
+2011-06-30,2011Q2,2460,Mica Dam Gas Insulated Switchgear Replacement,200.0,Q2011,bc-93e5f85918,Mica gas insulated switchgear replacement,199,-1.0,53,795
+2011-06-30,2011Q2,2508,Stave Falls Spillway Gate Upgrades,72.0,Q2011,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,70,-2.0,53,331
+2011-06-30,2011Q2,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,102.0,Q2011,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,101,-1.0,53,827
+2011-06-30,2011Q2,2676,GM Shrum Turbine Upgrade,314.0,Q2011,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,312,-2.0,53,988
+2011-06-30,2011Q2,2681,Vancouver City Central Transmission (VCCT) Project,195.0,Q2011,bc-61aa945122,Vancouver City Central transmission,186,-9.0,53,587
+2011-06-30,2011Q2,2807,Lions Gate Hospital Acute Mental Health Facility,62.0,Q2011,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,58,-4.0,52,355
+2011-09-30,2011Q3,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Q2011B,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,47,310
+2011-09-30,2011Q3,1494,Interior - Lower Mainland Transmission Project,780.0,Q2011B,bc-3d3bddedc0,Interior to Lower Mainland transmission line,709,-71.0,47,194
+2011-09-30,2011Q3,1850,Mica Generating Facility Upgrade - Unit 5 and Unit 6,800.0,Q2011B,bc-513d9eb685,Mica units 5 and 6 project,739,-61.0,47,793
+2011-09-30,2011Q3,2058,Northwest Transmission Line (NTL) Project,525.0,Q2011B,bc-23e8d178a3,Northwest transmission line,561,36.0,47,941
+2011-09-30,2011Q3,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,Q2011B,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,46,795
+2011-09-30,2011Q3,2095,John Hart Replacement,1000.0,Q2011B,bc-41d091afa1,John Hart replacement,1350,350.0,47,5
+2011-09-30,2011Q3,2097,Ruskin Dam and Powerhouse Seismic Improvement Project,867.0,Q2011B,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,780,-87.0,47,322
+2011-09-30,2011Q3,2179,Centennial Secondary School,51.0,Q2011B,bc-c8a4f6c7a2,Centennial Secondary,62,11.0,46,249
+2011-09-30,2011Q3,2180,Alberni District Secondary School,58.0,Q2011B,bc-fe1ca07082,Alberni District Secondary,58,0.0,46,89
+2011-09-30,2011Q3,2181,Burnaby Central Secondary School Upgrades,51.0,Q2011B,bc-44900b2f9c,Burnaby Central Secondary,64,13.0,46,210
+2011-09-30,2011Q3,2308,Chilliwack Senior Secondary Replacement,52.0,Q2011B,bc-0af73867d4,Chilliwack Secondary,58,6.0,46,237
+2011-09-30,2011Q3,2353,Cheakamus Dam Upgrades,73.0,Q2011B,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,63,-10.0,47,227
+2011-09-30,2011Q3,2362,Sierra Yoyo Desan Road Upgrades,187.0,Q2011B,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,187,0.0,46,971
+2011-09-30,2011Q3,2365,Seymour Arm Series (Capacitor Station 5L71/5L72 Project),100.0,Q2011B,bc-7d4c613e69,Seymour Arm series capacitor,100,0.0,47,672
+2011-09-30,2011Q3,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,250.0,Q2011B,bc-a3721d95df,Dawson Creek area reinforcement,250,0.0,47,967
+2011-09-30,2011Q3,2456,UBC Pharmaceutical Science Building,133.0,Q2011B,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,46,597
+2011-09-30,2011Q3,2458,Fort Nelson Generating Station Upgrade,150.0,Q2011B,bc-438b077bdd,Fort Nelson generating station upgrade,149,-1.0,47,973
+2011-09-30,2011Q3,2459,Columbia Valley Transmission Project,209.0,Q2011B,bc-6aa2d04784,Columbia Valley transmission,133,-76.0,47,680
+2011-09-30,2011Q3,2460,Mica Dam Gas Insulated Switchgear Replacement,200.0,Q2011B,bc-93e5f85918,Mica gas insulated switchgear replacement,188,-12.0,47,791
+2011-09-30,2011Q3,2508,Stave Falls Spillway Gate Upgrades,72.0,Q2011B,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,64,-8.0,47,329
+2011-09-30,2011Q3,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,102.0,Q2011B,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,94,-8.0,47,820
+2011-09-30,2011Q3,2676,GM Shrum Turbine Upgrade,314.0,Q2011B,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,288,-26.0,47,980
+2011-09-30,2011Q3,2681,Vancouver City Central Transmission (VCCT) Project,195.0,Q2011B,bc-61aa945122,Vancouver City Central transmission,177,-18.0,47,594
+2011-09-30,2011Q3,2807,Lions Gate Hospital Acute Mental Health Facility,62.0,Q2011B,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,58,-4.0,46,355
+2011-12-31,2011Q4,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,B2012,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,50,906
+2011-12-31,2011Q4,1494,Interior - Lower Mainland Transmission Project,709.0,B2012,bc-3d3bddedc0,Interior to Lower Mainland transmission line,709,0.0,50,806
+2011-12-31,2011Q4,1850,Upper Columbia Capacity Additions - Mica Generating Facility Upgrade - Unit 5 and Unit 6,739.0,B2012,bc-513d9eb685,Mica units 5 and 6 project,739,0.0,50,580
+2011-12-31,2011Q4,2058,Northwest Transmission Line (NTL) Project,561.0,B2012,bc-23e8d178a3,Northwest transmission line,561,0.0,50,655
+2011-12-31,2011Q4,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,B2012,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,49,632
+2011-12-31,2011Q4,2095,John Hart Replacement,1000.0,B2012,bc-41d091afa1,John Hart replacement,1350,350.0,50,586
+2011-12-31,2011Q4,2097,Ruskin Dam and Powerhouse Seismic Improvement Project,780.0,B2012,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,780,0.0,50,585
+2011-12-31,2011Q4,2179,Centennial Secondary School,50.0,B2012,bc-c8a4f6c7a2,Centennial Secondary,62,12.0,49,599
+2011-12-31,2011Q4,2180,Alberni District Secondary School,58.0,B2012,bc-fe1ca07082,Alberni District Secondary,58,0.0,49,618
+2011-12-31,2011Q4,2181,Burnaby Central Secondary School Upgrades,51.0,B2012,bc-44900b2f9c,Burnaby Central Secondary,60,9.0,49,600
+2011-12-31,2011Q4,2308,Chilliwack Senior Secondary Replacement,52.0,B2012,bc-0af73867d4,Chilliwack Secondary,58,6.0,49,507
+2011-12-31,2011Q4,2353,Cheakamus Dam Upgrades,72.0,B2012,bc-f9147e1d25,Cheakamus spillway gate reliability upgrade,63,-9.0,50,458
+2011-12-31,2011Q4,2362,Sierra Yoyo Desan Road Upgrades,187.0,B2012,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,137,-50.0,49,442
+2011-12-31,2011Q4,2365,Seymour Arm Series (Capacitor Station 5L71/5L72 Project),100.0,B2012,bc-7d4c613e69,Seymour Arm series capacitor,100,0.0,50,465
+2011-12-31,2011Q4,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,250.0,B2012,bc-a3721d95df,Dawson Creek area reinforcement,250,0.0,50,473
+2011-12-31,2011Q4,2456,UBC Pharmaceutical Science Building,133.0,B2012,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,49,399
+2011-12-31,2011Q4,2458,Fort Nelson Generating Station Upgrade,163.0,B2012,bc-438b077bdd,Fort Nelson generating station upgrade,163,0.0,50,384
+2011-12-31,2011Q4,2459,Columbia Valley Transmission Project,133.0,B2012,bc-6aa2d04784,Columbia Valley transmission,133,0.0,50,391
+2011-12-31,2011Q4,2460,Mica Gas Insulated Switchgear Replacement,188.0,B2012,bc-93e5f85918,Mica gas insulated switchgear replacement,188,0.0,50,395
+2011-12-31,2011Q4,2508,Stave Falls Spillway Gate Upgrades,64.0,B2012,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,64,0.0,50,339
+2011-12-31,2011Q4,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,94.0,B2012,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,94,0.0,50,368
+2011-12-31,2011Q4,2676,GM Shrum Turbine Upgrade,288.0,B2012,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,288,0.0,50,227
+2011-12-31,2011Q4,2681,Vancouver City Central Transmission (VCCT) Project,177.0,B2012,bc-61aa945122,Vancouver City Central transmission,177,0.0,50,230
+2011-12-31,2011Q4,2807,Lions Gate Hospital Acute Mental Health Facility,62.0,B2012,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,58,-4.0,49,107
+2012-03-31,2012Q1,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Y2012,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,55,296
+2012-03-31,2012Q1,1494,Interior - Lower Mainland Transmission Project,709.0,Y2012,bc-3d3bddedc0,Interior to Lower Mainland transmission line,709,0.0,55,194
+2012-03-31,2012Q1,1850,Upper Columbia Capacity Additions - Mica Generating Facility Upgrade - Unit 5 and Unit 6,739.0,Y2012,bc-513d9eb685,Mica units 5 and 6 project,739,0.0,55,765
+2012-03-31,2012Q1,2058,Northwest Transmission Line (NTL) Project,561.0,Y2012,bc-23e8d178a3,Northwest transmission line,561,0.0,55,915
+2012-03-31,2012Q1,2081,Revelstoke Secondary and New Elementary School Replacement,55.0,Y2012,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,54,767
+2012-03-31,2012Q1,2095,John Hart Replacement,1350.0,Y2012,bc-41d091afa1,John Hart replacement,1350,0.0,55,5
+2012-03-31,2012Q1,2097,Ruskin Dam Safety and Powerhouse Upgrade,780.0,Y2012,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,780,0.0,55,308
+2012-03-31,2012Q1,2178,Kitsilano Secondary School,58.0,Y2012,bc-8ee2fbf7aa,Kitsilano Secondary,58,0.0,54,533
+2012-03-31,2012Q1,2179,Centennial Secondary School,50.0,Y2012,bc-c8a4f6c7a2,Centennial Secondary,62,12.0,54,234
+2012-03-31,2012Q1,2180,Alberni District Secondary School,58.0,Y2012,bc-fe1ca07082,Alberni District Secondary,58,0.0,54,86
+2012-03-31,2012Q1,2181,Burnaby Central Secondary School Upgrades,51.0,Y2012,bc-44900b2f9c,Burnaby Central Secondary,60,9.0,54,207
+2012-03-31,2012Q1,2308,Chilliwack Senior Secondary Replacement,52.0,Y2012,bc-0af73867d4,Chilliwack Secondary,58,6.0,54,221
+2012-03-31,2012Q1,2346,Oak Bay High School Replacement,62.0,Y2012,bc-e1383e5993,Oak Bay Secondary,50,-12.0,54,80
+2012-03-31,2012Q1,2362,Sierra Yoyo Desan Road Upgrades,187.0,Y2012,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,137,-50.0,54,945
+2012-03-31,2012Q1,2365,Seymour Arm Series (Capacitor Station 5L71/5L72 Project),100.0,Y2012,bc-7d4c613e69,Seymour Arm series capacitor,100,0.0,55,659
+2012-03-31,2012Q1,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,250.0,Y2012,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,250,0.0,55,942
+2012-03-31,2012Q1,2456,UBC Pharmaceutical Science Building,155.0,Y2012,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,-22.0,54,589
+2012-03-31,2012Q1,2458,Fort Nelson Generating Station Upgrade,164.0,Y2012,bc-438b077bdd,Fort Nelson generating station upgrade,164,0.0,55,949
+2012-03-31,2012Q1,2459,Columbia Valley Transmission Project,133.0,Y2012,bc-6aa2d04784,Columbia Valley transmission,133,0.0,55,664
+2012-03-31,2012Q1,2460,Mica Gas Insulated Switchgear Replacement,199.0,Y2012,bc-93e5f85918,Mica gas insulated switchgear replacement,199,0.0,55,763
+2012-03-31,2012Q1,2508,Stave Falls Spillway Gate Upgrades,64.0,Y2012,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,64,0.0,55,315
+2012-03-31,2012Q1,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,94.0,Y2012,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,94,0.0,55,786
+2012-03-31,2012Q1,2676,GM Shrum Units 1 to 5 Turbine Replacement,288.0,Y2012,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,288,0.0,55,956
+2012-03-31,2012Q1,2681,Vancouver City Central Transmission (VCCT) Project,177.0,Y2012,bc-61aa945122,Vancouver City Central transmission,177,0.0,55,586
+2012-03-31,2012Q1,2807,Lions Gate Hospital Acute Mental Health Facility,62.0,Y2012,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,58,-4.0,54,344
+2012-06-30,2012Q2,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Q2012,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,48,291
+2012-06-30,2012Q2,1494,Interior - Lower Mainland Transmission Project,709.0,Q2012,bc-3d3bddedc0,Interior to Lower Mainland transmission line,709,0.0,48,196
+2012-06-30,2012Q2,1850,Upper Columbia Capacity Additions - Mica Generating Facility Upgrade - Unit 5 and Unit 6,739.0,Q2012,bc-513d9eb685,Mica units 5 and 6 project,739,0.0,48,768
+2012-06-30,2012Q2,2058,Northwest Transmission Line (NTL) Project,561.0,Q2012,bc-23e8d178a3,Northwest transmission line,561,0.0,48,921
+2012-06-30,2012Q2,2081,Revelstoke Secondary and Begbie View Elementary School Replacement,55.0,Q2012,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,47,770
+2012-06-30,2012Q2,2095,John Hart Replacement,1350.0,Q2012,bc-41d091afa1,John Hart replacement,1149,-201.0,48,5
+2012-06-30,2012Q2,2097,Ruskin Dam Safety and Powerhouse Upgrade,801.0,Q2012,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,780,-21.0,48,304
+2012-06-30,2012Q2,2178,Kitsilano Secondary School Replacement,58.0,Q2012,bc-8ee2fbf7aa,Kitsilano Secondary,58,0.0,47,528
+2012-06-30,2012Q2,2179,Centennial Secondary School,50.0,Q2012,bc-c8a4f6c7a2,Centennial Secondary,62,12.0,47,232
+2012-06-30,2012Q2,2180,Alberni District Secondary School,58.0,Q2012,bc-fe1ca07082,Alberni District Secondary,58,0.0,47,86
+2012-06-30,2012Q2,2308,Chilliwack Senior Secondary Replacement,52.0,Q2012,bc-0af73867d4,Chilliwack Secondary,58,6.0,47,219
+2012-06-30,2012Q2,2346,Oak Bay High School Replacement,52.0,Q2012,bc-e1383e5993,Oak Bay Secondary,50,-2.0,47,80
+2012-06-30,2012Q2,2362,Sierra Yoyo Desan Road Upgrades,187.0,Q2012,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,137,-50.0,47,953
+2012-06-30,2012Q2,2365,Seymour Arm Series (Capacitor Station 5L71/5L72 Project),100.0,Q2012,bc-7d4c613e69,Seymour Arm series capacitor,85,-15.0,48,664
+2012-06-30,2012Q2,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,300.0,Q2012,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,300,0.0,48,948
+2012-06-30,2012Q2,2456,UBC Pharmaceutical Science Building,155.0,Q2012,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,-22.0,47,590
+2012-06-30,2012Q2,2459,Columbia Valley Transmission Project,133.0,Q2012,bc-6aa2d04784,Columbia Valley transmission,133,0.0,48,669
+2012-06-30,2012Q2,2460,Mica Gas Insulated Switchgear Replacement,200.0,Q2012,bc-93e5f85918,Mica gas insulated switchgear replacement,199,-1.0,48,766
+2012-06-30,2012Q2,2508,Stave Falls Spillway Gate Upgrades,64.0,Q2012,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,64,0.0,48,312
+2012-06-30,2012Q2,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,95.0,Q2012,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,94,-1.0,48,789
+2012-06-30,2012Q2,2676,GM Shrum Units 1 to 5 Turbine Replacement,288.0,Q2012,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,288,0.0,48,962
+2012-06-30,2012Q2,2681,Vancouver City Central Transmission (VCCT) Project,173.0,Q2012,bc-61aa945122,Vancouver City Central transmission,173,0.0,48,585
+2012-06-30,2012Q2,2807,Lions Gate Hospital Acute Mental Health Facility,62.0,Q2012,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,47,340
+2012-06-30,2012Q2,2951,Lakes District Hospital Replacement,55.0,Q2012,bc-38d7d37a0d,Lakes District Hospital,55,0.0,47,924
+2012-06-30,2012Q2,2954,Queen Charlotte Islands General Hospital Replacement,50.0,Q2012,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,47,936
+2012-09-30,2012Q3,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,2460.0,Q2012B,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,859.0,27,294
+2012-09-30,2012Q3,1494,Interior - Lower Mainland Transmission Project,709.0,Q2012B,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,16.0,27,199
+2012-09-30,2012Q3,1850,Upper Columbia Capacity Additions - Mica Generating Facility Upgrade - Unit 5 and Unit 6,739.0,Q2012B,bc-513d9eb685,Mica units 5 and 6 project,714,-25.0,27,771
+2012-09-30,2012Q3,2058,Northwest Transmission Line (NTL) Project,561.0,Q2012B,bc-23e8d178a3,Northwest transmission line,617,56.0,27,927
+2012-09-30,2012Q3,2081,Revelstoke Secondary and Begbie View Elementary School Replacement,55.0,Q2012B,bc-64b1cee90b,Revelstoke Elementary and Secondary,60,5.0,26,773
+2012-09-30,2012Q3,2095,John Hart Replacement,1350.0,Q2012B,bc-41d091afa1,John Hart replacement,1149,-201.0,27,5
+2012-09-30,2012Q3,2097,Ruskin Dam Safety and Powerhouse Upgrade,801.0,Q2012B,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,-53.0,27,309
+2012-09-30,2012Q3,2178,Kitsilano Secondary School Replacement,58.0,Q2012B,bc-8ee2fbf7aa,Kitsilano Secondary,58,0.0,26,531
+2012-09-30,2012Q3,2179,Centennial Secondary School,49.0,Q2012B,bc-c8a4f6c7a2,Centennial Secondary,62,13.0,26,235
+2012-09-30,2012Q3,2180,Alberni District Secondary School,58.0,Q2012B,bc-fe1ca07082,Alberni District Secondary,58,0.0,26,85
+2012-09-30,2012Q3,2308,Chilliwack Senior Secondary Replacement,52.0,Q2012B,bc-0af73867d4,Chilliwack Secondary,58,6.0,26,218
+2012-09-30,2012Q3,2346,Oak Bay High School Replacement,52.0,Q2012B,bc-e1383e5993,Oak Bay Secondary,50,-2.0,26,79
+2012-09-30,2012Q3,2362,Sierra Yoyo Desan Road Upgrades,137.0,Q2012B,bc-483bded4e3,Sierra Yoyo-Desan Road upgrade,137,0.0,26,960
+2012-09-30,2012Q3,2365,Seymour Arm Series (Capacitor Station 5L71/5L72 Project),100.0,Q2012B,bc-7d4c613e69,Seymour Arm series capacitor,81,-19.0,27,667
+2012-09-30,2012Q3,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,300.0,Q2012B,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,255,-45.0,27,954
+2012-09-30,2012Q3,2456,UBC Pharmaceutical Science Building,133.0,Q2012B,bc-52e1112c8e,University of British Columbia – Pharmaceutical Sciences and Centre for Drug Research & Development,133,0.0,26,637
+2012-09-30,2012Q3,2459,Columbia Valley Transmission Project,133.0,Q2012B,bc-6aa2d04784,Columbia Valley transmission,113,-20.0,27,672
+2012-09-30,2012Q3,2460,Mica Gas Insulated Switchgear Replacement,200.0,Q2012B,bc-93e5f85918,Mica gas insulated switchgear replacement,199,-1.0,27,769
+2012-09-30,2012Q3,2508,Stave Falls Spillway Gate Upgrades,64.0,Q2012B,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,64,0.0,27,314
+2012-09-30,2012Q3,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,95.0,Q2012B,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,90,-5.0,27,792
+2012-09-30,2012Q3,2676,GM Shrum Units 1 to 5 Turbine Replacement,288.0,Q2012B,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,272,-16.0,27,967
+2012-09-30,2012Q3,2681,Vancouver City Central Transmission (VCCT) Project,173.0,Q2012B,bc-61aa945122,Vancouver City Central transmission,201,28.0,27,587
+2012-09-30,2012Q3,2807,Lions Gate Hospital Acute Mental Health Facility,62.0,Q2012B,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,26,359
+2012-09-30,2012Q3,2951,Lakes District Hospital Replacement,55.0,Q2012B,bc-38d7d37a0d,Lakes District Hospital,55,0.0,26,930
+2012-09-30,2012Q3,2954,Queen Charlotte Islands General Hospital Replacement,50.0,Q2012B,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,26,941
+2012-12-31,2012Q4,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,B2013,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,42,282
+2012-12-31,2012Q4,1494,Interior - Lower Mainland Transmission Project (ILM),725.0,B2013,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,42,187
+2012-12-31,2012Q4,1850,Upper Columbia Capacity Additions - Mica Generating Facility Upgrade - Unit 5 and Unit 6,714.0,B2013,bc-513d9eb685,Mica units 5 and 6 project,714,0.0,42,768
+2012-12-31,2012Q4,2058,Northwest Transmission Line (NTL) Project,561.0,B2013,bc-23e8d178a3,Northwest transmission line,617,56.0,42,925
+2012-12-31,2012Q4,2095,John Hart Replacement,1149.0,B2013,bc-41d091afa1,John Hart replacement,1149,0.0,42,5
+2012-12-31,2012Q4,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,B2013,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,42,297
+2012-12-31,2012Q4,2178,Kitsilano Secondary School Replacement,58.0,B2013,bc-8ee2fbf7aa,Kitsilano Secondary,58,0.0,41,520
+2012-12-31,2012Q4,2179,Centennial Secondary School,62.0,B2013,bc-c8a4f6c7a2,Centennial Secondary,62,0.0,41,221
+2012-12-31,2012Q4,2308,Chilliwack Senior Secondary Replacement,58.0,B2013,bc-0af73867d4,Chilliwack Secondary,58,0.0,41,207
+2012-12-31,2012Q4,2346,Oak Bay High School Replacement,52.0,B2013,bc-e1383e5993,Oak Bay Secondary,52,0.0,41,74
+2012-12-31,2012Q4,2365,Seymour Arm Series (Capacitor Station 5L71/5L72 Project) (SASC),55.0,B2013,bc-7d4c613e69,Seymour Arm series capacitor,55,0.0,42,664
+2012-12-31,2012Q4,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,255.0,B2013,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,255,0.0,42,953
+2012-12-31,2012Q4,2459,Columbia Valley Transmission Project (CVT),255.0,B2013,bc-6aa2d04784,Columbia Valley transmission,114,-141.0,42,671
+2012-12-31,2012Q4,2460,Mica Gas Insulated Switchgear Replacement,199.0,B2013,bc-93e5f85918,Mica gas insulated switchgear replacement,199,0.0,42,766
+2012-12-31,2012Q4,2508,Stave Falls Spillway Gate Upgrades,64.0,B2013,bc-1a197dc601,Stave Falls spillway gate reliability upgrade,64,0.0,42,302
+2012-12-31,2012Q4,2550,Hugh Keenleyside Dam Spillway Gate Upgrades,90.0,B2013,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,90,0.0,42,789
+2012-12-31,2012Q4,2639,ARIEL (Advanced Rare IsotopE Laboratory),63.0,B2013,bc-409aec151a,University of Victoria – Superconducting electron accelerator at TRIUMF,65,2.0,41,141
+2012-12-31,2012Q4,2674,Belmont Secondary School Replacement,52.0,B2013,bc-f1590b6ed4,Belmont Secondary,56,4.0,41,40
+2012-12-31,2012Q4,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,B2013,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,272,0.0,42,966
+2012-12-31,2012Q4,2681,Vancouver City Central Transmission (VCCT) Project,180.0,B2013,bc-61aa945122,Vancouver City Central transmission,180,0.0,42,581
+2012-12-31,2012Q4,2712,Merritt Area Transmission Project - (MAT),66.0,B2013,bc-5d2a18b41a,Merritt area transmission,66,0.0,42,741
+2012-12-31,2012Q4,2807,Lions Gate Hospital Acute Mental Health Facility - Hope Centre,62.0,B2013,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,41,349
+2012-12-31,2012Q4,2951,Lakes District Hospital Replacement,55.0,B2013,bc-38d7d37a0d,Lakes District Hospital,55,0.0,41,928
+2012-12-31,2012Q4,2954,Queen Charlotte Islands General Hospital Replacement,50.0,B2013,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,41,940
+2013-03-31,2013Q1,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,Y2013,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,39,280
+2013-03-31,2013Q1,1494,Interior to Lower Mainland Project (ILM),725.0,Y2013,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,39,226
+2013-03-31,2013Q1,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,Y2013,bc-513d9eb685,Mica units 5 and 6 project,714,0.0,39,763
+2013-03-31,2013Q1,2058,Northwest Transmission Line (NTL),617.0,Y2013,bc-23e8d178a3,Northwest transmission line,746,129.0,39,919
+2013-03-31,2013Q1,2095,John Hart Replacement,1149.0,Y2013,bc-41d091afa1,John Hart replacement,1149,0.0,39,5
+2013-03-31,2013Q1,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Y2013,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,39,296
+2013-03-31,2013Q1,2178,Kitsilano Secondary School Replacement,58.0,Y2013,bc-8ee2fbf7aa,Kitsilano Secondary,62,4.0,38,525
+2013-03-31,2013Q1,2179,Centennial Secondary School,49.0,Y2013,bc-c8a4f6c7a2,Centennial Secondary,62,13.0,38,219
+2013-03-31,2013Q1,2308,Chilliwack Senior Secondary Replacement,58.0,Y2013,bc-0af73867d4,Chilliwack Secondary,58,0.0,38,205
+2013-03-31,2013Q1,2346,Oak Bay High School Replacement,52.0,Y2013,bc-e1383e5993,Oak Bay Secondary,52,0.0,38,74
+2013-03-31,2013Q1,2365,Seymour Arm Series Capacitor (SASC),81.0,Y2013,bc-7d4c613e69,Seymour Arm series capacitor,58,-23.0,39,660
+2013-03-31,2013Q1,2367,Surrey Area Substation Project (formerly Fleetwood Substation Project and Fraser Valley West Reinforcements) (SAS),94.0,Y2013,bc-cc17850885,Surrey area substation project,94,0.0,39,284
+2013-03-31,2013Q1,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,255.0,Y2013,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,255,0.0,39,948
+2013-03-31,2013Q1,2460,Mica Gas SF6 Insulated Switchgear Replacement Project,199.0,Y2013,bc-93e5f85918,Mica gas insulated switchgear replacement,199,0.0,39,762
+2013-03-31,2013Q1,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,Y2013,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,39,785
+2013-03-31,2013Q1,2639,ARIEL (Advanced Rare IsotopE Laboratory),65.0,Y2013,bc-409aec151a,University of Victoria – Superconducting electron accelerator at TRIUMF,65,0.0,38,140
+2013-03-31,2013Q1,2674,Belmont Secondary School Replacement,51.0,Y2013,bc-f1590b6ed4,Belmont Secondary,56,5.0,38,40
+2013-03-31,2013Q1,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,Y2013,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,272,0.0,39,961
+2013-03-31,2013Q1,2681,Vancouver City Central Transmission (VCCT),201.0,Y2013,bc-61aa945122,Vancouver City Central transmission,201,0.0,39,584
+2013-03-31,2013Q1,2712,Merritt Area Transmission Project - (MAT),66.0,Y2013,bc-5d2a18b41a,Merritt area transmission,66,0.0,39,738
+2013-03-31,2013Q1,2807,Lions Gate Hospital Acute Mental Health Facility - Hope Centre,62.0,Y2013,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,38,345
+2013-03-31,2013Q1,2951,Lakes District Hospital Replacement,55.0,Y2013,bc-38d7d37a0d,Lakes District Hospital,55,0.0,38,923
+2013-03-31,2013Q1,2954,Queen Charlotte Islands General Hospital Replacement,50.0,Y2013,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,38,935
+2013-03-31,2013Q1,2977,"Royal Inland Hospital - Clinical Services Building, parking and site infrastructure upgrading",80.0,Y2013,bc-99b7c0095b,Royal Inland Hospital,80,0.0,38,669
+2013-03-31,2013Q1,3112,Iskut Extension Transmission Line,130.0,Y2013,bc-e08724f024,Iskut extension project,180,50.0,39,920
+2013-06-30,2013Q2,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,Q2013,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,27,904
+2013-06-30,2013Q2,1494,Interior to Lower Mainland Project (ILM),725.0,Q2013,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,27,817
+2013-06-30,2013Q2,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,Q2013,bc-513d9eb685,Mica units 5 and 6 project,714,0.0,27,657
+2013-06-30,2013Q2,2058,Northwest Transmission Line (NTL),746.0,Q2013,bc-23e8d178a3,Northwest transmission line,746,0.0,27,694
+2013-06-30,2013Q2,2095,John Hart Replacement,1149.0,Q2013,bc-41d091afa1,John Hart replacement,1149,0.0,27,646
+2013-06-30,2013Q2,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Q2013,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,27,645
+2013-06-30,2013Q2,2178,Kitsilano Secondary School Replacement,62.0,Q2013,bc-8ee2fbf7aa,Kitsilano Secondary,64,2.0,26,659
+2013-06-30,2013Q2,2179,Centennial Secondary School,49.0,Q2013,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,26,661
+2013-06-30,2013Q2,2308,Chilliwack Senior Secondary Replacement,58.0,Q2013,bc-0af73867d4,Chilliwack Secondary,58,0.0,26,578
+2013-06-30,2013Q2,2346,Oak Bay High School Replacement,52.0,Q2013,bc-e1383e5993,Oak Bay Secondary,52,0.0,26,570
+2013-06-30,2013Q2,2362,Sierra Yoyo Desan Road Upgrades,162.0,Q2013,bc-483bded4e3,Sierra Yoyo Desan Road upgrade,137,-25.0,26,552
+2013-06-30,2013Q2,2365,Seymour Arm Series Capacitor (SASC),58.0,Q2013,bc-7d4c613e69,Seymour Arm series capacitor,58,0.0,27,543
+2013-06-30,2013Q2,2367,Surrey Area Substation Project (formerly Fraser Valley West) (SAS),94.0,Q2013,bc-cc17850885,Surrey area substation project,94,0.0,27,559
+2013-06-30,2013Q2,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,255.0,Q2013,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,255,0.0,27,546
+2013-06-30,2013Q2,2460,Mica Gas SF6 Insulated Switchgear Replacement Project,199.0,Q2013,bc-93e5f85918,Mica gas insulated switchgear replacement,199,0.0,27,517
+2013-06-30,2013Q2,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,Q2013,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,27,487
+2013-06-30,2013Q2,2639,ARIEL (Advanced Rare IsotopE Laboratory),65.0,Q2013,bc-409aec151a,University of Victoria – Superconducting electron accelerator at TRIUMF,65,0.0,26,433
+2013-06-30,2013Q2,2674,Belmont Secondary School Replacement,54.0,Q2013,bc-f1590b6ed4,Belmont Secondary,56,2.0,26,385
+2013-06-30,2013Q2,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,Q2013,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,272,0.0,27,391
+2013-06-30,2013Q2,2681,Vancouver City Central Transmission (VCCT),201.0,Q2013,bc-61aa945122,Vancouver City Central transmission,201,0.0,27,388
+2013-06-30,2013Q2,2712,Merritt Area Transmission Project - (MAT),66.0,Q2013,bc-5d2a18b41a,Merritt area transmission,66,0.0,27,361
+2013-06-30,2013Q2,2807,Lions Gate Hospital Acute Mental Health Facility - HOpe Centre,62.0,Q2013,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,26,316
+2013-06-30,2013Q2,2865,Big Bend Substation,56.0,Q2013,bc-4de111db3c,Big Bend substation,56,0.0,27,301
+2013-06-30,2013Q2,2951,Lakes District Hospital Replacement,55.0,Q2013,bc-38d7d37a0d,Lakes District Hospital,55,0.0,26,189
+2013-06-30,2013Q2,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,Q2013,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,26,191
+2013-06-30,2013Q2,2977,"Royal Inland Hospital - Clinical Services Building, parking and site infrastructure upgrading",80.0,Q2013,bc-99b7c0095b,Royal Inland Hospital,80,0.0,26,154
+2013-06-30,2013Q2,3112,Iskut Extension Transmission Line,180.0,Q2013,bc-e08724f024,Iskut extension project,180,0.0,27,61
+2013-06-30,2013Q2,3125,Long Beach Area Transmission Project (LBAR),56.0,Q2013,bc-794386c58e,Long Beach reinforcement,56,0.0,27,21
+2013-09-30,2013Q3,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,Q2013B,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,27,902
+2013-09-30,2013Q3,1494,Interior to Lower Mainland Project (ILM),725.0,Q2013B,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,27,816
+2013-09-30,2013Q3,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,Q2013B,bc-513d9eb685,Mica units 5 and 6 project,714,0.0,27,656
+2013-09-30,2013Q3,2058,Northwest Transmission Line (NTL),746.0,Q2013B,bc-23e8d178a3,Northwest transmission line,746,0.0,27,694
+2013-09-30,2013Q3,2095,John Hart Replacement,1149.0,Q2013B,bc-41d091afa1,John Hart replacement,1149,0.0,27,674
+2013-09-30,2013Q3,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Q2013B,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,27,673
+2013-09-30,2013Q3,2178,Kitsilano Secondary School Replacement,62.0,Q2013B,bc-8ee2fbf7aa,Kitsilano Secondary,64,2.0,26,660
+2013-09-30,2013Q3,2179,Centennial Secondary School,49.0,Q2013B,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,26,650
+2013-09-30,2013Q3,2308,Chilliwack Senior Secondary Replacement,58.0,Q2013B,bc-0af73867d4,Chilliwack Secondary,58,0.0,26,588
+2013-09-30,2013Q3,2346,Oak Bay High School Replacement,52.0,Q2013B,bc-e1383e5993,Oak Bay Secondary,52,0.0,26,582
+2013-09-30,2013Q3,2362,Sierra Yoyo Desan Road Upgrades,162.0,Q2013B,bc-483bded4e3,Sierra Yoyo Desan Road upgrade,137,-25.0,26,567
+2013-09-30,2013Q3,2365,Seymour Arm Series Capacitor (SASC),58.0,Q2013B,bc-7d4c613e69,Seymour Arm series capacitor,58,0.0,27,569
+2013-09-30,2013Q3,2367,Surrey Area Substation Project (formerly Fraser Valley West) (SAS),94.0,Q2013B,bc-cc17850885,Surrey area substation project,94,0.0,27,572
+2013-09-30,2013Q3,2386,Dawson Creek Chetwynd Area Transmission (DCAT) Project,296.0,Q2013B,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,296,0.0,27,557
+2013-09-30,2013Q3,2460,Mica Gas SF6 Insulated Switchgear Replacement Project,199.0,Q2013B,bc-93e5f85918,Mica gas insulated switchgear replacement,199,0.0,27,530
+2013-09-30,2013Q3,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,Q2013B,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,27,499
+2013-09-30,2013Q3,2639,ARIEL (Advanced Rare IsotopE Laboratory),65.0,Q2013B,bc-409aec151a,University of Victoria – Superconducting electron accelerator at TRIUMF,65,0.0,26,443
+2013-09-30,2013Q3,2674,Belmont Secondary School Replacement,54.0,Q2013B,bc-f1590b6ed4,Belmont Secondary,56,2.0,26,423
+2013-09-30,2013Q3,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,Q2013B,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,272,0.0,27,406
+2013-09-30,2013Q3,2681,Vancouver City Central Transmission (VCCT),201.0,Q2013B,bc-61aa945122,Vancouver City Central transmission,201,0.0,27,418
+2013-09-30,2013Q3,2712,Merritt Area Transmission Project - (MAT),66.0,Q2013B,bc-5d2a18b41a,Merritt area transmission,66,0.0,27,402
+2013-09-30,2013Q3,2807,Lions Gate Hospital Acute Mental Health Facility - HOpe Centre,62.0,Q2013B,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,26,340
+2013-09-30,2013Q3,2865,Big Bend Substation,56.0,Q2013B,bc-4de111db3c,Big Bend substation,56,0.0,27,333
+2013-09-30,2013Q3,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,Q2013B,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,26,227
+2013-09-30,2013Q3,2951,Lakes District Hospital Replacement,55.0,Q2013B,bc-38d7d37a0d,Lakes District Hospital,55,0.0,26,234
+2013-09-30,2013Q3,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,Q2013B,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,26,237
+2013-09-30,2013Q3,2977,"Royal Inland Hospital - Clinical Services Building, parking and site infrastructure upgrading",80.0,Q2013B,bc-99b7c0095b,Royal Inland Hospital,80,0.0,26,200
+2013-09-30,2013Q3,3112,Iskut Extension Transmission Line,180.0,Q2013B,bc-e08724f024,Iskut extension project,180,0.0,27,87
+2013-09-30,2013Q3,3125,Long Beach Area Transmission Project (LBAR),56.0,Q2013B,bc-794386c58e,Long Beach reinforcement,56,0.0,27,74
+2013-12-31,2013Q4,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,B2014,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,44,886
+2013-12-31,2013Q4,1494,Interior to Lower Mainland Project (ILM),725.0,B2014,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,44,804
+2013-12-31,2013Q4,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,B2014,bc-513d9eb685,Mica units 5 and 6 project,714,0.0,44,658
+2013-12-31,2013Q4,2058,Northwest Transmission Line (NTL),746.0,B2014,bc-23e8d178a3,Northwest transmission line,746,0.0,44,691
+2013-12-31,2013Q4,2095,John Hart Replacement,1093.0,B2014,bc-41d091afa1,John Hart replacement,1093,0.0,44,656
+2013-12-31,2013Q4,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,B2014,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,44,655
+2013-12-31,2013Q4,2178,Kitsilano Secondary School Replacement,62.0,B2014,bc-8ee2fbf7aa,Kitsilano Secondary,64,2.0,43,653
+2013-12-31,2013Q4,2179,Centennial Secondary School,49.0,B2014,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,43,652
+2013-12-31,2013Q4,2308,Chilliwack Senior Secondary Replacement,58.0,B2014,bc-0af73867d4,Chilliwack Secondary,58,0.0,43,578
+2013-12-31,2013Q4,2346,Oak Bay High School Replacement,52.0,B2014,bc-e1383e5993,Oak Bay Secondary,52,0.0,43,597
+2013-12-31,2013Q4,2362,Sierra Yoyo Desan Road Upgrades,162.0,B2014,bc-483bded4e3,Sierra Yoyo Desan Road upgrade,137,-25.0,43,575
+2013-12-31,2013Q4,2365,Seymour Arm Series Capacitor (SASC),48.0,B2014,bc-7d4c613e69,Seymour Arm series capacitor,48,0.0,44,559
+2013-12-31,2013Q4,2367,Surrey Area Substation Project (formerly Fraser Valley West) (SAS),94.0,B2014,bc-cc17850885,Surrey area substation project,94,0.0,44,552
+2013-12-31,2013Q4,2386,Dawson Creek Area Reinforcement (DCAT),296.0,B2014,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,296,0.0,44,566
+2013-12-31,2013Q4,2460,Mica Gas SF6 Insulated Switchgear Replacement Project,199.0,B2014,bc-93e5f85918,Mica gas insulated switchgear replacement,199,0.0,44,532
+2013-12-31,2013Q4,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,B2014,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,44,515
+2013-12-31,2013Q4,2639,ARIEL (Advanced Rare IsotopE Laboratory),65.0,B2014,bc-409aec151a,University of Victoria – Superconducting electron accelerator at TRIUMF,65,0.0,43,440
+2013-12-31,2013Q4,2674,Belmont Secondary School Replacement,54.0,B2014,bc-f1590b6ed4,Belmont Secondary,56,2.0,43,417
+2013-12-31,2013Q4,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,B2014,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,272,0.0,44,412
+2013-12-31,2013Q4,2681,Vancouver City Central Transmission (VCCT),201.0,B2014,bc-61aa945122,Vancouver City Central transmission,201,0.0,44,415
+2013-12-31,2013Q4,2712,Merritt Area Transmission Project - (MAT),65.0,B2014,bc-5d2a18b41a,Merritt area transmission,65,0.0,44,411
+2013-12-31,2013Q4,2807,Lions Gate Hospital Acute Mental Health Facility - HO pe Centre,62.0,B2014,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,43,314
+2013-12-31,2013Q4,2865,Big Bend Substation (BBS)(was South Burnaby Reinforcement),56.0,B2014,bc-4de111db3c,Big Bend substation,56,0.0,44,326
+2013-12-31,2013Q4,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,B2014,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,43,240
+2013-12-31,2013Q4,2951,Lakes District Hospital Replacement,55.0,B2014,bc-38d7d37a0d,Lakes District Hospital,55,0.0,43,239
+2013-12-31,2013Q4,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,B2014,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,43,244
+2013-12-31,2013Q4,2977,"Royal Inland Hospital - Clinical Services Building, parking and site infrastructure upgrading",80.0,B2014,bc-99b7c0095b,Royal Inland Hospital,80,0.0,43,230
+2013-12-31,2013Q4,3112,Iskut Extension Project,180.0,B2014,bc-e08724f024,Iskut extension project,180,0.0,44,106
+2013-12-31,2013Q4,3125,Long Beach Area Transmission Project (LBAR),56.0,B2014,bc-794386c58e,Long Beach reinforcement,56,0.0,44,87
+2014-03-31,2014Q1,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,Y2014,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,43,880
+2014-03-31,2014Q1,1494,Interior to Lower Mainland Project (ILM),725.0,Y2014,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,43,800
+2014-03-31,2014Q1,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,Y2014,bc-513d9eb685,Mica units 5 and 6 project,714,0.0,43,663
+2014-03-31,2014Q1,2058,Northwest Transmission Line (NTL),746.0,Y2014,bc-23e8d178a3,Northwest transmission line,746,0.0,43,679
+2014-03-31,2014Q1,2095,John Hart Replacement,1093.0,Y2014,bc-41d091afa1,John Hart replacement,1093,0.0,43,655
+2014-03-31,2014Q1,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Y2014,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,43,656
+2014-03-31,2014Q1,2178,Kitsilano Secondary School Replacement,62.0,Y2014,bc-8ee2fbf7aa,Kitsilano Secondary,64,2.0,42,651
+2014-03-31,2014Q1,2179,Centennial Secondary School,49.0,Y2014,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,42,643
+2014-03-31,2014Q1,2346,Oak Bay High School Replacement,52.0,Y2014,bc-e1383e5993,Oak Bay Secondary,52,0.0,42,592
+2014-03-31,2014Q1,2362,Sierra Yoyo Desan Road Upgrades,162.0,Y2014,bc-483bded4e3,Sierra Yoyo Desan Road upgrade,137,-25.0,42,566
+2014-03-31,2014Q1,2367,Surrey Area Substation Project (formerly Fraser Valley West) (SAS),94.0,Y2014,bc-cc17850885,Surrey area substation project,94,0.0,43,563
+2014-03-31,2014Q1,2386,Dawson Creek Area Reinforcement (DCAT),296.0,Y2014,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,296,0.0,43,574
+2014-03-31,2014Q1,2460,Mica Gas SF6 Insulated Switchgear Replacement Project,199.0,Y2014,bc-93e5f85918,Mica gas insulated switchgear replacement,199,0.0,43,527
+2014-03-31,2014Q1,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,Y2014,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,43,518
+2014-03-31,2014Q1,2639,ARIEL (Advanced Rare IsotopE Laboratory),65.0,Y2014,bc-409aec151a,University of Victoria – Superconducting electron accelerator at TRIUMF,67,2.0,42,457
+2014-03-31,2014Q1,2674,Belmont Secondary School Replacement,54.0,Y2014,bc-f1590b6ed4,Belmont Secondary,56,2.0,42,426
+2014-03-31,2014Q1,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,Y2014,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,272,0.0,43,438
+2014-03-31,2014Q1,2681,Vancouver City Central Transmission (VCCT),171.0,Y2014,bc-61aa945122,Vancouver City Central transmission,171,0.0,43,430
+2014-03-31,2014Q1,2712,Merritt Area Transmission Project - (MAT),65.0,Y2014,bc-5d2a18b41a,Merritt area transmission,65,0.0,43,422
+2014-03-31,2014Q1,2807,Lions Gate Hospital Acute Mental Health Facility - HO pe Centre,62.0,Y2014,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,42,352
+2014-03-31,2014Q1,2865,Big Bend Substation (BBS)(was South Burnaby Reinforcement),56.0,Y2014,bc-4de111db3c,Big Bend substation,56,0.0,43,349
+2014-03-31,2014Q1,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,Y2014,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,42,261
+2014-03-31,2014Q1,2951,Lakes District Hospital Replacement,55.0,Y2014,bc-38d7d37a0d,Lakes District Hospital,55,0.0,42,269
+2014-03-31,2014Q1,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,Y2014,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,42,266
+2014-03-31,2014Q1,2977,"Royal Inland Hospital - Clinical Services Building, parking and site infrastructure upgrading",80.0,Y2014,bc-99b7c0095b,Royal Inland Hospital,80,0.0,42,246
+2014-03-31,2014Q1,3112,Iskut Extension Project,180.0,Y2014,bc-e08724f024,Iskut extension project,180,0.0,43,144
+2014-03-31,2014Q1,3125,Long Beach Area Reinforcement Project (LBAR),56.0,Y2014,bc-794386c58e,Long Beach reinforcement,56,0.0,43,117
+2014-06-30,2014Q2,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,Q2014,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,25,875
+2014-06-30,2014Q2,1494,Interior to Lower Mainland Project (ILM),725.0,Q2014,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,25,795
+2014-06-30,2014Q2,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,Q2014,bc-513d9eb685,Mica units 5 and 6 project,714,0.0,25,663
+2014-06-30,2014Q2,2058,Northwest Transmission Line (NTL),746.0,Q2014,bc-23e8d178a3,Northwest transmission line,746,0.0,25,680
+2014-06-30,2014Q2,2095,John Hart Replacement,1093.0,Q2014,bc-41d091afa1,John Hart replacement,1093,0.0,25,660
+2014-06-30,2014Q2,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Q2014,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,25,662
+2014-06-30,2014Q2,2178,Kitsilano Secondary School Replacement,62.0,Q2014,bc-8ee2fbf7aa,Kitsilano Secondary,64,2.0,24,657
+2014-06-30,2014Q2,2179,Centennial Secondary School,49.0,Q2014,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,24,658
+2014-06-30,2014Q2,2346,Oak Bay High School Replacement,52.0,Q2014,bc-e1383e5993,Oak Bay Secondary,52,0.0,24,586
+2014-06-30,2014Q2,2362,Sierra Yoyo Desan Road Upgrades,162.0,Q2014,bc-483bded4e3,Sierra Yoyo Desan Road upgrade,137,-25.0,24,571
+2014-06-30,2014Q2,2367,Surrey Area Substation Project (formerly Fraser Valley West) (SAS),94.0,Q2014,bc-cc17850885,Surrey area substation project,94,0.0,25,572
+2014-06-30,2014Q2,2386,Dawson Creek Area Reinforcement (DCAT),296.0,Q2014,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,296,0.0,25,564
+2014-06-30,2014Q2,2460,Mica Gas SF6 Insulated Switchgear Replacement Project,199.0,Q2014,bc-93e5f85918,Mica gas insulated switchgear replacement,199,0.0,25,533
+2014-06-30,2014Q2,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,Q2014,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,25,525
+2014-06-30,2014Q2,2674,Belmont Secondary School Replacement,54.0,Q2014,bc-f1590b6ed4,Belmont Secondary,56,2.0,24,446
+2014-06-30,2014Q2,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,Q2014,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,272,0.0,25,437
+2014-06-30,2014Q2,2712,Merritt Area Transmission Project - (MAT),65.0,Q2014,bc-5d2a18b41a,Merritt area transmission,65,0.0,25,423
+2014-06-30,2014Q2,2807,Lions Gate Hospital Acute Mental Health Facility - HO pe Centre,62.0,Q2014,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,24,362
+2014-06-30,2014Q2,2865,Big Bend Substation (BBS)(was South Burnaby Reinforcement),56.0,Q2014,bc-4de111db3c,Big Bend substation,56,0.0,25,363
+2014-06-30,2014Q2,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,Q2014,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,24,286
+2014-06-30,2014Q2,2951,Lakes District Hospital Replacement,55.0,Q2014,bc-38d7d37a0d,Lakes District Hospital,55,0.0,24,288
+2014-06-30,2014Q2,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,Q2014,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,24,290
+2014-06-30,2014Q2,2977,"Royal Inland Hospital - Clinical Services Building, parking and site infrastructure upgrading",80.0,Q2014,bc-99b7c0095b,Royal Inland Hospital,80,0.0,24,273
+2014-06-30,2014Q2,3112,Iskut Extension Project,180.0,Q2014,bc-e08724f024,Iskut extension project,180,0.0,25,175
+2014-06-30,2014Q2,3125,Long Beach Area Reinforcement Project (LBAR),56.0,Q2014,bc-794386c58e,Long Beach reinforcement,56,0.0,25,147
+2014-09-30,2014Q3,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,Q2014B,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,29,886
+2014-09-30,2014Q3,1494,Interior to Lower Mainland Project (ILM),725.0,Q2014B,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,29,811
+2014-09-30,2014Q3,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,Q2014B,bc-513d9eb685,Mica units 5 and 6 project,714,0.0,29,661
+2014-09-30,2014Q3,2095,John Hart Replacement,1093.0,Q2014B,bc-41d091afa1,John Hart replacement,1093,0.0,29,664
+2014-09-30,2014Q3,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Q2014B,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,29,658
+2014-09-30,2014Q3,2178,Kitsilano Secondary School Replacement,62.0,Q2014B,bc-8ee2fbf7aa,Kitsilano Secondary,64,2.0,28,675
+2014-09-30,2014Q3,2179,Centennial Secondary School,49.0,Q2014B,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,28,680
+2014-09-30,2014Q3,2346,Oak Bay High School Replacement,52.0,Q2014B,bc-e1383e5993,Oak Bay Secondary,52,0.0,28,613
+2014-09-30,2014Q3,2362,Sierra Yoyo Desan Road Upgrades,162.0,Q2014B,bc-483bded4e3,Sierra Yoyo Desan Road upgrade,150,-12.0,28,586
+2014-09-30,2014Q3,2367,Surrey Area Substation Project (formerly Fraser Valley West) (SAS),94.0,Q2014B,bc-cc17850885,Surrey area substation project,94,0.0,29,588
+2014-09-30,2014Q3,2386,Dawson Creek / Chetwynd Area Transmission (DCAT),296.0,Q2014B,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,296,0.0,29,577
+2014-09-30,2014Q3,2460,Mica Gas SF6 Insulated Switchgear Replacement Project,199.0,Q2014B,bc-93e5f85918,Mica gas insulated switchgear replacement,199,0.0,29,552
+2014-09-30,2014Q3,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,Q2014B,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,29,531
+2014-09-30,2014Q3,2674,Belmont Secondary School Replacement,54.0,Q2014B,bc-f1590b6ed4,Belmont Secondary,56,2.0,28,471
+2014-09-30,2014Q3,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,Q2014B,bc-33883f1da4,GM Shrum units 1 to 5 turbine upgrade,272,0.0,29,465
+2014-09-30,2014Q3,2712,Merritt Area Transmission Project - (MAT),65.0,Q2014B,bc-5d2a18b41a,Merritt area transmission,65,0.0,29,438
+2014-09-30,2014Q3,2807,Lions Gate Hospital Acute Mental Health Facility - HO pe Centre,62.0,Q2014B,bc-e076c1aaf5,Lions Gate Hospital (Mental Health) Redevelopment,62,0.0,28,389
+2014-09-30,2014Q3,2865,Big Bend Substation (BBS)(was South Burnaby Reinforcement),56.0,Q2014B,bc-4de111db3c,Big Bend substation,56,0.0,29,409
+2014-09-30,2014Q3,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,Q2014B,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,28,314
+2014-09-30,2014Q3,2951,Lakes District Hospital Replacement,55.0,Q2014B,bc-38d7d37a0d,Lakes District Hospital,55,0.0,28,316
+2014-09-30,2014Q3,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,Q2014B,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,28,331
+2014-09-30,2014Q3,2977,"Royal Inland Hospital - Clinical Services Building, parking and site infrastructure upgrading",80.0,Q2014B,bc-99b7c0095b,Royal Inland Hospital,80,0.0,28,283
+2014-09-30,2014Q3,3108,Penticton Hospital Redevelopment,325.0,Q2014B,bc-01025f71d6,Penticton Regional Hospital – Patient Care Tower,325,0.0,28,86
+2014-09-30,2014Q3,3112,Iskut Extension Project,180.0,Q2014B,bc-e08724f024,Iskut extension project,180,0.0,29,206
+2014-09-30,2014Q3,3125,Long Beach Area Reinforcement Project (LBAR),56.0,Q2014B,bc-794386c58e,Long Beach reinforcement,56,0.0,29,178
+2014-09-30,2014Q3,3300,Cheakamus Unit 1 and Unit 2 Generator Replacement,74.0,Q2014B,bc-ef16ba724c,Cheakamus units 1 and 2 generator replacement,74,0.0,29,15
+2014-12-31,2014Q4,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,B2015,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,42,894
+2014-12-31,2014Q4,1103,Site C Clean Energy Project,8335.0,B2015,bc-4f98c47fd1,Peace River Site C clean energy project,8775,440.0,42,713
+2014-12-31,2014Q4,1494,Interior to Lower Mainland Project (ILM),725.0,B2015,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,42,818
+2014-12-31,2014Q4,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,B2015,bc-513d9eb685,Upper Columbia capacity additions at Mica units 5 and 6 project,714,0.0,42,691
+2014-12-31,2014Q4,2095,John Hart Generating Station Replacement,1093.0,B2015,bc-41d091afa1,John Hart generating station replacement,1093,0.0,42,671
+2014-12-31,2014Q4,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,B2015,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,42,688
+2014-12-31,2014Q4,2178,Kitsilano Secondary School Replacement,62.0,B2015,bc-8ee2fbf7aa,Kitsilano Secondary,64,2.0,41,670
+2014-12-31,2014Q4,2179,Centennial Secondary School,49.0,B2015,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,41,687
+2014-12-31,2014Q4,2346,Oak Bay High School Replacement,52.0,B2015,bc-e1383e5993,Oak Bay Secondary,52,0.0,41,628
+2014-12-31,2014Q4,2362,Sierra Yoyo Desan Road Upgrades,150.0,B2015,bc-483bded4e3,Sierra Yoyo Desan Road upgrade,150,0.0,41,603
+2014-12-31,2014Q4,2367,Surrey Area Substation Project,94.0,B2015,bc-cc17850885,Surrey area substation project,94,0.0,42,605
+2014-12-31,2014Q4,2386,Dawson Creek / Chetwynd Area Transmission Project,296.0,B2015,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,296,0.0,42,601
+2014-12-31,2014Q4,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,B2015,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,42,565
+2014-12-31,2014Q4,2674,Belmont Secondary School Replacement,62.0,B2015,bc-f1590b6ed4,Belmont Secondary,56,-6.0,41,479
+2014-12-31,2014Q4,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,B2015,bc-33883f1da4,GM Shrum units 1 to 5 turbine replacement,272,0.0,42,490
+2014-12-31,2014Q4,2712,Merritt Area Transmission Project,65.0,B2015,bc-5d2a18b41a,Merritt area transmission,65,0.0,42,468
+2014-12-31,2014Q4,2865,Big Bend Substation,56.0,B2015,bc-4de111db3c,Big Bend substation,56,0.0,42,415
+2014-12-31,2014Q4,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,B2015,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,41,344
+2014-12-31,2014Q4,2951,Lakes District Hospital Replacement,55.0,B2015,bc-38d7d37a0d,Lakes District Hospital,55,0.0,41,352
+2014-12-31,2014Q4,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,B2015,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,41,346
+2014-12-31,2014Q4,2977,"Royal Inland Hospital - Clinical Services Building, parking and site infrastructure upgrading",80.0,B2015,bc-99b7c0095b,Royal Inland Hospital,80,0.0,41,317
+2014-12-31,2014Q4,3108,Penticton Hospital Redevelopment,325.0,B2015,bc-01025f71d6,Penticton Regional Hospital – Patient Care Tower,325,0.0,41,109
+2014-12-31,2014Q4,3112,Iskut Extension Project,209.0,B2015,bc-e08724f024,Iskut extension project,209,0.0,42,234
+2014-12-31,2014Q4,3125,Long Beach Area Reinforcement,56.0,B2015,bc-794386c58e,Long Beach area reinforcement,56,0.0,42,217
+2014-12-31,2014Q4,3299,Surrey Secondary School,55.0,B2015,bc-94c65a98f5,Clayton North Secondary,55,0.0,41,70
+2014-12-31,2014Q4,3300,Cheakamus Unit 1 and Unit 2 Generator Replacement,74.0,B2015,bc-ef16ba724c,Cheakamus Unit 1 and Unit 2 generator replacement,74,0.0,42,71
+2015-03-31,2015Q1,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,Y2015,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,41,869
+2015-03-31,2015Q1,1103,Site C Clean Energy Project,8335.0,Y2015,bc-4f98c47fd1,Peace River Site C clean energy project,8775,440.0,41,690
+2015-03-31,2015Q1,1494,Interior to Lower Mainland Project (ILM),725.0,Y2015,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,41,799
+2015-03-31,2015Q1,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,Y2015,bc-513d9eb685,Upper Columbia capacity additions at Mica units 5 and 6 project,714,0.0,41,658
+2015-03-31,2015Q1,2095,John Hart Generating Station Replacement,1093.0,Y2015,bc-41d091afa1,John Hart generating station replacement,1093,0.0,41,662
+2015-03-31,2015Q1,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Y2015,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,41,663
+2015-03-31,2015Q1,2178,Kitsilano Secondary School Replacement,62.0,Y2015,bc-8ee2fbf7aa,Kitsilano Secondary,64,2.0,40,676
+2015-03-31,2015Q1,2179,Centennial Secondary School,49.0,Y2015,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,40,675
+2015-03-31,2015Q1,2346,Oak Bay High School Replacement,52.0,Y2015,bc-e1383e5993,Oak Bay Secondary,52,0.0,40,615
+2015-03-31,2015Q1,2367,Surrey Area Substation Project,94.0,Y2015,bc-cc17850885,Surrey area substation project,94,0.0,41,589
+2015-03-31,2015Q1,2386,Dawson Creek / Chetwynd Area Transmission Project,296.0,Y2015,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,296,0.0,41,586
+2015-03-31,2015Q1,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,Y2015,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,41,542
+2015-03-31,2015Q1,2674,Belmont Secondary School Replacement,62.0,Y2015,bc-f1590b6ed4,Belmont Secondary,56,-6.0,40,497
+2015-03-31,2015Q1,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,Y2015,bc-33883f1da4,GM Shrum units 1 to 5 turbine replacement,272,0.0,41,492
+2015-03-31,2015Q1,2712,Merritt Area Transmission Project,65.0,Y2015,bc-5d2a18b41a,Merritt area transmission,65,0.0,41,468
+2015-03-31,2015Q1,2865,Big Bend Substation,56.0,Y2015,bc-4de111db3c,Big Bend substation,56,0.0,41,438
+2015-03-31,2015Q1,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,Y2015,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,40,379
+2015-03-31,2015Q1,2951,Lakes District Hospital Replacement,55.0,Y2015,bc-38d7d37a0d,Lakes District Hospital,55,0.0,40,370
+2015-03-31,2015Q1,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,Y2015,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,40,375
+2015-03-31,2015Q1,2977,"Royal Inland Hospital - Clinical Services Building, parking and site infrastructure upgrading",400.0,Y2015,bc-99b7c0095b,Royal Inland Hospital,80,-320.0,40,356
+2015-03-31,2015Q1,3108,Penticton Hospital Redevelopment,325.0,Y2015,bc-01025f71d6,Penticton Regional Hospital – Patient Care Tower,325,0.0,40,145
+2015-03-31,2015Q1,3125,Long Beach Area Reinforcement,56.0,Y2015,bc-794386c58e,Long Beach area reinforcement,56,0.0,41,238
+2015-03-31,2015Q1,3299,Clayton North Secondary School,55.0,Y2015,bc-94c65a98f5,Clayton North Secondary,55,0.0,40,83
+2015-03-31,2015Q1,3300,Cheakamus Unit 1 and Unit 2 Generator Replacement,74.0,Y2015,bc-ef16ba724c,Cheakamus Unit 1 and Unit 2 generator replacement,74,0.0,41,82
+2015-06-30,2015Q2,939,Gateway Program - Port Mann Bridge/Highway 1 Improvements,3300.0,Q2015,bc-010aeb430b,Port Mann Bridge / Highway 1,3319,19.0,25,861
+2015-06-30,2015Q2,1103,Site C Clean Energy Project,8335.0,Q2015,bc-4f98c47fd1,Peace River Site C clean energy project,8775,440.0,25,694
+2015-06-30,2015Q2,1494,Interior to Lower Mainland Project (ILM),725.0,Q2015,bc-3d3bddedc0,Interior to Lower Mainland transmission line,725,0.0,25,791
+2015-06-30,2015Q2,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,Q2015,bc-513d9eb685,Upper Columbia capacity additions at Mica units 5 and 6 project,714,0.0,25,670
+2015-06-30,2015Q2,2095,John Hart Generating Station Replacement,1093.0,Q2015,bc-41d091afa1,John Hart generating station replacement,1093,0.0,25,662
+2015-06-30,2015Q2,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Q2015,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,25,661
+2015-06-30,2015Q2,2178,Kitsilano Secondary School Replacement,62.0,Q2015,bc-8ee2fbf7aa,Kitsilano Secondary,64,2.0,24,678
+2015-06-30,2015Q2,2179,Centennial Secondary School,49.0,Q2015,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,24,677
+2015-06-30,2015Q2,2346,Oak Bay High School Replacement,52.0,Q2015,bc-e1383e5993,Oak Bay Secondary,52,0.0,24,616
+2015-06-30,2015Q2,2367,Surrey Area Substation Project,94.0,Q2015,bc-cc17850885,Surrey area substation project,94,0.0,25,592
+2015-06-30,2015Q2,2386,Dawson Creek / Chetwynd Area Transmission Project,296.0,Q2015,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,296,0.0,25,595
+2015-06-30,2015Q2,2550,Hugh Keenleyside Spillway Gate Reliability Upgrades,123.0,Q2015,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,25,548
+2015-06-30,2015Q2,2674,Belmont Secondary School Replacement,62.0,Q2015,bc-f1590b6ed4,Belmont Secondary,56,-6.0,24,506
+2015-06-30,2015Q2,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,Q2015,bc-33883f1da4,GM Shrum units 1 to 5 turbine replacement,272,0.0,25,501
+2015-06-30,2015Q2,2712,Merritt Area Transmission Project,65.0,Q2015,bc-5d2a18b41a,Merritt area transmission,65,0.0,25,475
+2015-06-30,2015Q2,2865,Big Bend Substation,56.0,Q2015,bc-4de111db3c,Big Bend substation,56,0.0,25,443
+2015-06-30,2015Q2,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,Q2015,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,24,382
+2015-06-30,2015Q2,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,Q2015,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,24,392
+2015-06-30,2015Q2,2977,Royal Inland Hospital - Clinical Services Building,400.0,Q2015,bc-99b7c0095b,Royal Inland Hospital,80,-320.0,24,363
+2015-06-30,2015Q2,3108,Penticton Hospital Redevelopment,325.0,Q2015,bc-01025f71d6,Penticton Regional Hospital – Patient Care Tower,325,0.0,24,168
+2015-06-30,2015Q2,3125,Long Beach Area Reinforcement,56.0,Q2015,bc-794386c58e,Long Beach area reinforcement,56,0.0,25,272
+2015-06-30,2015Q2,3299,Clayton North Secondary School,55.0,Q2015,bc-94c65a98f5,Clayton North Secondary,55,0.0,24,110
+2015-06-30,2015Q2,3300,Cheakamus Unit 1 and Unit 2 Generator Replacement,74.0,Q2015,bc-ef16ba724c,Cheakamus Unit 1 and Unit 2 generator replacement,74,0.0,25,114
+2015-06-30,2015Q2,3422,Highway 1 Admirals/McKenzie Interchange,85.0,Q2015,bc-3736fc6a50,Highway 1 – Admirals Road/McKenzie Avenue Interchange,85,0.0,24,30
+2015-09-30,2015Q3,1103,Site C Clean Energy Project,8335.0,Q2015B,bc-4f98c47fd1,Site C clean energy project,8775,440.0,27,707
+2015-09-30,2015Q3,1494,Interior to Lower Mainland Project,743.0,Q2015B,bc-3d3bddedc0,Interior to Lower Mainland transmission line,743,0.0,27,795
+2015-09-30,2015Q3,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,Q2015B,bc-513d9eb685,Upper Columbia capacity additions at Mica units 5 and 6 project,714,0.0,27,687
+2015-09-30,2015Q3,2095,John Hart Generating Station Replacement,1093.0,Q2015B,bc-41d091afa1,John Hart generating station replacement,1093,0.0,27,692
+2015-09-30,2015Q3,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Q2015B,bc-e4d318fbee,Ruskin Dam safety and powerhouse upgrade,748,0.0,27,690
+2015-09-30,2015Q3,2178,Kitsilano Secondary School Replacement,62.0,Q2015B,bc-8ee2fbf7aa,Kitsilano Secondary,65,3.0,26,676
+2015-09-30,2015Q3,2179,Centennial Secondary School,49.0,Q2015B,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,26,674
+2015-09-30,2015Q3,2346,Oak Bay High School Replacement,52.0,Q2015B,bc-e1383e5993,Oak Bay Secondary,52,0.0,26,635
+2015-09-30,2015Q3,2367,Surrey Area Substation Project,94.0,Q2015B,bc-cc17850885,Surrey area substation project,94,0.0,27,607
+2015-09-30,2015Q3,2386,Dawson Creek / Chetwynd Area Transmission Project,296.0,Q2015B,bc-a3721d95df,Dawson Creek/Chetwynd area transmission,296,0.0,27,615
+2015-09-30,2015Q3,2550,Hugh Keenleyside Spillway Gate Reliability Upgrade,123.0,Q2015B,bc-fb3f70bc8d,Hugh Keenleyside spillway gate reliability upgrade,123,0.0,27,570
+2015-09-30,2015Q3,2674,Belmont Secondary School Replacement,62.0,Q2015B,bc-f1590b6ed4,Belmont Secondary,56,-6.0,26,517
+2015-09-30,2015Q3,2676,GM Shrum Units 1 to 5 Turbine Replacement,272.0,Q2015B,bc-33883f1da4,GM Shrum units 1 to 5 turbine replacement,272,0.0,27,519
+2015-09-30,2015Q3,2712,Merritt Area Transmission Project,65.0,Q2015B,bc-5d2a18b41a,Merritt area transmission,65,0.0,27,490
+2015-09-30,2015Q3,2865,Big Bend Substation,67.0,Q2015B,bc-4de111db3c,Big Bend substation,67,0.0,27,469
+2015-09-30,2015Q3,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,Q2015B,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,26,407
+2015-09-30,2015Q3,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,Q2015B,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,26,405
+2015-09-30,2015Q3,2977,Royal Inland Hospital - Clinical Services Building,80.0,Q2015B,bc-99b7c0095b,Royal Inland Hospital,80,0.0,26,376
+2015-09-30,2015Q3,2978,Royal Columbian Hospital Redevelopment - Phase 1,259.0,Q2015B,bc-f978d7e70c,Royal Columbian Hospital,259,0.0,26,383
+2015-09-30,2015Q3,3108,Penticton Hospital Redevelopment,325.0,Q2015B,bc-01025f71d6,Penticton Regional Hospital – Patient Care Tower,325,0.0,26,211
+2015-09-30,2015Q3,3125,Long Beach Area Reinforcement,56.0,Q2015B,bc-794386c58e,Long Beach area reinforcement,56,0.0,27,297
+2015-09-30,2015Q3,3299,Clayton North Secondary School,55.0,Q2015B,bc-94c65a98f5,Clayton North Secondary,55,0.0,26,21
+2015-09-30,2015Q3,3300,Cheakamus Unit 1 and Unit 2 Generator Replacement,74.0,Q2015B,bc-ef16ba724c,Cheakamus Unit 1 and Unit 2 generator replacement,74,0.0,27,161
+2015-09-30,2015Q3,3422,Highway 1 Admirals/McKenzie Interchange,85.0,Q2015B,bc-3736fc6a50,Highway 1 – Admirals Road/McKenzie Avenue Interchange,85,0.0,26,66
+2015-09-30,2015Q3,3442,216 Street Interchange/ Highway 1 Widening,59.0,Q2015B,bc-34d08e3aad,Highway 1 widening and 216th Street Interchange,59,0.0,26,14
+2015-09-30,2015Q3,3462,Horne Payne Substation Project,94.0,Q2015B,bc-6e9461ba27,Horne Payne Substation project,94,0.0,27,41
+2015-09-30,2015Q3,3463,G.M. Shrum Units 1 to 10 Control Systems Upgrade Project,63.0,Q2015B,bc-3a1aeb3573,G.M. Shrum Units 1-10 Control System upgrade,63,0.0,27,28
+2015-12-31,2015Q4,1103,Site C Clean Energy Project,8335.0,B2016,bc-4f98c47fd1,BC Hydro – Site C clean energy project,8775,440.0,43,707
+2015-12-31,2015Q4,1494,Interior to Lower Mainland Project,743.0,B2016,bc-3d3bddedc0,BC Hydro – Interior to Lower Mainland transmission line,743,0.0,43,792
+2015-12-31,2015Q4,1850,Upper Columbia Capacity Additions at Mica - Units 5 and 6,714.0,B2016,bc-513d9eb685,BC Hydro – Upper Columbia capacity additions at Mica units 5 and 6 project,714,0.0,43,667
+2015-12-31,2015Q4,2095,John Hart Generating Station Replacement,1093.0,B2016,bc-41d091afa1,BC Hydro – John Hart generating station replacement,1093,0.0,43,669
+2015-12-31,2015Q4,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,B2016,bc-e4d318fbee,BC Hydro – Ruskin Dam safety and powerhouse upgrade,748,0.0,43,668
+2015-12-31,2015Q4,2178,Kitsilano Secondary School Replacement,62.0,B2016,bc-8ee2fbf7aa,Kitsilano Secondary,65,3.0,42,672
+2015-12-31,2015Q4,2179,Centennial Secondary School,49.0,B2016,bc-c8a4f6c7a2,Centennial Secondary,61,12.0,42,670
+2015-12-31,2015Q4,2276,Trans Canada Hwy Improvements - Monte Creek to Pritchard,60.0,B2016,bc-1b275f4473,Highway 1 – Monte Creek to Pritchard,69,9.0,42,638
+2015-12-31,2015Q4,2367,Surrey Area Substation Project,94.0,B2016,bc-cc17850885,BC Hydro – Surrey area substation project,94,0.0,43,606
+2015-12-31,2015Q4,2386,Dawson Creek / Chetwynd Area Transmission Project,296.0,B2016,bc-a3721d95df,BC Hydro – Dawson Creek/Chetwynd area transmission,296,0.0,43,609
+2015-12-31,2015Q4,2550,Hugh Keenleyside Spillway Gate Reliability Upgrade,123.0,B2016,bc-fb3f70bc8d,BC Hydro – Hugh Keenleyside spillway gate reliability upgrade,123,0.0,43,569
+2015-12-31,2015Q4,2676,GM Shrum Units 1 to 5 Turbine Replacement,185.0,B2016,bc-33883f1da4,BC Hydro – GM Shrum units 1 to 5 turbine replacement,185,0.0,43,524
+2015-12-31,2015Q4,2712,Merritt Area Transmission Project,65.0,B2016,bc-5d2a18b41a,BC Hydro – Merritt area transmission,65,0.0,43,508
+2015-12-31,2015Q4,2865,Big Bend Substation,67.0,B2016,bc-4de111db3c,BC Hydro – Big Bend substation,67,0.0,43,472
+2015-12-31,2015Q4,2869,Vancouver General Hospital - Joseph and Rosalie Segal Family Centre,82.0,B2016,bc-7bd967a7c6,Vancouver General Hospital – Joseph and Rosalie Segal Family Health Centre,82,0.0,42,424
+2015-12-31,2015Q4,2954,Queen Charlotte/Haida Gwaii General Hospital Replacement,50.0,B2016,bc-33fe62e93b,Queen Charlotte/Haida Gwaii Hospital,50,0.0,42,429
+2015-12-31,2015Q4,2977,Royal Inland Hospital - Clinical Services Building,80.0,B2016,bc-99b7c0095b,Royal Inland Hospital,80,0.0,42,390
+2015-12-31,2015Q4,2978,Royal Columbian Hospital Redevelopment - Phase 1,259.0,B2016,bc-f978d7e70c,Royal Columbian Hospital,259,0.0,42,403
+2015-12-31,2015Q4,3108,Penticton Hospital Redevelopment,325.0,B2016,bc-01025f71d6,Penticton Regional Hospital – Patient Care Tower,325,0.0,42,228
+2015-12-31,2015Q4,3110,Highway 97 Improvements - Highway 33 to Edwards Road,60.0,B2016,bc-fc3957c827,Highway 97 widening from Highway 33 to Edwards Road,60,0.0,42,330
+2015-12-31,2015Q4,3125,Long Beach Area Reinforcement,56.0,B2016,bc-794386c58e,BC Hydro – Long Beach area reinforcement,56,0.0,43,307
+2015-12-31,2015Q4,3299,Clayton North Secondary School,55.0,B2016,bc-94c65a98f5,Clayton North Secondary,55,0.0,42,59
+2015-12-31,2015Q4,3300,Cheakamus Unit 1 and Unit 2 Generator Replacement,74.0,B2016,bc-ef16ba724c,BC Hydro – Cheakamus Unit 1 and Unit 2 generator replacement,74,0.0,43,169
+2015-12-31,2015Q4,3422,Highway 1 Admirals/McKenzie Interchange,85.0,B2016,bc-3736fc6a50,Highway 1 – Admirals Road/McKenzie Avenue Interchange,85,0.0,42,87
+2015-12-31,2015Q4,3442,216 Street Interchange/ Highway 1 Widening,59.0,B2016,bc-34d08e3aad,Highway 1 widening and 216th Street Interchange,59,0.0,42,36
+2015-12-31,2015Q4,3462,Horne Payne Substation Project,93.0,B2016,bc-6e9461ba27,BC Hydro – Horne Payne Substation project,93,0.0,43,52
+2015-12-31,2015Q4,3463,G.M. Shrum Units 1 to 10 Control Systems Upgrade Project,60.0,B2016,bc-3a1aeb3573,BC Hydro – G.M. Shrum G1-G10 Control System upgrade,60,0.0,43,50
+2015-12-31,2015Q4,3581,Fort St. John and Taylor Electrical Supply,53.0,B2016,bc-8c36ae959a,BC Hydro – Fort St. John and Taylor Electrical Supply,53,0.0,43,11
+2016-03-31,2016Q1,1103,Site C Clean Energy Project,8335.0,Y2016,bc-4f98c47fd1,BC Hydro – Site C clean energy project,8775,440.0,45,690
 2016-03-31,2016Q1,1162,New Westminster Secondary School,82.0,Y2016,bc-28cde5ea8a,New Westminster Secondary,107,25.0,44,816
 2016-03-31,2016Q1,2095,John Hart Generating Station Replacement,1093.0,Y2016,bc-41d091afa1,BC Hydro – John Hart generating station replacement,1093,0.0,45,662
 2016-03-31,2016Q1,2097,Ruskin Dam Safety and Powerhouse Upgrade,748.0,Y2016,bc-e4d318fbee,BC Hydro – Ruskin Dam safety and powerhouse upgrade,748,0.0,45,665

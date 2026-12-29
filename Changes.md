@@ -1,5 +1,11 @@
 # Editions and corrections
 
+## [Version 3.1.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v3.1.0)
+
+The funding filters distinguish unreported funding from an explicit negative flag. Eight Excel line breaks and one completion date have been normalized in the later inventory records.
+
+Adds all 40 quarterly B.C. Major Projects Inventory workbooks from Q1 2006 through Q4 2015 (36,945 new inventory rows across 2,406 inventory IDs) recovered from archived Province of British Columbia Excel releases, bringing full-period coverage to 76 MPI issues (2006–2025) and 85 financial reports (2006–2026). Adds 100 editorial cross-references linking 2006–2015 financial entries and procurement splits to inventory records (362 total links; 2,799 same-quarter full-cost comparisons). The unified directory now covers 3,760 entries and 78,758 historical records, with a site-wide coverage and historical-limitations note documenting evolving provincial fields (pre-Q3 2011 uncategorized MPI sheets, Q2 2012 public flag, Q2 2018 government-level flags, early provincial-share-only financial tables, and the three 2024–2025 MPI workbooks missing from this collection). The v1 research paper, 2016–2026 comparisons, sensitivity tests and watchlists remain unchanged.
+
 ## [Version 3.0.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v3.0.0)
 
 [Financial reports from 2006–2015](history/README.md) add 85 entries and extend 58 existing financial histories. The directory now covers 2,339 entries and 41,813 records. Early provincial shares are separate from full project costs. The Major Projects Inventory begins in 2016 in this archive. The research paper and comparisons retain their 2016–2026 scope.

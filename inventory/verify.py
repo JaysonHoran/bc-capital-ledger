@@ -76,8 +76,8 @@ SELECT i.through,i.issue,m.mpi_id,m.name AS inventory_name,m.cost_m AS inventory
        r.report,o.project,o.raw AS fiscal_name,o.total AS fiscal_m,
        round(o.total-m.cost_m,3) AS difference_m, o.page,m.source_row
 FROM mpi_links l JOIN mpi_observations m USING(mpi_id)
-JOIN mpi_issues i USING(issue) JOIN reports r ON r.through=i.through
-JOIN observations o ON o.report=r.report AND o.project=l.project
+JOIN mpi_issues i USING(issue) JOIN reports r ON r.through=i.through AND r.report<>'U2013'
+JOIN observations o ON o.report=r.report AND o.project=l.project AND o.total IS NOT NULL
 WHERE l.relationship='project';
 CREATE VIEW unified_observations AS
 SELECT dm.entry_id,
@@ -152,8 +152,23 @@ def unified_sector(fiscal_sector, mpi_category):
             'Manufacturing': 'Manufacturing',
             'Other Services': 'Other',
         }
-        return mapping.get(c, 'Other')
-    return 'Other'
+        if c in mapping:
+            return mapping[c]
+        lc = c.lower()
+        if any(k in lc for k in ('utilities', 'sewage', 'waste treatment', 'water,')):
+            return 'Power & utilities'
+        if any(k in lc for k in ('educational', 'health care', 'correctional', 'public administration', 'information services', 'transportation/education')):
+            return 'Public services'
+        if any(k in lc for k in ('pipeline', 'port', 'harbour', 'warehousing', 'transportation', 'compressor station')):
+            return 'Transportation & warehousing'
+        if any(k in lc for k in ('mining', 'oil', 'gas processing', 'carbon capture')):
+            return 'Mining, oil & gas'
+        if 'manufacturing' in lc:
+            return 'Manufacturing'
+        if any(k in lc for k in ('residential', 'commercial', 'retail', 'accommodation', 'resort', 'housing')):
+            return 'Residential & commercial'
+        return 'Other'
+    return 'Not classified'
 
 
 def build_directory(db, links):
@@ -281,14 +296,18 @@ def build_directory(db, links):
             entry_kind = 'grouped' if rel_links else 'matched'
             fiscal_cost_m, fiscal_through = f_last[6], f_last[4]
             mpi_cost_m, mpi_through = best_m[8], best_m[6]
-            if fiscal_through >= mpi_through:
+            if fiscal_cost_m is not None and (fiscal_through >= mpi_through or mpi_cost_m is None):
                 display_cost_m = fiscal_cost_m
                 display_cost_source = 'financial'
                 display_cost_through = fiscal_through
-            else:
+            elif mpi_cost_m is not None:
                 display_cost_m = mpi_cost_m
                 display_cost_source = 'inventory'
                 display_cost_through = mpi_through
+            else:
+                display_cost_m = None
+                display_cost_source = 'financial'
+                display_cost_through = fiscal_through
             parts = []
             if dup_links:
                 dup_ids = ', '.join(f'MPI {l[2]}' for l in sorted(dup_links, key=lambda x: x[2]))
@@ -312,9 +331,10 @@ def build_directory(db, links):
             display_cost_through = fiscal_through
             note = f'Related inventory scope ({len(mids)} MPI ID(s)); estimates are kept separate by source.'
         else:
-            # Multiple financial entries + 1 MPI entry (either sequential proposals or concurrent split contracts/phases)
-            assert len(mids) == 1
-            primary_mid = mids[0]
+            # Multiple financial entries + 1+ MPI entries (sequential proposals or concurrent split contracts/phases)
+            dup_mids = {l[2] for l in dup_links}
+            cand_mids = [m for m in mids if m not in dup_mids] or mids
+            primary_mid = max(cand_mids, key=lambda m: (m_hist[m][-1][6], m_hist[m][-1][8] or -1, m))
             m_last = m_hist[primary_mid][-1]
             # Check if financial entries overlap in any report
             f_reports = [set(r[5] for r in f_hist[fid]) for fid in fids]
@@ -332,13 +352,15 @@ def build_directory(db, links):
                 entry_kind = 'grouped'
                 fiscal_cost_m, fiscal_through = f_last[6], f_last[4]
                 mpi_cost_m, mpi_through = m_last[8], m_last[6]
-                if fiscal_through >= mpi_through:
+                if fiscal_cost_m is not None and (fiscal_through >= mpi_through or mpi_cost_m is None):
                     display_cost_m, display_cost_source, display_cost_through = fiscal_cost_m, 'financial', fiscal_through
-                else:
+                elif mpi_cost_m is not None:
                     display_cost_m, display_cost_source, display_cost_through = mpi_cost_m, 'inventory', mpi_through
-                note = f'Groups {len(fids)} sequential financial proposals with MPI {primary_mid}.'
+                else:
+                    display_cost_m, display_cost_source, display_cost_through = None, 'financial', fiscal_through
+                note = f'Groups {len(fids)} sequential financial series with MPI {primary_mid}.'
             else:
-                # Concurrent split contracts (P3/Direct) or concurrent phases (Burnaby Hospital)
+                # Concurrent split contracts (P3/Direct) or concurrent phases (Burnaby Hospital, Kelowna/Vernon)
                 entry_id = f'mpi-{primary_mid}'
                 name = m_last[1]
                 entry_kind = 'grouped'
@@ -347,7 +369,10 @@ def build_directory(db, links):
                 # Do NOT sum or arbitrarily pick one half of a split contract as fiscal_cost_m
                 fiscal_cost_m = None
                 fiscal_through = max(f_hist[fid][-1][4] for fid in fids)
-                note = f'Whole-project inventory listing; financial reports list {len(fids)} separate contracts or phases.'
+                if len(mids) > 1:
+                    note = f'Groups {len(fids)} financial series and {len(mids)} inventory IDs for the same undertaking.'
+                else:
+                    note = f'Whole-project inventory listing; financial reports list {len(fids)} separate contracts or phases.'
 
         # Aggregate metadata cleanly across all members without inventing values
         all_f_rows = [r for fid in fids for r in f_hist[fid]]
@@ -488,20 +513,31 @@ for table in ['issues', 'observations', 'links']:
 db.commit()
 
 issues, rows, links = tables.values()
-assert len(issues) == 36 and len(rows) == 34729 and len({r[1] for r in rows}) == 2188
-assert {f'{y}Q{q}' for y in range(2016, 2026) for q in range(1, 5)} - {r[0] for r in issues} == {
+assert len(issues) == 76 and len(rows) == 71674 and len({r[1] for r in rows}) == 3709
+assert {f'{y}Q{q}' for y in range(2006, 2026) for q in range(1, 5)} - {r[0] for r in issues} == {
     '2024Q2', '2024Q3', '2025Q1', '2025Q4'
 }
-assert len({r[1] for r in rows if r[8]}) == 805
+# Regression checks for the 2016-2025 inventory counts
+later_issues = [r for r in issues if r[0] >= '2016Q1']
+later_rows = [r for r in rows if r[0] >= '2016Q1']
+assert len(later_issues) == 36 and len(later_rows) == 34729 and len({r[1] for r in later_rows}) == 2188
+assert len({r[1] for r in later_rows if r[8]}) == 805
+ALLOWED_HOSTS = (
+    'www2.gov.bc.ca/assets/',
+    'www.jtst.gov.bc.ca/ministry/major_projects_inventory/',
+    'www.jti.gov.bc.ca/ministry/major_projects_inventory/',
+)
 for q, cut, sheet, n, p, v, sha, url in issues:
-    assert len(sha) == 64 and url.startswith('https://web.archive.org/web/') and 'www2.gov.bc.ca/assets/' in url
+    assert len(sha) == 64 and url.startswith('https://web.archive.org/web/') and any(h in url for h in ALLOWED_HOSTS), (q, url)
     assert cut == q[:4] + ['', '-03-31', '-06-30', '-09-30', '-12-31'][int(q[-1])]
     assert db.execute(
         'SELECT count(*),sum(public),sum(provincial) FROM mpi_observations WHERE issue=?', (q,)
-    ).fetchone() == (n, p, v)
-    assert sum(1 for _ in db.execute('SELECT 1 FROM reports WHERE through=?', (cut,))) == 1
+    ).fetchone() == (n, p, v), (q, n, p, v)
+    rep_hits = sum(1 for _ in db.execute('SELECT 1 FROM reports WHERE through=?', (cut,)))
+    expected_hits = 0 if q == '2006Q4' else (2 if q == '2013Q1' else 1)
+    assert rep_hits == expected_hits, (q, cut, rep_hits)
 assert issues[-1][3:6] == (1004, 344, 182) and issues[-3][3:6] == (1007, 357, 193)
-assert all(r[2] and (r[7] is None or r[7] >= 0) and all(x in (0, 1, None) for x in r[8:13]) for r in rows)
+assert all((r[2] or (r[0], r[1]) == ('2008Q4', 2111)) and (r[7] is None or r[7] >= 0) and all(x in (0, 1, None) for x in r[8:13]) for r in rows)
 
 # Validate link integrity: project links strictly 1-to-1; duplicate_id & related must carry explanatory notes
 names = {r[1]: r[2] for r in rows}
@@ -509,7 +545,7 @@ ledger = dict(db.execute('SELECT project,label FROM observations'))
 direct = [r for r in links if r[4] == 'project']
 dups = [r for r in links if r[4] == 'duplicate_id']
 related = [r for r in links if r[4] == 'related']
-assert len(links) == 262 and len(direct) == 207 and len(dups) == 14 and len(related) == 41
+assert len(links) == 362 and len(direct) == 253 and len(dups) == 15 and len(related) == 94
 assert len(direct) == len({r[0] for r in direct}) == len({r[2] for r in direct})
 for project, label, key, name, kind, note in links:
     assert names[key] == name, (key, names[key], name)
@@ -528,33 +564,37 @@ db.commit()
 
 # Independent completeness & partition assertions on the unified layer
 assert db.execute("SELECT count(*) FROM directory_members WHERE source='financial'").fetchone()[0] == 413
-assert db.execute("SELECT count(*) FROM directory_members WHERE source='inventory'").fetchone()[0] == 2188
-assert db.execute('SELECT sum(fiscal_records), sum(mpi_records), sum(total_records) FROM directory_entries').fetchone() == (7084, 34729, 41813)
-assert db.execute('SELECT count(*) FROM unified_observations').fetchone()[0] == 41813
+assert db.execute("SELECT count(*) FROM directory_members WHERE source='inventory'").fetchone()[0] == 3709
+assert db.execute('SELECT sum(fiscal_records), sum(mpi_records), sum(total_records) FROM directory_entries').fetchone() == (7084, 71674, 78758)
+assert db.execute('SELECT count(*) FROM unified_observations').fetchone()[0] == 78758
 assert db.execute('SELECT count(DISTINCT entry_id) FROM unified_observations').fetchone()[0] == len(dir_entries)
 assert not list(db.execute('pragma foreign_key_check'))
 
-assert len(dir_entries) == 2339
-assert db.execute('''SELECT count(DISTINCT entry_id) FROM unified_observations
-    WHERE source='financial' AND substr(publication,2,4) < '2016' ''').fetchone() == (136,)
 assert db.execute('SELECT count(forecast_share_m) FROM unified_observations').fetchone() == (138,)
+
+# Coverage and funding labels used by the browser.
+assert db.execute("SELECT count(*) FROM directory_entries WHERE first_through < '2016-01-01'").fetchone() == (2420,)
+assert db.execute('''SELECT count(*) FROM (SELECT entry_id FROM unified_observations
+    GROUP BY entry_id HAVING max(public_flag) IS NULL)''').fetchone() == (927,)
+assert len([r for r in rows if r[0] < '2016Q1']) == 36945
 
 # Verify mpi_comparisons independently in Python
 q = db.execute('SELECT * FROM mpi_comparisons ORDER BY through,mpi_id')
 pairs = q.fetchall()
+assert sum(1 for r in pairs if r[1] >= '2016Q1') == 2059
 comp_buf = io.StringIO()
 writer = csv.writer(comp_buf, lineterminator='\n')
 writer.writerow([v[0] for v in q.description])
 writer.writerows(pairs)
 
 index = {r[2]: r[0] for r in direct}
-reports = dict(db.execute('SELECT through,report FROM reports'))
-by_issue = {r[0]: reports[r[1]] for r in issues}
-fiscal = {(q, p): v for q, p, v in db.execute('SELECT report,project,total FROM observations')}
+reports = dict(db.execute("SELECT through,report FROM reports WHERE report<>'U2013'"))
+by_issue = {r[0]: reports[r[1]] for r in issues if r[1] in reports}
+fiscal = {(q, p): v for q, p, v in db.execute('SELECT report,project,total FROM observations WHERE total IS NOT NULL')}
 expected = {
     (q, k, cost, fiscal[by_issue[q], index[k]])
     for q, k, _, _, _, _, _, cost, *rest in rows
-    if k in index and (by_issue[q], index[k]) in fiscal
+    if q in by_issue and k in index and (by_issue[q], index[k]) in fiscal
 }
 assert len(expected) == len(pairs) and expected == {(r[1], r[2], r[4], r[8]) for r in pairs}
 

@@ -30,7 +30,20 @@ function statusPill(st) {
 }
 function fundingText(flags) {
  const names = ['Provincial', 'Federal', 'Municipal', 'Other public'].filter((_, i) => flags[i + 1] === 1);
- return names.join(', ') || (flags[0] === 1 ? 'Public' : flags[0] === 0 ? 'No public flag' : '—');
+ return names.join(', ') || (flags[0] === 1 ? 'Public' : flags[0] === 0 ? 'No public flag' : 'Not reported');
+}
+function mpiCategoryGroup(c) {
+ if (!c) return 'Not classified';
+ const s = c.replace('Residential Commercial', 'Residential/Commercial');
+ if (['Residential/Commercial', 'Utilities (incl sewage treatment)', 'Public Services', 'Transportation & Warehousing', 'Mining & Oil & Gas Extraction', 'Manufacturing', 'Other Services'].includes(s)) return s;
+ const lc = s.toLowerCase();
+ if (['utilities', 'sewage', 'waste treatment', 'water,'].some(k => lc.includes(k))) return 'Utilities (incl sewage treatment)';
+ if (['educational', 'health care', 'correctional', 'public administration', 'information services', 'transportation/education'].some(k => lc.includes(k))) return 'Public Services';
+ if (['pipeline', 'port', 'harbour', 'warehousing', 'transportation', 'compressor station'].some(k => lc.includes(k))) return 'Transportation & Warehousing';
+ if (['mining', 'oil', 'gas processing', 'carbon capture'].some(k => lc.includes(k))) return 'Mining & Oil & Gas Extraction';
+ if (lc.includes('manufacturing')) return 'Manufacturing';
+ if (['residential', 'commercial', 'retail', 'accommodation', 'resort', 'housing'].some(k => lc.includes(k))) return 'Residential/Commercial';
+ return 'Other Services';
 }
 function entryFundingSummary(e) {
  const parts = [];
@@ -38,7 +51,7 @@ function entryFundingSummary(e) {
  if (e.is_provincial && e.sources === 'inventory') parts.push('Provincial');
  if (e.is_federal) parts.push('Federal');
  if (e.is_municipal) parts.push('Municipal');
- if (!parts.length) return e.is_public ? 'Public (level unspecified)' : 'Private / no public flag';
+ if (!parts.length) return e.is_public ? 'Public (level unspecified)' : e.hasFundingData ? 'No public funding flagged' : 'Funding not reported';
  return parts.join(' · ');
 }
 
@@ -69,7 +82,7 @@ const proj = (id, l) => '<a href="#' + id + '">' + esc(l) + '</a>';
 
 // Inventory indexing
 const issues = new Map(inventory.issues.map(([q, cut, sheet, n, p, v, sha, url]) => [q, {
- q, cut, sheet, n, p, v, url, source: sources.find(s => s.cut === cut)
+ q, cut, sheet, n, p, v, url, source: allSources.find(s => s.cut === cut && s.q !== 'U2013')
 }]));
 const histories = new Map(), fiscalLinks = new Map(), mpiLinks = new Map();
 for (const [id, label, key, name, type, note] of inventory.links) {
@@ -85,12 +98,15 @@ for (const raw of inventory.rows) {
  const [q, key, name, town, region, category, status, cost, p, v, f, m, o, start, finish, num] = row;
  const issue = issues.get(q), links = mpiLinks.get(key) || [];
  const direct = links.find(l => l.type === 'project');
- const fiscal = direct && issue.source.byId.get(direct.id);
+ const finRow = direct && issue.source?.byId.get(direct.id);
+ const fiscal = finRow && finRow.amt[2] != null ? finRow : null;
  const gap = cost == null || fiscal?.amt[2] == null ? null : Math.round((fiscal.amt[2] - cost) * 1000) / 1000;
- const r = {row, issue, key, name, town, region, category, status, cost, flags: [p, v, f, m, o], start, finish, num, links, fiscal, gap};
+ const r = {row, issue, key, name, town, region, category, catGroup: mpiCategoryGroup(category), status, cost, flags: [p, v, f, m, o], start, finish, num, links, fiscal, gap};
  if (!histories.has(key)) histories.set(key, {key, tokens: new Set([String(key), 'mpi' + key]), rows: []});
  const h = histories.get(key);
- h.tokens.add(norm(name)); h.tokens.add(norm(town || '')); h.rows.push(r);
+ if (name) h.tokens.add(norm(name));
+ if (town) h.tokens.add(norm(town));
+ h.rows.push(r);
 }
 const workbook = (i, l) => '<a href="' + esc(i.url) + '" title="' + esc(i.sheet) + ' · Excel workbook" target="_blank" rel="noreferrer">' + esc(l) + '</a>';
 
@@ -136,7 +152,7 @@ for (const row of inventory.directory) {
   terms.add(mm.source_id); terms.add('mpi' + mm.source_id);
   if (h) {
    for (const r of h.rows) {
-    aliasSet.add(r.name); terms.add(norm(r.name));
+    if (r.name) { aliasSet.add(r.name); terms.add(norm(r.name)); }
     if (r.town) terms.add(norm(r.town));
     if (r.region) terms.add(norm(r.region));
    }
@@ -153,6 +169,7 @@ for (const row of inventory.directory) {
   fiscal_cost_m, fiscal_through, mpi_cost_m, mpi_through,
   fiscal_series_count, mpi_series_count, fiscal_records, mpi_records, count: total_records,
   primary_fiscal_id, primary_mpi_id, fiscal_sector, mpi_category, note,
+  hasFundingData: fMembers.length > 0 || mMembers.some(m => histories.get(+m.source_id).rows.some(r => r.flags[0] != null)),
   members, fMembers, mMembers, terms: [...terms], aliases: [...aliasSet],
   hasLatestFin: fMembers.some(fm => projects.get(fm.source_id)?.rows.at(-1)?.s.q === 'Q2026B'),
   hasLatestInv: mMembers.some(mm => histories.get(+mm.source_id)?.rows.at(-1)?.issue.q === '2025Q3'),
@@ -191,7 +208,8 @@ function dirFilter(e, f) {
  if (f.funding === 'ledger' && e.funding !== 'provincial_ledger') return false;
  if (f.funding === 'federal' && !e.is_federal) return false;
  if (f.funding === 'municipal' && !e.is_municipal) return false;
- if (f.funding === 'private' && e.is_public) return false;
+ if (f.funding === 'private' && (e.is_public || !e.hasFundingData)) return false;
+ if (f.funding === 'unknown' && e.hasFundingData) return false;
  if (f.sector && e.sector !== f.sector) return false;
  if (f.region === '__none__' && e.region) return false;
  if (f.region && f.region !== '__none__' && e.region !== f.region) return false;
@@ -213,7 +231,7 @@ function dirFilter(e, f) {
  if (f.period === 'latest_inv' && !e.hasLatestInv) return false;
  if (f.period === '2024_2026' && e.latest_through < '2024-01-01') return false;
  if (f.period === '2020_2023' && !(e.latest_through >= '2020-01-01' && e.latest_through <= '2023-12-31')) return false;
- if (f.period === 'earlier' && !e.fMembers.some(m => projects.get(m.source_id).rows[0].s.i < 0)) return false;
+ if (f.period === 'earlier' && e.first_through >= '2016-01-01') return false;
  if (f.period === '2006_2015' && e.latest_through >= '2016-01-01') return false;
  if (f.period === '2016_2019' && (e.latest_through < '2016-01-01' || e.latest_through > '2019-12-31')) return false;
  if (f.terms.length && !f.terms.every(t => e.terms.some(s => s.includes(t)))) return false;
@@ -433,17 +451,27 @@ function drawUnifiedChart(fRows, invSeriesList, selectedFinCut) {
  }
  // X-axis year ticks
  const y0 = new Date(tMin).getUTCFullYear(), y1 = new Date(tMax).getUTCFullYear();
- const years = [];
- for (let yr = y0; yr <= y1; yr++) years.push(yr);
- if (years.length === 1) {
+ const inRangeYears = [];
+ for (let yr = y0; yr <= y1; yr++) {
+  const t = Date.UTC(yr, 0, 1);
+  if (t >= tMin && t <= tMax) inRangeYears.push([yr, xOf(t)]);
+ }
+ if (tMin === tMax) {
   svgStr += '<text x="' + xOf(tMin).toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle" fill="#4b6275">' + esc(allPoints[0].cut) + '</text>';
+ } else if (inRangeYears.length < 2) {
+  const firstCut = allPoints.reduce((a, b) => a.t <= b.t ? a : b).cut;
+  const lastCut = allPoints.reduce((a, b) => a.t >= b.t ? a : b).cut;
+  svgStr += '<text x="' + padL + '" y="' + (H - 8) + '" text-anchor="start" fill="#4b6275">' + esc(firstCut) + '</text>';
+  svgStr += '<text x="' + (W - padR) + '" y="' + (H - 8) + '" text-anchor="end" fill="#4b6275">' + esc(lastCut) + '</text>';
  } else {
-  const stride = years.length > 8 ? 2 : 1;
-  for (let i = 0; i < years.length; i += stride) {
-   const t = Date.UTC(years[i], 0, 1);
-   const cx = Math.max(padL, Math.min(W - padR, xOf(t)));
+  const stride = inRangeYears.length > 12 ? 2 : 1;
+  let lastX = -Infinity;
+  for (let i = 0; i < inRangeYears.length; i += stride) {
+   const [yr, cx] = inRangeYears[i];
+   if (cx - lastX < 44) continue;
+   lastX = cx;
    svgStr += '<line x1="' + cx.toFixed(1) + '" y1="' + floor + '" x2="' + cx.toFixed(1) + '" y2="' + (floor + 5) + '" stroke="#b8c9d6"/>';
-   svgStr += '<text x="' + cx.toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle" fill="#4b6275">' + years[i] + '</text>';
+   svgStr += '<text x="' + cx.toFixed(1) + '" y="' + (H - 8) + '" text-anchor="middle" fill="#4b6275">' + yr + '</text>';
   }
  }
  // Selected date guide line
@@ -610,7 +638,7 @@ function renderUnifiedChartAndHistory() {
   for (const r of h.rows) {
    timeline.push({
     cut: r.issue.cut, src: 'inventory', srcId: 'MPI ' + h.key, pub: iq(r.issue.q), pubLink: workbook(r.issue, iq(r.issue.q) + ' · Row ' + r.num),
-    name: r.name, seriesLabel: e.mMembers.length > 1 ? 'MPI ' + h.key + ' (' + mm.role.replace('_', ' ') + ')' : 'MPI ' + h.key,
+    name: r.name || '—', seriesLabel: e.mMembers.length > 1 ? 'MPI ' + h.key + ' (' + mm.role.replace('_', ' ') + ')' : 'MPI ' + h.key,
     statusFinish: statusPill(r.status) + (r.finish ? '<small>Est. ' + esc(r.finish) + '</small>' : ''),
     cost: r.cost,
     details: fundingText(r.flags) + (r.start ? ' · Start ' + r.start : '') + (r.town ? ' · ' + r.town : ''),
@@ -668,7 +696,9 @@ function openProject(entry, q = new URLSearchParams(), requestedMember = null) {
   if(iss && histories.get(+curInvId).rows.some(r=>r.issue===iss)){
    curHighlightDate=iss.cut;
    if(curFinId&&!q.has('at')){
-    const idx=projects.get(curFinId).rows.findIndex(r=>r.s.cut===iss.cut);
+    const fRows = projects.get(curFinId).rows;
+    let idx = fRows.findIndex(r => r.s.cut === iss.cut && r.s.q !== 'U2013');
+    if (idx < 0) idx = fRows.findIndex(r => r.s.cut === iss.cut);
     if(idx>=0)curFinIdx=idx;
    }
   }
@@ -707,7 +737,7 @@ function openProject(entry, q = new URLSearchParams(), requestedMember = null) {
  if (entry.fMembers.length > 1) {
   $('uFinPickWrap').hidden = false;
   $('uFinPick').innerHTML = '';
-  for (const fm of entry.fMembers) opt($('uFinPick'), '$' + fmt(fm.latest_cost_m) + 'M · ' + fm.last_through + ' — ' + fm.member_name, fm.source_id);
+  for (const fm of entry.fMembers) opt($('uFinPick'), (fm.latest_cost_m == null ? '—' : '$' + fmt(fm.latest_cost_m) + 'M') + ' · ' + fm.last_through + ' — ' + fm.member_name, fm.source_id);
   $('uFinPick').value = curFinId;
   $('uFinMembers').hidden = false;
   $('uFinMembers').innerHTML = '<strong>All linked financial series (' + entry.fMembers.length + ')</strong><table><thead><tr><th>Series</th><th>Span</th><th>Latest ($M)</th></tr></thead><tbody>'
@@ -747,7 +777,7 @@ function openProject(entry, q = new URLSearchParams(), requestedMember = null) {
   $('uRawInv').hidden = false; $('uRawInv').open = false;
   const allMRows = entry.mMembers.flatMap(mm => (histories.get(+mm.source_id)?.rows || []).map(r => ({mm, r}))).sort((a, b) => b.r.issue.cut.localeCompare(a.r.issue.cut) || a.r.key - b.r.key);
   $('uRawInvBody').innerHTML = allMRows.map(({r}) =>
-   '<tr><th scope="row"><a href="#inventory?issue=' + r.issue.q + '">' + iq(r.issue.q) + '</a></th><td style="text-align:left;white-space:normal">MPI ' + r.key + ' · ' + esc(r.name) + '</td>'
+   '<tr><th scope="row"><a href="#inventory?issue=' + r.issue.q + '">' + iq(r.issue.q) + '</a></th><td style="text-align:left;white-space:normal">MPI ' + r.key + ' · ' + esc(r.name || '—') + '</td>'
    + '<td style="text-align:left">' + esc(r.status || '—') + '</td>' + cell(esc(r.start || '—')) + cell(esc(r.finish || '—'))
    + '<td style="text-align:left;white-space:normal">' + esc(fundingText(r.flags)) + '</td>' + cell(fmt(r.cost)) + cell(workbook(r.issue, 'Row ' + r.num)) + '</tr>'
   ).join('');
@@ -780,7 +810,9 @@ $('uFinPick').onchange = () => {
 $('issuePick').onchange=()=>{
  curHighlightDate=issues.get($('issuePick').value).cut;
  if(curFinId){
-  const i=projects.get(curFinId).rows.findIndex(r=>r.s.cut===curHighlightDate);
+  const fRows = projects.get(curFinId).rows;
+  let i = fRows.findIndex(r => r.s.cut === curHighlightDate && r.s.q !== 'U2013');
+  if (i < 0) i = fRows.findIndex(r => r.s.cut === curHighlightDate);
   if(i>=0){curFinIdx=i;renderUnifiedFinCard()}
  }
  renderUnifiedInvCard();renderUnifiedChartAndHistory();
@@ -1068,10 +1100,10 @@ for (const id of ['prev', 'next']) $(id).onclick = () => { page += id === 'prev'
 // Inventory publication-snapshot view (#inventory)
 const mFields = {q: 'mQuery', issue: 'mIssue', fund: 'mFund', region: 'mRegion', category: 'mCategory', status: 'mStatus', link: 'mLink', sort: 'mSort'};
 for (const [key, id] of Object.entries(mFields)) $(id)[key === 'q' ? 'oninput' : 'onchange'] = () => mRender(1);
-for (const [id, field] of [['mRegion', 'region'], ['mCategory', 'category'], ['mStatus', 'status']]) {
+for (const [id, field] of [['mRegion', 'region'], ['mCategory', 'catGroup'], ['mStatus', 'status']]) {
  const values = new Set();
- for (const h of histories.values()) for (const r of h.rows) if (r[field]) values.add(r[field].replace('Residential Commercial', 'Residential/Commercial'));
- for (const v of [...values].sort()) opt($(id), v, v);
+ for (const h of histories.values()) for (const r of h.rows) if (r[field]) values.add(r[field]);
+ for (const v of [...values].sort()) opt($(id), v === 'Not classified' ? 'Not classified (pre-Q3 2011)' : v, v);
 }
 for (const i of [...issues.values()].reverse()) opt($('mIssue'), iq(i.q), i.q);
 const funds = ['public', 'provincial', 'federal', 'municipal', 'other'];
@@ -1093,14 +1125,14 @@ function mRender(pg) {
   for (let i = h.rows.length - 1; i >= 0; i--) {
    const r = h.rows[i];
    if (issue && r.issue.q !== issue || region && region !== r.region || status && status !== r.status
-    || category && category !== r.category?.replace('Residential Commercial', 'Residential/Commercial')) continue;
-   if (fund && (fund === 'unflagged' ? r.flags[0] !== 0 : r.flags[funds.indexOf(fund)] !== 1)) continue;
+    || category && category !== r.catGroup) continue;
+   if (fund && (fund === 'unknown' ? r.flags[0] != null : fund === 'unflagged' ? r.flags[0] !== 0 : r.flags[funds.indexOf(fund)] !== 1)) continue;
    if (link === 'linked' && !r.links.length || link === 'paired' && r.gap == null || link === 'different' && !r.gap) continue;
    rows.push(r); break;
   }
  }
  const costCmp = (a, b) => (a.cost == null) - (b.cost == null) || b.cost - a.cost;
- rows.sort((a, b) => (msort === 'recent' ? b.issue.q.localeCompare(a.issue.q) || costCmp(a, b) : msort === 'name' ? 0 : msort === 'gap' ? (a.gap == null) - (b.gap == null) || Math.abs(b.gap) - Math.abs(a.gap) : costCmp(a, b)) || a.name.localeCompare(b.name));
+ rows.sort((a, b) => (msort === 'recent' ? b.issue.q.localeCompare(a.issue.q) || costCmp(a, b) : msort === 'name' ? 0 : msort === 'gap' ? (a.gap == null) - (b.gap == null) || Math.abs(b.gap) - Math.abs(a.gap) : costCmp(a, b)) || (a.name || '').localeCompare(b.name || ''));
  mResults = rows;
  const n = rows.length, total = Math.max(1, Math.ceil(n / per));
  mPage = Math.max(1, Math.min(total, Math.floor(pg)));
@@ -1112,10 +1144,15 @@ function mRender(pg) {
  $('mCount').textContent = n ? fmt(offset + 1) + '–' + fmt(Math.min(offset + per, n)) + ' of ' + fmt(n) : 'No matching records';
  cross($('mAcross'), 'fiscal', q, alpha.filter(p => hit(p, terms)).length, 'fiscal match');
  if (!terms.length) $('mAcross').textContent = 'Financial tables →';
- $('mExplain').textContent = [funds.indexOf(fund) > 0 ? 'Funding by government level starts in Q2 2018.' : '', paired ? mCaption : 'Estimates in CAD millions. A public funding flag can include projects with private funding.'].filter(Boolean).join(' ');
+ $('mExplain').textContent = [
+  (fund === 'public' || fund === 'unflagged') ? 'Public funding flags begin in Q2 2012; earlier workbooks leave funding blank.' : '',
+  funds.indexOf(fund) > 0 ? 'Funding by government level starts in Q2 2018.' : '',
+  category ? 'Categories group 2011–2015 project types into the seven MPI categories; pre-Q3 2011 workbooks have no category column.' : '',
+  paired ? mCaption : 'Estimates in CAD millions. A public funding flag can include projects with private funding.'
+ ].filter(Boolean).join(' ');
  $('mHead').innerHTML = ['Project', 'Issue', ...(paired ? ['Inventory', 'Fiscal', 'Difference'] : ['Status', 'Funding', 'Estimate'])].map(v => '<th scope="col">' + v + '</th>').join('');
  $('mRows').innerHTML = rows.slice(offset, offset + per).map(r =>
-  '<tr><th scope="row"><a href="#mpi-' + r.key + '?issue=' + r.issue.q + '">' + esc(r.name) + '</a><small>' + esc(r.town || r.region) + (r.links.length ? ' · Linked to financial reports' : '') + '</small></th>'
+  '<tr><th scope="row"><a href="#mpi-' + r.key + '?issue=' + r.issue.q + '">' + esc(r.name || '—') + '</a><small>' + esc(r.town || r.region) + (r.links.length ? ' · Linked to financial reports' : '') + '</small></th>'
   + cell(iq(r.issue.q)) + (paired
    ? cell(fmt(r.cost)) + cell(r.fiscal ? proj(r.fiscal.id + '?at=' + r.fiscal.s.q, fmt(r.fiscal.amt[2])) : '—') + cell(change(r.gap))
    : cell(esc(r.status)) + cell(fundingText(r.flags)) + cell(fmt(r.cost))) + '</tr>'
@@ -1146,7 +1183,7 @@ function route(initial = false) {
  const key = rawKey || '';
  const q = new URLSearchParams(args);
  const resolvedEntryId = entryById.has(key) ? key : memberToEntry.get(key) || null;
- const targets = {counting: 'data', overlap: 'analysis', scope: 'data', issues: 'data', hospital: 'analysis', review: 'analysis', annual: 'analysis', sensitivity: 'analysis', study: 'analysis', pair: 'compare'};
+ const targets = {counting: 'data', coverage: 'data', overlap: 'analysis', scope: 'data', issues: 'data', hospital: 'analysis', review: 'analysis', annual: 'analysis', sensitivity: 'analysis', study: 'analysis', pair: 'compare'};
  const sub = Object.hasOwn(targets, key);
  const legacyFiscal = key === 'projects' && ['report', 'change'].some(k => q.has(k));
 
