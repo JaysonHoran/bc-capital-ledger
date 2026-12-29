@@ -48,11 +48,17 @@ const sources = ledger.reports.map(([q, title, date, cut, url, totals, pages], i
  const label = q[0] === 'Y' ? year + ' review' : q[0] === 'B' ? 'Budget ' + year : q[0] === 'U' ? 'Sept 2017 update' : title.startsWith('Fall') ? 'Fall ' + year : year + (q.length === 6 ? ' Q2' : ' Q1');
  return {q, i, label, date, cut, url, title, totals, pages, byId: new Map()};
 });
-const report = new Map(sources.map(s => [s.q, s]));
+const older = inventory.earlierReports.map(([q,title,date,cut,url,totals,pages], index) => {
+ const year = q.slice(1,5);
+ const label = q[0] === 'Y' ? year + ' review' : q[0] === 'Q' ? year + (q.endsWith('B') ? ' Q2' : ' Q1') : title;
+ return {q, i:index-inventory.earlierReports.length, label, date, cut, url, title, totals, pages, byId:new Map()};
+});
+const allSources = [...older, ...sources];
+const report = new Map(allSources.map(s => [s.q, s]));
 const projects = new Map();
-for (const [q, id, name, raw, sector, page, finish, ...amt] of ledger.observations) {
+for (const [q, id, name, raw, sector, page, finish, ...amt] of [...inventory.earlierRows, ...ledger.observations]) {
  const s = report.get(q);
- const r = {s, id, name, raw, sector, page, finish, amt};
+ const r = {s, id, name, raw, sector, page, finish, amt:amt.slice(0,7), approved:amt[7], share:amt[8]};
  s.byId.set(id, r);
  if (!projects.has(id)) projects.set(id, {name, id, rows: []});
  projects.get(id).rows.push(r);
@@ -207,7 +213,9 @@ function dirFilter(e, f) {
  if (f.period === 'latest_inv' && !e.hasLatestInv) return false;
  if (f.period === '2024_2026' && e.latest_through < '2024-01-01') return false;
  if (f.period === '2020_2023' && !(e.latest_through >= '2020-01-01' && e.latest_through <= '2023-12-31')) return false;
- if (f.period === '2016_2019' && e.latest_through > '2019-12-31') return false;
+ if (f.period === 'earlier' && !e.fMembers.some(m => projects.get(m.source_id).rows[0].s.i < 0)) return false;
+ if (f.period === '2006_2015' && e.latest_through >= '2016-01-01') return false;
+ if (f.period === '2016_2019' && (e.latest_through < '2016-01-01' || e.latest_through > '2019-12-31')) return false;
  if (f.terms.length && !f.terms.every(t => e.terms.some(s => s.includes(t)))) return false;
  return true;
 }
@@ -393,7 +401,7 @@ let curEntry = null, curFinId = null, curInvId = null, curFinIdx = 0, curHistFil
 function drawUnifiedChart(fRows, invSeriesList, selectedFinCut) {
  const allPoints = [];
  for (const r of fRows) {
-  allPoints.push({t: Date.parse(r.s.cut + 'T00:00:00Z'), cut: r.s.cut, v: r.amt[2]});
+  if (r.amt[2] != null) allPoints.push({t: Date.parse(r.s.cut + 'T00:00:00Z'), cut: r.s.cut, v: r.amt[2]});
   if (r.amt[0] != null) allPoints.push({t: Date.parse(r.s.cut + 'T00:00:00Z'), cut: r.s.cut, v: r.amt[0]});
  }
  for (const s of invSeriesList) {
@@ -402,7 +410,7 @@ function drawUnifiedChart(fRows, invSeriesList, selectedFinCut) {
   }
  }
  if (!allPoints.length) {
-  $('uChart').innerHTML = '<p class="minor">No numeric cost estimate has been published for this entry.</p>';
+  $('uChart').innerHTML = '<p class="minor">No full cost estimate is available. See the reported figures below.</p>';
   return;
  }
  const W = 860, H = 250, padL = 68, padR = 24, padT = 18, padB = 34;
@@ -460,8 +468,8 @@ function drawUnifiedChart(fRows, invSeriesList, selectedFinCut) {
   }
  }
  // Plot financial series (navy total + amber dashed spent)
- if (fRows.length) {
-  const fPts = fRows.map(r => [xOf(Date.parse(r.s.cut + 'T00:00:00Z')), yOf(r.amt[2]), r]);
+ if (fRows.some(r => r.amt[2] != null)) {
+  const fPts = fRows.filter(r => r.amt[2] != null).map(r => [xOf(Date.parse(r.s.cut + 'T00:00:00Z')), yOf(r.amt[2]), r]);
   const sPts = fRows.filter(r => r.amt[0] != null).map(r => [xOf(Date.parse(r.s.cut + 'T00:00:00Z')), yOf(r.amt[0]), r]);
   const pTotal = fPts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
   svgStr += '<path d="' + pTotal + ' L' + fPts.at(-1)[0].toFixed(1) + ' ' + floor + ' H' + fPts[0][0].toFixed(1) + ' Z" fill="#164f85" opacity=".06"/>';
@@ -491,16 +499,16 @@ function renderUnifiedFinCard() {
  $('uSliderWrap').hidden = rows.length <= 1;
  $('uAtLabel').textContent = r.s.label + ' · ' + (curFinIdx + 1) + ' of ' + rows.length;
  $('uFinBadge').textContent = rows.length + (rows.length === 1 ? ' report' : ' reports');
- $('uFinNum').textContent = '$' + fmt(r.amt[2]) + ' million';
- $('uFinSub').textContent = r.s.label + ' (costs through ' + r.s.cut + ') · ' + p.id;
+ $('uFinNum').textContent = r.share != null ? '$' + fmt(r.share) + ' million · provincial share' : r.amt[2] == null ? 'Estimate pending' : '$' + fmt(r.amt[2]) + ' million';
+ $('uFinSub').textContent = r.s.label + (r.share != null ? ' · Forecast only' : ' · ' + r.s.cut) + ' · ' + p.id;
  $('uFinWhen').textContent = r.s.title;
  $('uFinSrc').innerHTML = pdf(r.s, r.page, 'PDF p. ' + r.page + ' ↗');
- $('uFinDetail').innerHTML = line('Completion year', esc(r.finish || '—'))
-  + fields.map((f, i) => line(f, fmt(r.amt[i]), i === 2 ? 'focus' : '')).join('');
+ $('uFinDetail').innerHTML = line('Estimated finish', esc(r.finish || '—'))
+  + (r.share != null ? line('Provincial budget', fmt(r.approved)) + line('Provincial forecast', fmt(r.share), 'focus') : fields.map((f, i) => line(f, fmt(r.amt[i]), i === 2 ? 'focus' : '')).join(''));
  $('uFinCutoff').textContent = 'Published ' + r.s.date + ' · Sector: ' + r.sector + (r.raw !== p.name ? ' · Listed as: ' + r.raw : '');
 
  // Largest single-step revision
- const moves = rows.slice(1).map((x, k) => [x.amt[2] - rows[k].amt[2], k + 1]).filter(([d, i]) => d && rows[i].s.i === rows[i - 1].s.i + 1);
+ const moves = rows.slice(1).map((x, k) => [x.amt[2] - rows[k].amt[2], k + 1]).filter(([d, i]) => d && rows[i].amt[2] != null && rows[i-1].amt[2] != null && rows[i].s.i === rows[i - 1].s.i + 1);
  const top = moves.sort((a, b) => Math.abs(b[0]) - Math.abs(a[0]))[0];
  $('uBig').replaceChildren();
  if (top) {
@@ -560,7 +568,8 @@ function renderUnifiedChartAndHistory() {
    : e.mMembers.filter(m => m.role !== 'related').map(m => histories.get(+m.source_id)).filter(Boolean)
  );
  const legendParts = [];
- if (fRows.length) {
+ if (fRows.some(r => r.share != null)) legendParts.push('<span>Provincial shares are shown separately in the table below.</span>');
+ if (fRows.some(r => r.amt[2] != null)) {
   legendParts.push('<span class="legItem"><span class="legLine"></span>Financial estimate (' + esc(fObj.name) + ')</span>');
   legendParts.push('<span class="legItem"><span class="legLine spent"></span>Cost to date (Financial)</span>');
  }
@@ -589,7 +598,7 @@ function renderUnifiedChartAndHistory() {
     name: r.raw, seriesLabel: e.fMembers.length > 1 ? p.name : '',
     statusFinish: r.finish ? 'Finish ' + r.finish : '—',
     cost: r.amt[2],
-    details: 'Spent ' + fmt(r.amt[0]) + ' · Rem. ' + fmt(r.amt[1]) + ' · ' + r.sector,
+    details: r.share != null ? 'Provincial share · budget $' + fmt(r.approved) + 'M · forecast $' + fmt(r.share) + 'M' : 'Spent ' + fmt(r.amt[0]) + ' · Rem. ' + fmt(r.amt[1]) + ' · ' + r.sector,
     selected: curFinId === p.id && r === fRows[curFinIdx],
     rawObj: r
    });
@@ -610,7 +619,7 @@ function renderUnifiedChartAndHistory() {
    });
   }
  }
- timeline.sort((a, b) => b.cut.localeCompare(a.cut) || (a.src === 'financial' ? -1 : 1) || a.srcId.localeCompare(b.srcId));
+ timeline.sort((a, b) => b.cut.localeCompare(a.cut) || (a.src === b.src ? (b.rawObj.s?.i ?? 0) - (a.rawObj.s?.i ?? 0) : a.src === 'financial' ? -1 : 1) || a.srcId.localeCompare(b.srcId));
 
  const filtered = curHistFilter === 'all' ? timeline : timeline.filter(x => x.src === curHistFilter);
  $('uTimelineNote').textContent = fmt(filtered.length) + ' of ' + fmt(timeline.length) + ' publication records shown (' + fmt(e.fiscal_records) + ' financial, ' + fmt(e.mpi_records) + ' inventory) · Ordered newest cutoff first.';
@@ -729,7 +738,7 @@ function openProject(entry, q = new URLSearchParams(), requestedMember = null) {
   $('uRawFin').hidden = false; $('uRawFin').open = false;
   const allFRows = entry.fMembers.flatMap(fm => (projects.get(fm.source_id)?.rows || []).map(r => ({fm, r}))).sort((a, b) => b.r.s.cut.localeCompare(a.r.s.cut) || a.fm.source_id.localeCompare(b.fm.source_id));
   $('uRawFinBody').innerHTML = allFRows.map(({fm, r}) =>
-   '<tr><th scope="row">' + pdf(r.s, r.page, r.s.label) + '</th><td style="text-align:left;white-space:normal">' + esc(r.raw) + (entry.fMembers.length > 1 ? '<small>' + esc(fm.source_id) + '</small>' : '') + '</td>'
+   '<tr><th scope="row">' + pdf(r.s, r.page, r.s.label) + '</th><td style="text-align:left;white-space:normal">' + esc(r.raw) + (r.share != null ? '<small>Provincial share · budget $' + fmt(r.approved) + 'M · forecast $' + fmt(r.share) + 'M</small>' : '') + (entry.fMembers.length > 1 ? '<small>' + esc(fm.source_id) + '</small>' : '') + '</td>'
    + cell(esc(r.finish || '—')) + r.amt.map(v => cell(fmt(v))).join('') + '</tr>'
   ).join('');
  } else $('uRawFin').hidden = true;
@@ -808,15 +817,15 @@ $('uCopy').onclick = async () => {
 };
 $('uExport').onclick = () => {
  if (!curEntry) return;
- const out = [['Entry ID', 'Source', 'Source ID', 'Cutoff', 'Publication', 'Published', 'Reported name', 'Status', 'Sector or category', 'Municipality', 'Region', 'Estimate CAD millions', 'Cost to date', 'Remaining', 'Internal', 'P3', 'Federal', 'Other', 'Funding flags', 'Start', 'Finish', 'Location', 'Source URL']];
+ const out = [['Entry ID', 'Source', 'Source ID', 'Cutoff', 'Publication', 'Published', 'Reported name', 'Status', 'Sector or category', 'Municipality', 'Region', 'Estimate CAD millions', 'Cost to date', 'Remaining', 'Internal', 'P3', 'Federal', 'Other', 'Funding flags', 'Start', 'Finish', 'Location', 'Source URL', 'Provincial budget CAD millions', 'Provincial forecast CAD millions']];
  const rows = [];
  for (const fm of curEntry.fMembers) {
   const p = projects.get(fm.source_id); if (!p) continue;
-  for (const r of p.rows) rows.push([r.s.cut, [curEntry.id, 'financial', p.id, r.s.cut, r.s.q, r.s.date, r.raw, null, r.sector, null, null, r.amt[2], r.amt[0], r.amt[1], r.amt[3], r.amt[4], r.amt[5], r.amt[6], 'Provincial ledger', null, r.finish, 'p. ' + r.page, r.s.url + '#page=' + r.page]]);
+  for (const r of p.rows) rows.push([r.s.cut, [curEntry.id, 'financial', p.id, r.s.cut, r.s.q, r.s.date, r.raw, null, r.sector, null, null, r.amt[2], r.amt[0], r.amt[1], r.amt[3], r.amt[4], r.amt[5], r.amt[6], 'Provincial ledger', null, r.finish, 'p. ' + r.page, r.s.url + '#page=' + r.page, r.approved, r.share]]);
  }
  for (const mm of curEntry.mMembers) {
   const h = histories.get(+mm.source_id); if (!h) continue;
-  for (const r of h.rows) rows.push([r.issue.cut, [curEntry.id, 'inventory', 'MPI ' + h.key, r.issue.cut, r.issue.q, null, r.name, r.status, r.category, r.town, r.region, r.cost, null, null, null, null, null, null, fundingText(r.flags), r.start, r.finish, 'Row ' + r.num, r.issue.url]]);
+  for (const r of h.rows) rows.push([r.issue.cut, [curEntry.id, 'inventory', 'MPI ' + h.key, r.issue.cut, r.issue.q, null, r.name, r.status, r.category, r.town, r.region, r.cost, null, null, null, null, null, null, fundingText(r.flags), r.start, r.finish, 'Row ' + r.num, r.issue.url, null, null]]);
  }
  rows.sort((a, b) => b[0].localeCompare(a[0]));
  for (const [, row] of rows) out.push(row);
@@ -938,7 +947,7 @@ function watch() {
 $('rule').onchange = watch;
 
 // Publication registers (Reports pane + Data pane)
-$('register').innerHTML = sources.slice().reverse().map(s =>
+$('register').innerHTML = allSources.slice().reverse().map(s =>
  '<tr><th scope="row">' + pdf(s, s.pages.split(/[-–]/)[0], s.title) + '</th>' + cell(s.date) + cell(s.cut) + cell(fmt(s.totals[2])) + cell('<a href="#fiscal?report=' + s.q + '">' + s.byId.size + ' →</a>') + '</tr>'
 ).join('');
 const mpiRegHtml = [...issues.values()].reverse().map(i =>
@@ -953,7 +962,7 @@ const keys = ['name', 'sector', 'last', 'cost', 'diff', 'trend'];
 const headings = ['Project or program', 'Sector', 'Last report', 'Estimate', 'Change', 'History'];
 const pickSector = s => s.startsWith('Transportation') ? 'Transportation' : s.startsWith('Other ') ? 'Other' : s;
 const sizeNames = ['', 'Under $100m', '$100m–499m', '$500m–999m', '$1bn and over'];
-sources.slice().reverse().forEach(s => opt(edition, s.label + (s.i === 43 ? ' · Latest' : ''), s.q));
+allSources.slice().reverse().forEach(s => opt(edition, s.label + (s.i === 43 ? ' · Latest' : ''), s.q));
 const sectors = new Set();
 for (const p of alpha) {
  let last = '';
@@ -974,7 +983,9 @@ function fiscalPath() {
  return '#fiscal' + (p.size ? '?' + p : '');
 }
 function spark(rows) {
- const vals = rows.map(r => r.amt[2]), hi = Math.max(...vals), lo = Math.min(...vals), n = vals.length;
+ const vals = rows.map(r => r.amt[2]).filter(v => v != null);
+ if (!vals.length) return '—';
+ const hi = Math.max(...vals), lo = Math.min(...vals), n = vals.length;
  const x = i => n === 1 ? 43 : 2 + 82 * i / (n - 1), y = v => hi === lo ? 13 : 22 - 18 * (v - lo) / (hi - lo);
  const points = vals.map((v, i) => x(i).toFixed(1) + ',' + y(v).toFixed(1)).join(' ');
  return '<svg viewBox="0 0 88 26" aria-hidden="true" class="spark' + (lo === hi ? ' flat' : '') + '"><polyline points="' + points + '"/><circle cx="' + x(n - 1) + '" cy="' + y(vals.at(-1)) + '" r="2.5"/></svg>';
@@ -991,9 +1002,9 @@ function renderFiscal(reset = true) {
  for (const p of alpha) {
   const r = ed ? ed.byId.get(p.id) : p.rows.at(-1);
   if (!r || !tokens.every(t => p.tokens.some(s => s.includes(t)))) continue;
-  const cost = r.amt[2], diff = r.index ? cost - p.rows[0].amt[2] : null;
-  const size = cost < 100 ? 1 : cost < 500 ? 2 : cost < 1000 ? 3 : 4;
-  const sign = diff === null ? 'one' : diff === 0 ? 'same' : diff > 0 ? 'up' : 'down';
+  const cost = r.amt[2], diff = r.index && cost != null && p.rows[0].amt[2] != null ? cost - p.rows[0].amt[2] : null;
+  const size = cost == null ? 0 : cost < 100 ? 1 : cost < 500 ? 2 : cost < 1000 ? 3 : 4;
+  const sign = diff === null ? (r.index ? 'unknown' : 'one') : diff === 0 ? 'same' : diff > 0 ? 'up' : 'down';
   if ($('size').value && +$('size').value !== size || $('revision').value && $('revision').value !== sign) continue;
   counts['']++; counts[r.group] = (counts[r.group] || 0) + 1;
   if (!facet || r.group === facet) vis.push({p, r, name: p.name, cost, diff, sector: r.group, last: r.s.i});
@@ -1023,7 +1034,7 @@ function renderFiscal(reset = true) {
   const shown = r.index + 1, older = p.rows.slice(0, shown);
   const href = '#' + p.id + (ed ? '?at=' + ed.q : '');
   const alias = ed && r.raw !== p.name ? r.raw : tokens.length && !tokens.every(t => norm(p.name).includes(t)) ? p.rows.find(x => tokens.every(t => norm(x.raw).includes(t)))?.raw : '';
-  return '<tr><th scope="row"><a href="' + href + '">' + esc(p.name) + '</a>' + (alias && alias !== p.name ? '<small>' + esc(alias) + '</small>' : '') + '<small class="mini">' + esc(sector) + ' · ' + r.s.label + '</small></th>' + cell(esc(sector)) + cell(r.s.label) + cell(fmt(cost)) + '<td class="' + (diff ? 'changed' : '') + '">' + change(diff) + '</td><td title="' + older.length + ' reports">' + spark(older) + '</td></tr>';
+  return '<tr><th scope="row"><a href="' + href + '">' + esc(p.name) + '</a>' + (alias && alias !== p.name ? '<small>' + esc(alias) + '</small>' : '') + '<small class="mini">' + esc(sector) + ' · ' + r.s.label + '</small></th>' + cell(esc(sector)) + cell(r.s.label) + cell(r.share != null ? fmt(r.share) + '<small>BC share</small>' : fmt(cost)) + '<td class="' + (diff ? 'changed' : '') + '">' + change(diff) + '</td><td title="' + older.length + ' reports">' + spark(older) + '</td></tr>';
  }).join('');
  $('empty').hidden = !!n; $('list').hidden = !n; $('resultCsv').disabled = !n;
  $('pagination').hidden = total <= 1; $('prev').disabled = page === 1; $('next').disabled = page === total;
@@ -1032,8 +1043,8 @@ function renderFiscal(reset = true) {
  if (activePane === 'fiscal' && (location.hash || back !== '#fiscal')) replace(back);
 }
 $('resultCsv').onclick = () => csv('BC-fiscal-' + (edition.value || 'all'), [
- ['ID', 'Project or program', 'Source name', 'Source sector', 'First report', 'Displayed report', 'Costs through', 'Estimated finish', 'Initial estimate CAD millions', 'Estimate CAD millions', 'Change CAD millions', 'Observations to date', 'Source page', 'Record'],
- ...results.map(({p, r, cost, diff}) => [p.id, p.name, r.raw, r.sector, p.rows[0].s.title, r.s.title, r.s.cut, r.finish, p.rows[0].amt[2], cost, diff, r.index + 1, r.s.url + '#page=' + r.page, 'https://jaysonhoran.github.io/bc-capital-ledger/#' + p.id + '?at=' + r.s.q])
+ ['ID', 'Project or program', 'Source name', 'Source sector', 'First report', 'Displayed report', 'Costs through', 'Estimated finish', 'Initial estimate CAD millions', 'Estimate CAD millions', 'Change CAD millions', 'Observations to date', 'Source page', 'Record', 'Provincial budget CAD millions', 'Provincial forecast CAD millions'],
+ ...results.map(({p, r, cost, diff}) => [p.id, p.name, r.raw, r.sector, p.rows[0].s.title, r.s.title, r.s.cut, r.finish, p.rows[0].amt[2], cost, diff, r.index + 1, r.s.url + '#page=' + r.page, 'https://jaysonhoran.github.io/bc-capital-ledger/#' + p.id + '?at=' + r.s.q, r.approved, r.share])
 ]);
 function restoreFiscal(q) {
  find.value = q.get('q') || '';

@@ -6,6 +6,8 @@ The Province of British Columbia's [Major Projects Inventory](issues.csv) covere
 
 ## Coverage
 
+The combined database includes [financial reports from 2006–2015](../history/README.md). The two provincial share fields in the unified view are in CAD millions. They remain separate from full project costs. The inventory coverage below is unchanged.
+
 This extract covers 36 of the 39 quarters from Q1 2016 through Q3 2025. The Q2 2024, Q3 2024 and Q1 2025 workbooks are missing. The inventory contains proposals, suspended work, construction and completions. A project can disappear between releases. No estimates or statuses are carried forward.
 
 The 34,729 raw records represent 2,188 distinct provincial inventory IDs. Of those, 805 carried a public funding flag in at least one issue.
@@ -32,9 +34,9 @@ The 34,729 raw records represent 2,188 distinct provincial inventory IDs. Of tho
 
 | Object | Type | Rows | Purpose |
 | --- | --- | ---: | --- |
-| `directory_entries` | Table | 2,254 | One row per unified directory entry (connected components of `mpi_links`, plus unlinked financial entries and unlinked MPI IDs). Also exported as [directory.csv](directory.csv). |
-| `directory_members` | Table | 2,516 | Complete 1-to-1 partition mapping all 328 financial histories and all 2,188 MPI IDs to their `entry_id` and role (`primary`, `duplicate_id`, `related`). |
-| `unified_observations` | View | 39,971 | All 5,242 financial rows and 34,729 inventory rows under uniform columns with explicit `source` (`financial` or `inventory`), `entry_id` and direct source URLs. |
+| `directory_entries` | Table | 2,339 | One row per unified directory entry (connected components of `mpi_links`, plus unlinked financial entries and unlinked MPI IDs). Also exported as [directory.csv](directory.csv). |
+| `directory_members` | Table | 2,601 | Complete 1-to-1 partition mapping all 413 financial histories and all 2,188 MPI IDs to their `entry_id` and role (`primary`, `duplicate_id`, `related`). |
+| `unified_observations` | View | 41,813 | All 7,084 financial rows and 34,729 inventory rows under uniform columns with explicit `source` (`financial` or `inventory`), `entry_id` and direct source URLs. |
 
 The grouping logic never sums separate raw contracts or alters published figures. For concurrent split procurement contracts or multi-phase renewals (e.g., Evergreen Line or Burnaby Hospital), the whole-project inventory listing supplies the headline `display_cost_m` tagged `inventory`, while all individual financial contracts remain accessible inside `directory_members` and `unified_observations`.
 

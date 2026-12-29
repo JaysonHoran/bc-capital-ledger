@@ -1,0 +1,55 @@
+report,line,amount
+B2006,Total health facilities,567
+B2006,Total transportation,2131
+B2006,Total power generation,487
+B2006,Total other,557
+Y2006,Total health facilities,567
+Y2006,Total transportation,2120
+Y2006,Total power generation,673
+Y2006,Total other,551
+Q2006,Total health facilities,567
+Q2006,Total transportation,2120
+Q2006,Total power generation,603
+Q2006,Total other,551
+Q2006B,Total health facilities,567
+Q2006B,Total transportation,2120
+Q2006B,Total power generation,603
+Q2006B,Total other,551
+B2007,Total health facilities,623
+B2007,Total transportation,920
+B2007,Total power generation,752
+B2007,Total other,559
+Y2007,Total health facilities,978
+Y2007,Total transportation,2115
+Y2007,Total power generation,752
+Y2007,Total other,819
+Q2007,Total health facilities,883
+Q2007,Total transportation,920
+Q2007,Total power generation,1083
+Q2007,Total other,816
+Q2007B,Total health facilities,1158
+Q2007B,Total transportation,1072
+Q2007B,Total power generation,1090
+B2008,Total post-secondary facilities,226
+B2008,Total health facilities,1699
+B2008,Total transportation,1321
+B2008,Total power generation and transmission,1506
+Y2008,Total post-secondary facilities,227
+Y2008,Total health facilities,1787
+Y2008,Total transportation,1321
+Y2008,Total power generation and transmission,1543
+Q2008,Total post-secondary facilities,223
+Q2008,Total health facilities,1864
+Q2008,Total transportation,1178
+Q2008,Total power generation and transmission,1559
+Q2008,Total other,948
+Q2008B,Total post-secondary facilities,226
+Q2008B,Total health facilities,1897
+Q2008B,Total transportation,1178
+Q2008B,Total power generation and transmission,2260
+Q2008B,Total other,948
+B2009,Total post-secondary facilities,226
+B2009,Total health facilities,2414
+B2009,Total transportation,2306
+B2009,Total power generation and transmission,2332
+B2009,Total other,1248

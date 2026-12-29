@@ -99,7 +99,8 @@ SELECT dm.entry_id,
        CAST(NULL AS TEXT) AS start_date,
        o.finish AS finish_date,
        'p. ' || o.page AS source_location,
-       r.url || '#page=' || o.page AS source_url
+       r.url || '#page=' || o.page AS source_url,
+       o.approved_share AS approved_share_m, o.forecast_share AS forecast_share_m
 FROM observations o
 JOIN reports r USING(report)
 JOIN directory_members dm ON dm.source='financial' AND dm.source_id=o.project
@@ -123,7 +124,7 @@ SELECT dm.entry_id,
        m.start AS start_date,
        m.finish AS finish_date,
        'Row ' || m.source_row AS source_location,
-       i.workbook AS source_url
+       i.workbook AS source_url, NULL, NULL
 FROM mpi_observations m
 JOIN mpi_issues i USING(issue)
 JOIN directory_members dm ON dm.source='inventory' AND dm.source_id=CAST(m.mpi_id AS TEXT);
@@ -162,7 +163,7 @@ def build_directory(db, links):
         """SELECT o.project, o.label, o.raw, o.sector, r.through, o.report,
                   o.total, o.federal
            FROM observations o JOIN reports r USING(report)
-           ORDER BY r.through"""
+           ORDER BY r.through, r.report"""
     ):
         f_hist[row[0]].append(row)
 
@@ -243,7 +244,7 @@ def build_directory(db, links):
             entry_id = primary_fid
             name = f_last[1]
             entry_kind = 'single'
-            display_cost_m = float(f_last[6])
+            display_cost_m = f_last[6]
             display_cost_source = 'financial'
             display_cost_through = f_last[4]
             fiscal_cost_m, fiscal_through = display_cost_m, display_cost_through
@@ -278,7 +279,7 @@ def build_directory(db, links):
             entry_id = primary_fid
             name = f_last[1]
             entry_kind = 'grouped' if rel_links else 'matched'
-            fiscal_cost_m, fiscal_through = float(f_last[6]), f_last[4]
+            fiscal_cost_m, fiscal_through = f_last[6], f_last[4]
             mpi_cost_m, mpi_through = best_m[8], best_m[6]
             if fiscal_through >= mpi_through:
                 display_cost_m = fiscal_cost_m
@@ -304,7 +305,7 @@ def build_directory(db, links):
             entry_id = primary_fid
             name = f_last[1]
             entry_kind = 'grouped'
-            fiscal_cost_m, fiscal_through = float(f_last[6]), f_last[4]
+            fiscal_cost_m, fiscal_through = f_last[6], f_last[4]
             mpi_cost_m, mpi_through = m_last[8], m_last[6]
             display_cost_m = fiscal_cost_m
             display_cost_source = 'financial'
@@ -329,7 +330,7 @@ def build_directory(db, links):
                 entry_id = primary_fid
                 name = f_last[1]
                 entry_kind = 'grouped'
-                fiscal_cost_m, fiscal_through = float(f_last[6]), f_last[4]
+                fiscal_cost_m, fiscal_through = f_last[6], f_last[4]
                 mpi_cost_m, mpi_through = m_last[8], m_last[6]
                 if fiscal_through >= mpi_through:
                     display_cost_m, display_cost_source, display_cost_through = fiscal_cost_m, 'financial', fiscal_through
@@ -395,7 +396,7 @@ def build_directory(db, links):
             f_notes = [l[5] for l in links_by_f.get(fid, []) if l[5]]
             members.append((
                 entry_id, 'financial', fid, rows_f[-1][1], role,
-                rows_f[0][4], rows_f[-1][4], float(rows_f[-1][6]), len(rows_f),
+                rows_f[0][4], rows_f[-1][4], rows_f[-1][6], len(rows_f),
                 f_notes[0] if f_notes else None,
             ))
 
@@ -425,6 +426,52 @@ source = sqlite3.connect((base.parent / 'data/ledger.sqlite').as_uri() + '?mode=
 source.backup(db)
 source.close()
 db.execute('pragma foreign_keys=ON')
+# Append the earlier financial tables only to the integrated database.
+history = base.parent / 'history'
+db.execute("ALTER TABLE observations ADD COLUMN approved_share INTEGER")
+db.execute("ALTER TABLE observations ADD COLUMN forecast_share INTEGER")
+for table, count in [('reports', 41), ('observations', 1842)]:
+    with (history / (table + '.csv')).open(encoding='utf8', newline='') as file:
+        reader = csv.reader(file)
+        cols = next(reader)
+        assert cols == [row[1] for row in db.execute('pragma table_info(' + table + ')')]
+        records = [[v or None for v in row] for row in reader]
+        assert len(records) == count
+        db.executemany('INSERT INTO ' + table + ' VALUES (' + ','.join('?' * len(cols)) + ')', records)
+assert db.execute("SELECT count(DISTINCT report), count(DISTINCT sha256) FROM reports").fetchone() == (85,85)
+assert not list(db.execute("SELECT report,project FROM observations GROUP BY 1,2 HAVING count(*)<>1"))
+assert not list(db.execute("SELECT project FROM observations GROUP BY 1 HAVING count(DISTINCT label)>1"))
+earlier = list(db.execute("""SELECT report,title,published,through,url,total,pages
+    FROM reports WHERE substr(report,2,4) < '2016' ORDER BY through, report"""))
+old_rows = []
+for q, title, published, cut, url, total, pages in earlier:
+    rows = list(db.execute('SELECT * FROM observations WHERE report=? ORDER BY rowid', (q,)))
+    assert rows and url.startswith('https://')
+    limits = list(map(int, pages.split('-')))
+    for row in rows:
+        assert limits[0] <= row[5] <= limits[-1]
+        spent, remaining, estimate, internal, p3, federal, other, approved, forecast = row[7:]
+        if forecast is not None:
+            assert approved is not None and all(x is None for x in row[7:14])
+        elif estimate is not None:
+            assert estimate == (spent or 0) + (remaining or 0)
+            assert estimate == sum(x or 0 for x in row[10:14])
+        else:
+            assert q in ('B2010','Y2010','Q2010','Q2010B')
+    if total is not None:
+        assert sum(row[9] or 0 for row in rows) == total, q
+    old_rows.extend(rows)
+assert len(old_rows) == 1842 and sum(r[15] is not None for r in old_rows) == 138
+assert sum(r[5] is not None for r in earlier) == 28
+with (history / 'subtotals.csv').open(encoding='utf8', newline='') as file:
+    checks = list(csv.DictReader(file))
+    assert len(checks) == 54 and {c['report'] for c in checks} == {r[0] for r in earlier if r[5] is None}
+    for c in checks:
+        sector = {'power':'Power', 'health':'Health', 'post-secondary':'Post-secondary',
+                  'transportation':'Transportation', 'other':'Other capital'}[c['line'].split()[1]]
+        values = [r[15] if r[15] is not None else r[9] for r in old_rows
+                  if r[0] == c['report'] and r[4] == sector]
+        assert values and sum(values) == int(c['amount']), c
 db.executescript(schema)
 
 tables = {}
@@ -480,12 +527,17 @@ db.executemany(
 db.commit()
 
 # Independent completeness & partition assertions on the unified layer
-assert db.execute("SELECT count(*) FROM directory_members WHERE source='financial'").fetchone()[0] == 328
+assert db.execute("SELECT count(*) FROM directory_members WHERE source='financial'").fetchone()[0] == 413
 assert db.execute("SELECT count(*) FROM directory_members WHERE source='inventory'").fetchone()[0] == 2188
-assert db.execute('SELECT sum(fiscal_records), sum(mpi_records), sum(total_records) FROM directory_entries').fetchone() == (5242, 34729, 39971)
-assert db.execute('SELECT count(*) FROM unified_observations').fetchone()[0] == 39971
+assert db.execute('SELECT sum(fiscal_records), sum(mpi_records), sum(total_records) FROM directory_entries').fetchone() == (7084, 34729, 41813)
+assert db.execute('SELECT count(*) FROM unified_observations').fetchone()[0] == 41813
 assert db.execute('SELECT count(DISTINCT entry_id) FROM unified_observations').fetchone()[0] == len(dir_entries)
 assert not list(db.execute('pragma foreign_key_check'))
+
+assert len(dir_entries) == 2339
+assert db.execute('''SELECT count(DISTINCT entry_id) FROM unified_observations
+    WHERE source='financial' AND substr(publication,2,4) < '2016' ''').fetchone() == (136,)
+assert db.execute('SELECT count(forecast_share_m) FROM unified_observations').fetchone() == (138,)
 
 # Verify mpi_comparisons independently in Python
 q = db.execute('SELECT * FROM mpi_comparisons ORDER BY through,mpi_id')
@@ -520,6 +572,8 @@ pool = {}
 fields = [2, 3, 4, 5, 6, 13, 14]
 packed = [[pool.setdefault(v, len(pool)) if i in fields else v for i, v in enumerate(r)] for r in rows]
 data = dict(
+    earlierReports=[[q,t,p,d,url,[None,None,total],pages] for q,t,p,d,url,total,pages in earlier],
+    earlierRows=old_rows,
     issues=issues,
     links=links,
     directory=[list(r) for r in dir_rows],

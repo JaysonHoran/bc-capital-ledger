@@ -1,5 +1,9 @@
 # Editions and corrections
 
+## [Version 3.0.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v3.0.0)
+
+[Financial reports from 2006–2015](history/README.md) add 85 entries and extend 58 existing financial histories. The directory now covers 2,339 entries and 41,813 records. Early provincial shares are separate from full project costs. The Major Projects Inventory begins in 2016 in this archive. The research paper and comparisons retain their 2016–2026 scope.
+
 ## [Version 2.2.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.2.0)
 
 The directory now groups related financial and inventory histories on one page. Five additional matches, 14 additional inventory IDs and the grouping of related phases and contracts bring the total from 2,314 to 2,254 entries. All 39,971 records remain available. The database and browser share the same directory. Select an inventory issue to inspect an earlier estimate alongside the financial report for that quarter when available.
