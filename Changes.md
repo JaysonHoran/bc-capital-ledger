@@ -1,5 +1,9 @@
 # Editions and corrections
 
+## [Version 2.2.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.2.0)
+
+The directory now groups related financial and inventory histories on one page. Five additional matches, 14 additional inventory IDs and the grouping of related phases and contracts bring the total from 2,314 to 2,254 entries. All 39,971 records remain available. The database and browser share the same directory. Select an inventory issue to inspect an earlier estimate alongside the financial report for that quarter when available.
+
 ## [Version 2.1.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.1.0)
 
 One directory searches all 2,314 entries. Direct matches share a row and retain both source histories. The source tables are unchanged.

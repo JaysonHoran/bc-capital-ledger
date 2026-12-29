@@ -127,7 +127,7 @@ bc-e523fe9e57,University of the Fraser Valley – Student Housing,4471,Student H
 bc-f05f1bc62c,The University of British Columbia – School of Biomedical Engineering,4040,UBC - School of Biomedical Engineering Building,project,
 bc-47206ee96c,BC Hydro – Treaty Creek Terminal - transmission load interconnection (KSM) project,4443,Treaty Creek Terminal - Transmission Load Interconnection (KSM) Project,project,
 bc-6e331b1c3e,Douglas College – Academic and Student Housing,4540,Student Housing & Academic Building,project,
-bc-76a9416722,Centre for Children and Youth Living with Health Complexity,4475,Children and Youth Complex Care Centre,project,
+bc-76a9416722,Centre for Children and Youth Living with Health Complexity,4475,Children and Youth Complex Care Centre,duplicate_id,Earlier MPI ID for the same complex care centre before reassignment to MPI 4645.
 bc-24d5fc4447,Vancouver General Hospital – Operating Rooms Renewal - Phase 2,4474,Vancouver General Hospital - Operating Room Renewal (Phase 2),project,
 bc-97273be99c,Highway 7 Widening – 266th St. to 287th St,3818,Highway 7 266th - 287th Improvements,project,
 bc-f399973ade,Surrey Langley SkyTrain Project,4380,Surrey Langley Skytrain,project,
@@ -148,7 +148,7 @@ bc-34606acf8c,BC Hydro – Peace to Kelly Lake stations sustainment project,4575
 bc-56152920f3,North East Latimer Elementary,4584,North East Latimer Elementary,project,
 bc-21158f58f7,Carson Elementary,4649,Carson Elementary School Replacement,project,
 bc-b1e4b42b85,New East Side Elementary,4658,New East Side Elementary,project,
-bc-f44d090e79,La Vallée (Pemberton) Elementary,4650,École La Vallée,project,
+bc-f44d090e79,La Vallée (Pemberton) Elementary,4650,École La Vallée,duplicate_id,Earlier/duplicate MPI ID for the same school (see primary MPI 4861).
 bc-b3e1c24110,Prince Rupert Middle,4625,Prince Rupert Middle School,project,
 bc-7d3b574b0d,Guildford Park Secondary,4610,Guildford Park Secondary School Expansion,project,
 bc-b60374706b,Tamanawis Secondary,4585,Tamanawis Secondary School Expansion,project,
@@ -236,3 +236,28 @@ bc-978399bcbc,BC Hydro – Clayburn - substation upgrade (2nd phase) project,493
 bc-5ac9990bc4,BC Hydro – Mount Pleasant substation - transformer and feeder sections addition project,4933,Mount Pleasant Substation - Transformer and Feeder Sections Addition Project,project,
 bc-5791d5d465,BC Hydro – Strathcona discharge upgrade project,4936,Strathcona Discharge Upgrade Project,project,
 bc-41ddeaaf81,BC Hydro – Tsay Keh Dene - diesel station capacity increase project,4893,Tsay Keh Dene - Diesel Station Capacity Increase Project,project,
+bc-0ae1cf389e,Abbotsford Long-Term Care,4789,Long-term Care Home Replacement,project,
+bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,3705,Valleyview Project,project,
+bc-ca6654bf91,The University of British Columbia – UBCO Downtown Kelowna Project,4607,UBC Okanagan Downtown Campus,project,
+bc-2231881942,Royal Roads University – West Shore Learning Centre,4547,Campus Expansion,project,
+bc-ccbe8e783b,Dr. F.W. Green Memorial Home,4651,Long-term Care Facility,project,
+bc-f44d090e79,La Vallée (Pemberton) Elementary,4861,École La Vallée,project,
+bc-76a9416722,Centre for Children and Youth Living with Health Complexity,4645,BC Children's Hospital Complex Care Building,project,
+bc-0ae1cf389e,Abbotsford Long-Term Care,4612,Abbotsford Long Term Care Home,duplicate_id,Earlier/duplicate MPI ID for the same Abbotsford care home (see primary MPI 4789).
+bc-607a4024e6,Delta Long-Term Care,4614,Delta Long Term Care Home,duplicate_id,Earlier/duplicate MPI ID for the same Delta care home (see primary MPI 4790).
+bc-bff0e25c45,Richmond Long-Term Care,4613,Richmond Long Term Care Home,duplicate_id,Earlier/duplicate MPI ID for the same Richmond care home (see primary MPI 4796).
+bc-f44d090e79,La Vallée (Pemberton) Elementary,4627,École La Vallée,duplicate_id,"Earlier/duplicate MPI ID for the same school, listed under Burnaby in MPI (see primary MPI 4861)."
+bc-a17edca71c,Kootenay Lake ferry service upgrade,4078,Kootenay Lake Ferry Service Upgrade,duplicate_id,Earlier MPI ID for the same ferry upgrade prior to re-entry under MPI 4937.
+bc-75308eab76,Red Fish Healing Centre for Mental Health and Addiction - θəqiʔ ɫəwʔənəq leləm,3706,Centre for Mental Health and Addiction,duplicate_id,Earlier MPI ID under the former project name before duplication under MPI 4236.
+bc-283ad66538,George Pringle Secondary – (formerly Westside Secondary),4281,Westside Secondary School,duplicate_id,Earlier MPI ID under the former Westside Secondary name before duplication under MPI 4544.
+bc-8c0e8eb7b9,Pexsisen Elementary and Centre Mountain Lellum Middle,4111,West Langford Elementary and Middle School,duplicate_id,Earlier MPI ID under the former West Langford name before reassignment to MPI 4227.
+bc-b1e4b42b85,New East Side Elementary,4648,East Side Elementary School,duplicate_id,Duplicate MPI ID for the same Chilliwack elementary school (see primary MPI 4658).
+bc-d5cbed77f2,Vancouver General Hospital – Operating Rooms Renewal – Phase 1,4238,Vancouver General Hospital - OR Renewal Phase 1,duplicate_id,Duplicate MPI ID overlapping MPI 3762 for the same VGH operating room renewal phase.
+bc-0113d18f62,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,4101,UBC Okanagan - Interdisciplinary Collaboration & Innovation Building,duplicate_id,Earlier MPI ID under the working title Interdisciplinary Collaboration and Innovation (ICI) Building (see primary MPI 4608).
+bc-0113d18f62,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,4199,UBC Okanagan - Interdisciplinary Collaboration and Innovation (ICI) Building,duplicate_id,Duplicate MPI ID under the working title Interdisciplinary Collaboration and Innovation (ICI) Building (see primary MPI 4608).
+bc-241b778f71,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – P3 contract,2217,Great Northern Way Campus Development,related,The financial report separates procurement components. The inventory lists the project as a whole.
+bc-2c787f4645,Emily Carr University of Art and Design – Campus redevelopment at Great Northern Way – Direct procurement,2217,Great Northern Way Campus Development,related,The financial report separates procurement components. The inventory lists the project as a whole.
+bc-68ca044f7d,Burnaby Hospital Redevelopment – Phase 2 Emergency Department/Operating Room Renewal,2981,Burnaby Hospital Renewal,related,The inventory describes several phases. The financial report covers one phase.
+bc-b5bcf82749,Simon Fraser University – Medical School Permanent Facility,4609,Simon Fraser University - Interim Medical School,related,The inventory initially tracked the broader medical school proposal before narrowing to the interim facility; the financial report tracks the permanent facility.
+bc-6fe9011ff6,Beausoleil (Landsdowne),4392,École Beausoleil (Lansdowne site),related,The inventory entry tracks the Lansdowne site acquisition; the financial report tracks construction of the permanent school.
+bc-e75c26bf67,Highway 1 Lower Lynn Corridor improvements,3421,Highway 1 Lower Lynn Corridor Improvement Project,related,Earlier 2016 inventory listing for the Lower Lynn corridor prior to consolidation under MPI 3332.

@@ -1,23 +1,23 @@
 # B.C. Capital Ledger
 
-**[Explore the ledger](https://jaysonhoran.github.io/bc-capital-ledger/) · [Paper](Capital-Ledger.pdf) · [One-page brief](Brief.pdf) · [Download the archive](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.1.0)**
+**[Offline edition](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.2.0) · [Explore the ledger](https://jaysonhoran.github.io/bc-capital-ledger/) · [Paper](Capital-Ledger.pdf) · [One-page brief](Brief.pdf) · [Unified database](inventory/combined.sqlite) · [Directory CSV](inventory/directory.csv)**
 
 Independent research by [Jayson M.S. Horan](https://jaysonhoran.github.io/)
 
-The [project directory](https://jaysonhoran.github.io/bc-capital-ledger/#projects) searches 2,314 entries across both sources. Each of 202 direct matches appears once with links to both histories. Related phases, programs and contracts remain separate. The 39,971 records count appearances in individual publications.
+The [unified project directory](https://jaysonhoran.github.io/bc-capital-ledger/#projects) searches **2,254 entries** across both Province of British Columbia primary series, with filters for source, funding level, sector, region, construction status, cost band and last appearance. Underlying figures from both sources are preserved unchanged and labelled by source.
 
-The [financial reports](https://jaysonhoran.github.io/bc-capital-ledger/#fiscal) cover 328 entries in 44 publications from 2016 through 2026.
+- **Financial reports:** 328 histories and 5,242 observations across 44 provincial publications from 2016 through 2026.
+- **Major Projects Inventory:** 2,188 raw inventory IDs and 34,729 observations of public and private construction across 36 quarterly workbooks from Q1 2016 through Q3 2025 (missing Q2 2024, Q3 2024 and Q1 2025).
+- **Crosswalk & unified layer:** [links.csv](inventory/links.csv) records 262 cross-references touching 245 financial histories and 245 inventory IDs (207 direct `project` matches, 14 `duplicate_id` matches where B.C. assigned multiple MPI IDs to one project, and 41 `related` links for split contracts, phases and sequential proposals). Connected records share one unified entry in [combined.sqlite](inventory/combined.sqlite) (`directory_entries`, `directory_members` and the 39,971-row `unified_observations` view) and open in a single side-by-side project view without artificially summing raw figures.
 
-The [Major Projects Inventory](https://jaysonhoran.github.io/bc-capital-ledger/#inventory) adds 34,729 observations of public and private construction across 36 quarterly workbooks. Search 2,188 inventory IDs by name or location, filter by [public funding](https://jaysonhoran.github.io/bc-capital-ledger/#inventory?fund=public) and follow links to 235 fiscal entries. [Coverage and matching](inventory/README.md) documents three missing quarters and identifies contracts and phases separately.
-
-- [Compare the sources](https://jaysonhoran.github.io/bc-capital-ledger/#overlap) or [download the combined database](inventory/combined.sqlite).
-- [Browse the latest report](https://jaysonhoran.github.io/bc-capital-ledger/#projects?report=Q2026B) or [choose a publication](https://jaysonhoran.github.io/bc-capital-ledger/#reports).
-- [Compare two reports](https://jaysonhoran.github.io/bc-capital-ledger/#compare) by cost or financing source.
-- [Download the data](https://jaysonhoran.github.io/bc-capital-ledger/#data) or [read the research](https://jaysonhoran.github.io/bc-capital-ledger/#analysis).
+- [Download the unified database](inventory/combined.sqlite) or [directory CSV](inventory/directory.csv).
+- [Browse publications](https://jaysonhoran.github.io/bc-capital-ledger/#reports) (44 financial reports and 36 inventory workbooks).
+- [Compare two financial reports](https://jaysonhoran.github.io/bc-capital-ledger/#compare) by cost or financing source.
+- [Read the research](https://jaysonhoran.github.io/bc-capital-ledger/#analysis) or [inspect coverage and methods](inventory/README.md).
 
 ## Research findings
 
-Between Budget 2016 and Budget 2026, the total on the province’s list rose from $26.854 billion to $84.725 billion. I matched the entries in each successive report. Revisions to continuing estimates explain **$16.948 billion** of the $57.871 billion increase. Additions less removals explain the other $40.923 billion.
+Between Budget 2016 and Budget 2026, the total on the province’s financial list rose from $26.854 billion to $84.725 billion. I matched the entries in each successive report. Revisions to continuing estimates explain **$16.948 billion** of the $57.871 billion increase. Additions less removals explain the other $40.923 billion.
 
 Compare just the two budgets and only six entries match. Follow every report and a project can enter the list, go up in cost and leave again, all before the second budget.
 
@@ -43,15 +43,19 @@ The September calculation rounds to the Greater Vancouver Board of Trade’s [$2
 
 ## Reproduce the work
 
-Extract the [current release](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.1.0) and open `index.html` to use the ledger offline. Source links need an internet connection. To check the data and calculations, run this command from the extracted directory with Python 3.11 or later.
+Open `index.html` to use the unified directory offline (source links need an internet connection). To verify the raw extracts, financial reconciliations, unified SQLite database, CSV exports and browser data, run:
 
 ```sh
 python -B verify.py
 ```
 
-This uses only the standard library. It rebuilds the six core data tables, the revision register and browser data, compares SQLite records, checks financial identities and subtotals, tests the matching alternatives and scoring rules, and runs [seven SQL examples](examples.sql). A second calculation replaces the intermediate revisions in each uninterrupted project history with the difference between its first and last estimates.
+This uses only the Python 3.11+ standard library. To rebuild the unified database (`inventory/combined.sqlite`), `inventory/directory.csv`, `inventory/comparisons.csv` and `inventory/series.js` after editing `inventory/links.csv`, run:
 
-The [database](data/ledger.sqlite) includes a `chronology` view with links to original pages. To inspect [the 5,242 observations](data/observations.csv) or change a match, see the [data guide](Data.md). The [annual](source/annual/notes.md), [interim](source/interim/notes.md) and [year-end](source/yearend/notes.md) instructions cover retrieving and re-extracting the PDFs. The offline checks start with the saved extracts. They cannot establish the accuracy of every transcription or identity decision.
+```sh
+python -B inventory/verify.py --build
+```
+
+The original [fiscal database](data/ledger.sqlite) and v1 research outputs remain completely unchanged. See [Data.md](Data.md) for the fiscal tables and [inventory/README.md](inventory/README.md) for the unified schema and Major Projects Inventory methods.
 
 ## Citation and corrections
 

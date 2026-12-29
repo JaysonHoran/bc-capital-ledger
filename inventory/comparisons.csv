@@ -88,6 +88,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2016-12-31,2016Q4,3634,W.A.C. Bennett Dam Riprap Upgrade Project,170.0,B2017,bc-1abf9b11c7,BC Hydro – W.A.C. Bennett Dam riprap upgrade project,170,0.0,47,83
 2016-12-31,2016Q4,3699,Grandview Heights Secondary,61.0,B2017,bc-ba9dc8d08a,Grandview Heights Secondary,61,0.0,45,34
 2016-12-31,2016Q4,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,B2017,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,45,17
+2016-12-31,2016Q4,3705,Maples Adolescent Centre and the Provincial Assessment Centre,77.0,B2017,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,75,-2.0,46,7
 2016-12-31,2016Q4,3707,Highway 99 - Ten Mile Slide Improvements,60.0,B2017,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,46,9
 2016-12-31,2016Q4,3714,South Fraser Transmission Relocation Project,76.0,B2017,bc-775e369110,BC Hydro – South Fraser Transmission Relocation project,76,0.0,47,15
 2017-03-31,2017Q1,1103,Site C Clean Energy Project,8335.0,Y2017,bc-4f98c47fd1,BC Hydro – Site C clean energy project,8775,440.0,39,734
@@ -115,6 +116,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2017-03-31,2017Q1,3634,W.A.C. Bennett Dam Riprap Upgrade Project,170.0,Y2017,bc-1abf9b11c7,BC Hydro – W.A.C. Bennett Dam riprap upgrade project,170,0.0,39,120
 2017-03-31,2017Q1,3699,Grandview Heights Secondary,61.0,Y2017,bc-ba9dc8d08a,Grandview Heights Secondary,61,0.0,37,76
 2017-03-31,2017Q1,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,Y2017,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,37,56
+2017-03-31,2017Q1,3705,Maples Adolescent Centre and the Provincial Assessment Centre,77.0,Y2017,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,75,-2.0,38,53
 2017-03-31,2017Q1,3707,Highway 99 - Ten Mile Slide Improvements,60.0,Y2017,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,38,51
 2017-03-31,2017Q1,3714,South Fraser Transmission Relocation Project,76.0,Y2017,bc-775e369110,BC Hydro – South Fraser transmission relocation project,76,0.0,39,43
 2017-03-31,2017Q1,3735,Alex Fraser Bridge Improvement Project,70.0,Y2017,bc-8d8b0df246,Highway 91 Alex Fraser Bridge Capacity Improvements,70,0.0,38,19
@@ -146,6 +148,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2017-06-30,2017Q2,3634,W.A.C. Bennett Dam Riprap Upgrade Project,170.0,U2017,bc-1abf9b11c7,BC Hydro – W.A.C. Bennett Dam riprap upgrade project,170,0.0,47,165
 2017-06-30,2017Q2,3699,Grandview Heights Secondary,61.0,U2017,bc-ba9dc8d08a,Grandview Heights Secondary,61,0.0,45,116
 2017-06-30,2017Q2,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,U2017,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,45,112
+2017-06-30,2017Q2,3705,Maples Adolescent Centre and the Provincial Assessment Centre,77.0,U2017,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,75,-2.0,46,85
 2017-06-30,2017Q2,3707,Highway 99 - Ten Mile Slide Improvements,60.0,U2017,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,46,107
 2017-06-30,2017Q2,3714,South Fraser Transmission Relocation Project,76.0,U2017,bc-775e369110,BC Hydro – South Fraser transmission relocation project,76,0.0,47,104
 2017-06-30,2017Q2,3735,Alex Fraser Bridge Improvement Project,70.0,U2017,bc-8d8b0df246,Highway 91 Alex Fraser Bridge Capacity Improvements,70,0.0,46,72
@@ -181,6 +184,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2017-09-30,2017Q3,3634,W.A.C. Bennett Dam Riprap Upgrade Project,170.0,Q2017B,bc-1abf9b11c7,BC Hydro – W.A.C. Bennett Dam riprap upgrade project,170,0.0,30,218
 2017-09-30,2017Q3,3699,Grandview Heights Secondary,61.0,Q2017B,bc-ba9dc8d08a,Grandview Heights Secondary,61,0.0,28,164
 2017-09-30,2017Q3,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,Q2017B,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,28,161
+2017-09-30,2017Q3,3705,Maples Adolescent Centre and the Provincial Assessment Centre,75.0,Q2017B,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,75,0.0,29,150
 2017-09-30,2017Q3,3707,Highway 99 - Ten Mile Slide Improvements,60.0,Q2017B,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,29,155
 2017-09-30,2017Q3,3714,South Fraser Transmission Relocation Project,76.0,Q2017B,bc-775e369110,BC Hydro – South Fraser transmission relocation project,76,0.0,30,146
 2017-09-30,2017Q3,3735,Alex Fraser Bridge Improvement Project,70.0,Q2017B,bc-8d8b0df246,Highway 91 Alex Fraser Bridge Capacity Improvements,70,0.0,29,106
@@ -220,6 +224,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2017-12-31,2017Q4,3634,W.A.C. Bennett Dam Riprap Upgrade Project,170.0,B2018,bc-1abf9b11c7,BC Hydro – W.A.C. Bennett Dam riprap upgrade project,170,0.0,54,262
 2017-12-31,2017Q4,3699,Grandview Heights Secondary,61.0,B2018,bc-ba9dc8d08a,Grandview Heights Secondary,61,0.0,52,218
 2017-12-31,2017Q4,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,B2018,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,52,200
+2017-12-31,2017Q4,3705,Maples Adolescent Centre and the Provincial Assessment Centre,75.0,B2018,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,75,0.0,53,190
 2017-12-31,2017Q4,3707,Highway 99 - Ten Mile Slide Improvements,60.0,B2018,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,53,189
 2017-12-31,2017Q4,3714,South Fraser Transmission Relocation Project,76.0,B2018,bc-775e369110,BC Hydro – South Fraser transmission relocation project,76,0.0,54,186
 2017-12-31,2017Q4,3735,Alex Fraser Bridge Improvement Project,70.0,B2018,bc-8d8b0df246,Highway 91 Alex Fraser Bridge Capacity Improvements,70,0.0,53,145
@@ -261,6 +266,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2018-03-31,2018Q1,3699,Grandview Heights Secondary,61.0,Y2018,bc-ba9dc8d08a,Grandview Heights Secondary,61,0.0,38,251
 2018-03-31,2018Q1,3700,Argyle Secondary School Replacement,46.0,Y2018,bc-0bf8ad996e,Argyle Secondary,62,16.0,38,252
 2018-03-31,2018Q1,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,Y2018,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,38,210
+2018-03-31,2018Q1,3705,Maples Adolescent Centre and the Provincial Assessment Centre,75.0,Y2018,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,75,0.0,39,206
 2018-03-31,2018Q1,3707,Highway 99 - Ten Mile Slide Improvements,60.0,Y2018,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,39,212
 2018-03-31,2018Q1,3714,South Fraser Transmission Relocation Project,76.0,Y2018,bc-775e369110,BC Hydro – South Fraser transmission relocation project,76,0.0,40,207
 2018-03-31,2018Q1,3735,Alex Fraser Bridge Improvement Project,70.0,Y2018,bc-8d8b0df246,Highway 91 Alex Fraser Bridge Capacity Improvements,70,0.0,39,197
@@ -300,6 +306,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2018-06-30,2018Q2,3699,Grandview Heights Secondary,61.0,Q2018,bc-ba9dc8d08a,Grandview Heights Secondary,61,0.0,26,261
 2018-06-30,2018Q2,3700,Argyle Secondary School Replacement,62.0,Q2018,bc-0bf8ad996e,Argyle Secondary,62,0.0,26,260
 2018-06-30,2018Q2,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,Q2018,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,26,258
+2018-06-30,2018Q2,3705,Valleyview Project,75.0,Q2018,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,75,0.0,27,255
 2018-06-30,2018Q2,3707,Highway 99 - Ten Mile Slide Improvements,60.0,Q2018,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,27,253
 2018-06-30,2018Q2,3714,South Fraser Transmission Relocation Project,76.0,Q2018,bc-775e369110,BC Hydro – South Fraser transmission relocation project,76,0.0,28,247
 2018-06-30,2018Q2,3735,Alex Fraser Bridge Improvement Project,70.0,Q2018,bc-8d8b0df246,Highway 91 Alex Fraser Bridge Capacity Improvements,70,0.0,27,227
@@ -340,6 +347,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2018-09-30,2018Q3,3699,Grandview Heights Secondary,61.0,Q2018B,bc-ba9dc8d08a,Grandview Heights Secondary,61,0.0,29,325
 2018-09-30,2018Q3,3700,Argyle Secondary School Replacement,62.0,Q2018B,bc-0bf8ad996e,Argyle Secondary,62,0.0,29,343
 2018-09-30,2018Q3,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,Q2018B,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,29,288
+2018-09-30,2018Q3,3705,Valleyview Project,75.0,Q2018B,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,75,0.0,30,290
 2018-09-30,2018Q3,3707,Highway 99 - Ten Mile Slide Improvements,60.0,Q2018B,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,30,292
 2018-09-30,2018Q3,3714,South Fraser Transmission Relocation Project,76.0,Q2018B,bc-775e369110,BC Hydro – South Fraser transmission relocation project,76,0.0,31,285
 2018-09-30,2018Q3,3735,Alex Fraser Bridge Improvement Project,70.0,Q2018B,bc-8d8b0df246,Highway 91 Alex Fraser Bridge Capacity Improvements,70,0.0,30,248
@@ -384,6 +392,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2018-12-31,2018Q4,3699,Grandview Heights Secondary,931.0,B2019,bc-ba9dc8d08a,Grandview Heights Secondary,93,-838.0,53,348
 2018-12-31,2018Q4,3700,Argyle Secondary School Replacement,62.0,B2019,bc-0bf8ad996e,Argyle Secondary,62,0.0,53,346
 2018-12-31,2018Q4,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,B2019,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,53,338
+2018-12-31,2018Q4,3705,Valleyview Project,75.0,B2019,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,64,-11.0,54,335
 2018-12-31,2018Q4,3707,Highway 99 - Ten Mile Slide Improvements,60.0,B2019,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,54,333
 2018-12-31,2018Q4,3714,South Fraser Transmission Relocation Project,76.0,B2019,bc-775e369110,BC Hydro – South Fraser transmission relocation project,76,0.0,55,328
 2018-12-31,2018Q4,3735,Alex Fraser Bridge Improvement Project,70.0,B2019,bc-8d8b0df246,Highway 91 Alex Fraser Bridge Capacity Improvements,70,0.0,54,282
@@ -429,6 +438,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2019-03-31,2019Q1,3699,Grandview Heights Secondary,931.0,Y2019,bc-ba9dc8d08a,Grandview Heights Secondary,93,-838.0,40,380
 2019-03-31,2019Q1,3700,Argyle Secondary School Replacement,62.0,Y2019,bc-0bf8ad996e,Argyle Secondary,62,0.0,40,373
 2019-03-31,2019Q1,3702,Simon Fraser University - Energy Systems Engineering Building,126.0,Y2019,bc-a4af4bdbb7,Simon Fraser University – Energy Systems Engineering Building,126,0.0,40,336
+2019-03-31,2019Q1,3705,Valleyview Project,75.0,Y2019,bc-1b9d3a6896,Maples Adolescent Treatment Centre and Provincial Assessment Centre,63,-12.0,41,337
 2019-03-31,2019Q1,3707,Highway 99 - Ten Mile Slide Improvements,60.0,Y2019,bc-1edc046fe3,Highway 99 10-Mile Slide,60,0.0,41,339
 2019-03-31,2019Q1,3714,South Fraser Transmission Relocation Project,76.0,Y2019,bc-775e369110,BC Hydro – South Fraser transmission relocation project,76,0.0,42,349
 2019-03-31,2019Q1,3735,Alex Fraser Bridge Improvement Project,70.0,Y2019,bc-8d8b0df246,Highway 91 Alex Fraser Bridge Capacity Improvements,70,0.0,41,304
@@ -1185,7 +1195,6 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2022-06-30,2022Q2,4443,Treaty Creek Terminal - Transmission Load Interconnection (KSM) Project,109.0,Q2022,bc-47206ee96c,BC Hydro – Treaty Creek Terminal - Transmission Load Interconnection (KSM) project,109,0.0,34,49
 2022-06-30,2022Q2,4471,Student Housing,74.0,Q2022,bc-e523fe9e57,University of the Fraser Valley – Student Housing,74,0.0,32,9
 2022-06-30,2022Q2,4474,Vancouver General Hospital - Operating Room Renewal (Phase 2),332.0,Q2022,bc-24d5fc4447,Vancouver General Hospital – Operating Rooms Renewal – Phase 2,332,0.0,33,4
-2022-06-30,2022Q2,4475,Children and Youth Complex Care Centre,222.0,Q2022,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,222,0.0,33,6
 2022-09-30,2022Q3,1103,Site C Project,16000.0,Q2022B,bc-4f98c47fd1,BC Hydro – Site C project,16000,0.0,26,844
 2022-09-30,2022Q3,2673,Pattullo Bridge Replacement,1377.0,Q2022B,bc-912749686b,Pattullo Bridge Replacement,1377,0.0,25,761
 2022-09-30,2022Q3,2980,St. Paul's Hospital Replacement,2174.0,Q2022B,bc-67c42a51c0,New St Paul's Hospital,2180,6.0,25,710
@@ -1245,7 +1254,6 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2022-09-30,2022Q3,4443,Treaty Creek Terminal - Transmission Load Interconnection (KSM) Project,109.0,Q2022B,bc-47206ee96c,BC Hydro – Treaty Creek Terminal - Transmission Load Interconnection (KSM) project,109,0.0,26,78
 2022-09-30,2022Q3,4471,Student Housing,74.0,Q2022B,bc-e523fe9e57,University of the Fraser Valley – Student Housing,74,0.0,24,37
 2022-09-30,2022Q3,4474,Vancouver General Hospital - Operating Room Renewal (Phase 2),332.0,Q2022B,bc-24d5fc4447,Vancouver General Hospital – Operating Rooms Renewal – Phase 2,332,0.0,25,45
-2022-09-30,2022Q3,4475,Children and Youth Complex Care Centre,222.0,Q2022B,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,222,0.0,25,44
 2022-09-30,2022Q3,4511,Student Housing,88.0,Q2022B,bc-3be24c993f,Vancouver Island University – Student Housing and Dining,88,0.0,24,5
 2022-12-31,2022Q4,1103,Site C Project,16000.0,B2023,bc-4f98c47fd1,BC Hydro – Site C project,16000,0.0,70,842
 2022-12-31,2022Q4,2673,Pattullo Bridge Replacement,1377.0,B2023,bc-912749686b,Pattullo Bridge Replacement,1377,0.0,69,761
@@ -1304,10 +1312,10 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2022-12-31,2022Q4,4443,Treaty Creek Terminal - Transmission Load Interconnection (KSM) Project,109.0,B2023,bc-47206ee96c,BC Hydro – Treaty Creek Terminal - Transmission Load Interconnection (KSM) project,109,0.0,70,105
 2022-12-31,2022Q4,4471,Student Housing,74.0,B2023,bc-e523fe9e57,University of the Fraser Valley – Student Housing,75,1.0,68,66
 2022-12-31,2022Q4,4474,Vancouver General Hospital - Operating Room Renewal (Phase 2),332.0,B2023,bc-24d5fc4447,Vancouver General Hospital – Operating Rooms Renewal – Phase 2,332,0.0,69,73
-2022-12-31,2022Q4,4475,Children and Youth Complex Care Centre,222.0,B2023,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,222,0.0,69,72
 2022-12-31,2022Q4,4511,Student Housing,88.0,B2023,bc-3be24c993f,Vancouver Island University – Student Housing and Dining,88,0.0,68,42
 2022-12-31,2022Q4,4540,Student Housing,293.0,B2023,bc-6e331b1c3e,Douglas College – Academic and Student Housing,293,0.0,68,5
 2022-12-31,2022Q4,4544,George Pringle Secondary School,106.0,B2023,bc-283ad66538,George Pringle Secondary (formerly Westside Secondary),106,0.0,68,17
+2022-12-31,2022Q4,4547,Campus Expansion,105.0,B2023,bc-2231881942,Royal Roads University - West Shore Learning Centre,100,-5.0,68,10
 2023-03-31,2023Q1,1103,Site C Project,16000.0,Y2023,bc-4f98c47fd1,BC Hydro – Site C project,16000,0.0,55,834
 2023-03-31,2023Q1,2673,Pattullo Bridge Replacement,1377.0,Y2023,bc-912749686b,Pattullo Bridge Replacement,1377,0.0,54,755
 2023-03-31,2023Q1,2980,St. Paul's Hospital Replacement,2174.0,Y2023,bc-67c42a51c0,New St Paul's Hospital,2180,6.0,53,714
@@ -1362,10 +1370,10 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2023-03-31,2023Q1,4443,Treaty Creek Terminal - Transmission Load Interconnection (KSM) Project,109.0,Y2023,bc-47206ee96c,BC Hydro – Treaty Creek Terminal - Transmission Load Interconnection (KSM) project,109,0.0,55,131
 2023-03-31,2023Q1,4471,Student Housing,75.0,Y2023,bc-e523fe9e57,University of the Fraser Valley – Student Housing,75,0.0,53,113
 2023-03-31,2023Q1,4474,Vancouver General Hospital - Operating Room Renewal (Phase 2),332.0,Y2023,bc-24d5fc4447,Vancouver General Hospital – Operating Rooms Renewal – Phase 2,332,0.0,54,110
-2023-03-31,2023Q1,4475,Children and Youth Complex Care Centre,222.0,Y2023,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,222,0.0,54,106
 2023-03-31,2023Q1,4511,Student Housing,88.0,Y2023,bc-3be24c993f,Vancouver Island University – Student Housing and Dining,88,0.0,53,70
 2023-03-31,2023Q1,4540,Student Housing,293.0,Y2023,bc-6e331b1c3e,Douglas College – Academic and Student Housing,293,0.0,53,46
 2023-03-31,2023Q1,4544,George Pringle Secondary School,106.0,Y2023,bc-283ad66538,George Pringle Secondary,106,0.0,53,49
+2023-03-31,2023Q1,4547,Campus Expansion,100.0,Y2023,bc-2231881942,Royal Roads University - West Shore Learning Centre,100,0.0,53,34
 2023-03-31,2023Q1,4569,Royal BC Museum Collections and Research Facility,270.0,Y2023,bc-31fe882bfc,Royal BC Museum – Collections and Research Building,270,0.0,54,3
 2023-03-31,2023Q1,4570,Mainwaring Station Upgrade Project,154.0,Y2023,bc-4df6dc602f,BC Hydro – Mainwaring station upgrade project,154,0.0,55,47
 2023-03-31,2023Q1,4573,Kootenay Canal Modernize Controls Project,61.0,Y2023,bc-36d166159f,BC Hydro – Kootenay Canal modernize controls project,61,0.0,55,5
@@ -1428,10 +1436,10 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2023-06-30,2023Q2,4447,Highway Flood Recovery Projects - Highway 1 (Canyon),143.0,Q2023,bc-fd572cf0ce,Highway 1 Corridor - Falls Creek,143,0.0,34,188
 2023-06-30,2023Q2,4471,Student Housing,75.0,Q2023,bc-e523fe9e57,University of the Fraser Valley – Student Housing,75,0.0,32,165
 2023-06-30,2023Q2,4474,Vancouver General Hospital - Operating Room Renewal (Phase 2),332.0,Q2023,bc-24d5fc4447,Vancouver General Hospital – Operating Rooms Renewal – Phase 2,332,0.0,33,162
-2023-06-30,2023Q2,4475,Children and Youth Complex Care Centre,222.0,Q2023,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,222,0.0,33,161
 2023-06-30,2023Q2,4511,Student Housing,88.0,Q2023,bc-3be24c993f,Vancouver Island University – Student Housing and Dining,88,0.0,32,126
 2023-06-30,2023Q2,4540,Student Housing,293.0,Q2023,bc-6e331b1c3e,Douglas College – Academic and Student Housing,293,0.0,32,97
 2023-06-30,2023Q2,4544,George Pringle Secondary School,106.0,Q2023,bc-283ad66538,George Pringle Secondary (formerly Westside Secondary),106,0.0,32,94
+2023-06-30,2023Q2,4547,Campus Expansion,106.0,Q2023,bc-2231881942,Royal Roads University - West Shore Learning Centre,106,0.0,32,91
 2023-06-30,2023Q2,4569,Royal BC Museum Collections and Research Facility,270.0,Q2023,bc-31fe882bfc,Royal BC Museum – Collections and Research Building,270,0.0,34,71
 2023-06-30,2023Q2,4570,Mainwaring Station Upgrade Project,154.0,Q2023,bc-4df6dc602f,BC Hydro – Mainwaring station upgrade project,154,0.0,35,70
 2023-06-30,2023Q2,4573,Kootenay Canal Modernize Controls Project,61.0,Q2023,bc-36d166159f,BC Hydro – Kootenay Canal modernize controls project,61,0.0,35,67
@@ -1497,10 +1505,10 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2023-09-30,2023Q3,4447,Highway Flood Recovery Projects - Highway 1 (Canyon),143.0,Q2023B,bc-fd572cf0ce,Highway 1 Corridor – Falls Creek,143,0.0,26,201
 2023-09-30,2023Q3,4471,Student Housing,75.0,Q2023B,bc-e523fe9e57,University of the Fraser Valley – Student Housing,75,0.0,24,171
 2023-09-30,2023Q3,4474,Vancouver General Hospital - Operating Room Renewal (Phase 2),332.0,Q2023B,bc-24d5fc4447,Vancouver General Hospital – Operating Rooms Renewal – Phase 2,332,0.0,25,168
-2023-09-30,2023Q3,4475,Children and Youth Complex Care Centre,222.0,Q2023B,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,267,45.0,25,167
 2023-09-30,2023Q3,4511,Student Housing,88.0,Q2023B,bc-3be24c993f,Vancouver Island University – Student Housing and Dining,88,0.0,24,138
 2023-09-30,2023Q3,4540,Student Housing,293.0,Q2023B,bc-6e331b1c3e,Douglas College – Academic and Student Housing,293,0.0,24,98
 2023-09-30,2023Q3,4544,George Pringle Secondary School,106.0,Q2023B,bc-283ad66538,George Pringle Secondary (formerly Westside Secondary),106,0.0,24,108
+2023-09-30,2023Q3,4547,Campus Expansion,106.0,Q2023B,bc-2231881942,Royal Roads University – West Shore Learning Centre,106,0.0,24,105
 2023-09-30,2023Q3,4569,Royal BC Museum Collections and Research Facility,270.0,Q2023B,bc-31fe882bfc,Royal BC Museum – Collections and Research Building,270,0.0,26,79
 2023-09-30,2023Q3,4570,Mainwaring Station Upgrade Project,154.0,Q2023B,bc-4df6dc602f,BC Hydro – Mainwaring station upgrade project,154,0.0,27,127
 2023-09-30,2023Q3,4573,Kootenay Canal Modernize Controls Project,61.0,Q2023B,bc-36d166159f,BC Hydro – Kootenay Canal modernize controls project,61,0.0,27,68
@@ -1515,8 +1523,9 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2023-09-30,2023Q3,4616,John Hart Dam Seismic Upgrade Project,913.0,Q2023B,bc-e4fbd123a1,BC Hydro – John Hart dam seismic upgrade project,913,0.0,27,37
 2023-09-30,2023Q3,4617,Bridge River 1 Replace Units 1-4 Generators / Governors Project,313.0,Q2023B,bc-6146a41e85,BC Hydro – Bridge River 1 replace units 1-4 generators / governors project,313,0.0,27,35
 2023-09-30,2023Q3,4625,Prince Rupert Middle School,127.0,Q2023B,bc-b3e1c24110,Prince Rupert Middle,127,0.0,24,62
+2023-09-30,2023Q3,4645,BC Children's Hospital Complex Care Building,222.0,Q2023B,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,267,45.0,25,18
 2023-09-30,2023Q3,4649,Carson Elementary School Replacement,61.0,Q2023B,bc-21158f58f7,Carson Elementary,61,0.0,24,10
-2023-09-30,2023Q3,4650,École La Vallée,66.0,Q2023B,bc-f44d090e79,La Vallée (Pemberton) Elementary,66,0.0,24,11
+2023-09-30,2023Q3,4651,Long-term Care Facility,157.0,Q2023B,bc-ccbe8e783b,Dr. F.W. Green Memorial Home,156,-1.0,25,12
 2023-09-30,2023Q3,4652,Long-term Care Facility,134.0,Q2023B,bc-5db8b62078,Campbell River Long-Term Care,134,0.0,25,13
 2023-09-30,2023Q3,4653,Highway 97 - Cottonwood Hill,335.0,Q2023B,bc-a90c75e682,Cottonwood Hill at Highway 97 Slide,335,0.0,26,14
 2023-09-30,2023Q3,4654,Blackwater Rd at Knickerbocker Rd Realignment,203.0,Q2023B,bc-5c3fb1d957,Blackwater North Fraser Slide,203,0.0,26,15
@@ -1578,6 +1587,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2023-12-31,2023Q4,4514,Ruskin - Left Abutment Sinkhole Remediation Project,71.0,B2024,bc-14ab4f4979,BC Hydro – Ruskin - left abutment slope sinkhole remediation project,71,0.0,62,166
 2023-12-31,2023Q4,4540,Student Housing,293.0,B2024,bc-6e331b1c3e,Douglas College – Academic and Student Housing,293,0.0,59,138
 2023-12-31,2023Q4,4544,George Pringle Secondary School,124.0,B2024,bc-283ad66538,George Pringle Secondary (formerly Westside Secondary),124,0.0,59,133
+2023-12-31,2023Q4,4547,Campus Expansion,106.0,B2024,bc-2231881942,Royal Roads University – West Shore Learning Centre,106,0.0,59,125
 2023-12-31,2023Q4,4569,Royal BC Museum Collections and Research Facility,270.0,B2024,bc-31fe882bfc,Royal BC Museum – Collections and Research Building,270,0.0,62,108
 2023-12-31,2023Q4,4570,Mainwaring Station Upgrade Project,154.0,B2024,bc-4df6dc602f,BC Hydro – Mainwaring station upgrade project,154,0.0,62,139
 2023-12-31,2023Q4,4573,Kootenay Canal Modernize Controls Project,61.0,B2024,bc-36d166159f,BC Hydro – Kootenay Canal modernize controls project,61,0.0,62,106
@@ -1589,12 +1599,15 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2023-12-31,2023Q4,4585,Tamanawis Secondary School Expansion,57.0,B2024,bc-b60374706b,Tamanawis Secondary,57,0.0,59,101
 2023-12-31,2023Q4,4587,Cloverley Elementary School,64.0,B2024,bc-c226ca045b,New Cloverley Elementary,64,0.0,59,96
 2023-12-31,2023Q4,4604,UBC Power House Sauder School of Business Expansion,120.0,B2024,bc-e789cb3e50,The University of British Columbia – Sauder School of Business Power House Expansion,147,27.0,59,73
+2023-12-31,2023Q4,4607,UBC Okanagan Downtown Campus,54.0,B2024,bc-ca6654bf91,The University of British Columbia – UBCO Downtown Kelowna Project,54,0.0,60,71
 2023-12-31,2023Q4,4608,UBC Okanagan's x̌əl sic snpax̌nwixʷtn Collaborative Teaching and Research Centre,119.0,B2024,bc-0113d18f62,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,119,0.0,59,70
 2023-12-31,2023Q4,4610,Guildford Park Secondary School Expansion,65.0,B2024,bc-7d3b574b0d,Guildford Park Secondary,65,0.0,59,68
 2023-12-31,2023Q4,4616,John Hart Dam Seismic Upgrade Project,913.0,B2024,bc-e4fbd123a1,BC Hydro – John Hart dam seismic upgrade project,913,0.0,62,64
 2023-12-31,2023Q4,4617,Bridge River 1 Replace Units 1-4 Generators / Governors Project,313.0,B2024,bc-6146a41e85,BC Hydro – Bridge River 1 replace units 1-4 generators / governors project,313,0.0,62,63
 2023-12-31,2023Q4,4625,Prince Rupert Middle School,127.0,B2024,bc-b3e1c24110,Prince Rupert Middle,127,0.0,59,91
+2023-12-31,2023Q4,4645,BC Children's Hospital Complex Care Building,222.0,B2024,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,267,45.0,60,39
 2023-12-31,2023Q4,4649,Carson Elementary School Replacement,61.0,B2024,bc-21158f58f7,Carson Elementary,61,0.0,59,36
+2023-12-31,2023Q4,4651,Long-term Care Facility,157.0,B2024,bc-ccbe8e783b,Dr. F.W. Green Memorial Home,156,-1.0,60,35
 2023-12-31,2023Q4,4652,Long-term Care Facility,134.0,B2024,bc-5db8b62078,Campbell River Long-Term Care,134,0.0,60,34
 2023-12-31,2023Q4,4653,Highway 97 - Cottonwood Hill,335.0,B2024,bc-a90c75e682,Cottonwood Hill at Highway 97 Slide,335,0.0,61,33
 2023-12-31,2023Q4,4654,Blackwater Rd at Knickerbocker Rd Realignment,203.0,B2024,bc-5c3fb1d957,Blackwater North Fraser Slide,203,0.0,61,32
@@ -1658,6 +1671,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2024-03-31,2024Q1,4540,Student Housing,293.0,Y2024,bc-6e331b1c3e,Douglas College – Academic and Student Housing,332,39.0,54,160
 2024-03-31,2024Q1,4544,George Pringle Secondary School,124.0,Y2024,bc-283ad66538,George Pringle Secondary (formerly Westside Secondary),124,0.0,53,186
 2024-03-31,2024Q1,4546,Centre for Food Wine and Tourism,49.0,Y2024,bc-18dc5866be,"Okanagan College – Centre for Food, Wine and Tourism",56,7.0,54,164
+2024-03-31,2024Q1,4547,Campus Expansion,106.0,Y2024,bc-2231881942,Royal Roads University – West Shore Learning Centre,106,0.0,53,175
 2024-03-31,2024Q1,4569,Royal BC Museum Collections and Research Facility,270.0,Y2024,bc-31fe882bfc,Royal BC Museum – Collections and Research Building,270,0.0,56,131
 2024-03-31,2024Q1,4570,Mainwaring Station Upgrade Project,154.0,Y2024,bc-4df6dc602f,BC Hydro – Mainwaring station upgrade project,154,0.0,57,181
 2024-03-31,2024Q1,4573,Kootenay Canal Modernize Controls Project,61.0,Y2024,bc-36d166159f,BC Hydro – Kootenay Canal modernize controls project,61,0.0,57,133
@@ -1669,12 +1683,15 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2024-03-31,2024Q1,4585,Tamanawis Secondary School Expansion,57.0,Y2024,bc-b60374706b,Tamanawis Secondary,57,0.0,53,154
 2024-03-31,2024Q1,4587,Cloverley Elementary School,64.0,Y2024,bc-c226ca045b,New Cloverley Elementary,64,0.0,53,155
 2024-03-31,2024Q1,4604,UBC Power House Sauder School of Business Expansion,147.0,Y2024,bc-e789cb3e50,The University of British Columbia – Sauder School of Business Power House Expansion,147,0.0,54,98
+2024-03-31,2024Q1,4607,UBC Okanagan Downtown Campus,54.0,Y2024,bc-ca6654bf91,The University of British Columbia – UBCO Downtown Kelowna Project,54,0.0,54,101
 2024-03-31,2024Q1,4608,UBC Okanagan's x̌əl sic snpax̌nwixʷtn Collaborative Teaching and Research Centre,119.0,Y2024,bc-0113d18f62,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,119,0.0,54,96
 2024-03-31,2024Q1,4610,Guildford Park Secondary School Expansion,65.0,Y2024,bc-7d3b574b0d,Guildford Park Secondary,65,0.0,53,117
 2024-03-31,2024Q1,4616,John Hart Dam Seismic Upgrade Project,913.0,Y2024,bc-e4fbd123a1,BC Hydro – John Hart dam seismic upgrade project,913,0.0,57,104
 2024-03-31,2024Q1,4617,Bridge River 1 Replace Units 1-4 Generators / Governors Project,313.0,Y2024,bc-6146a41e85,BC Hydro – Bridge River 1 replace units 1-4 generators / governors project,313,0.0,57,105
 2024-03-31,2024Q1,4625,Prince Rupert Middle School,127.0,Y2024,bc-b3e1c24110,Prince Rupert Middle,127,0.0,53,113
+2024-03-31,2024Q1,4645,BC Children's Hospital Complex Care Building,222.0,Y2024,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,310,88.0,55,85
 2024-03-31,2024Q1,4649,Carson Elementary School Replacement,61.0,Y2024,bc-21158f58f7,Carson Elementary,61,0.0,53,83
+2024-03-31,2024Q1,4651,Long-term Care Facility,157.0,Y2024,bc-ccbe8e783b,Dr. F.W. Green Memorial Home,156,-1.0,55,88
 2024-03-31,2024Q1,4652,Long-term Care Facility,134.0,Y2024,bc-5db8b62078,Campbell River Long-Term Care,134,0.0,55,89
 2024-03-31,2024Q1,4653,Highway 97 - Cottonwood Hill,335.0,Y2024,bc-a90c75e682,Cottonwood Hill at Highway 97 Slide,335,0.0,56,90
 2024-03-31,2024Q1,4654,Blackwater Rd at Knickerbocker Rd Realignment,203.0,Y2024,bc-5c3fb1d957,Blackwater North Fraser Slide,203,0.0,56,91
@@ -1738,6 +1755,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2024-12-31,2024Q4,4540,Student Housing & Academic Building,333.0,B2025,bc-6e331b1c3e,Douglas College – Academic and Student Housing,332,-1.0,55,280
 2024-12-31,2024Q4,4544,George Pringle Secondary School,124.0,B2025,bc-283ad66538,George Pringle Secondary - (formerly Westside Secondary),124,0.0,54,271
 2024-12-31,2024Q4,4546,Centre for Food Wine and Tourism,57.0,B2025,bc-18dc5866be,"Okanagan College – Centre for Food, Wine and Tourism",57,0.0,55,273
+2024-12-31,2024Q4,4547,Campus Expansion,108.0,B2025,bc-2231881942,Royal Roads University – West Shore Learning Centre,108,0.0,55,274
 2024-12-31,2024Q4,4569,Royal BC Museum Collections and Research Facility,270.0,B2025,bc-31fe882bfc,Royal BC Museum – Collections and Research Building,270,0.0,58,254
 2024-12-31,2024Q4,4570,Mainwaring Station Upgrade Project,154.0,B2025,bc-4df6dc602f,BC Hydro – Mainwaring station upgrade project,154,0.0,59,291
 2024-12-31,2024Q4,4573,Kootenay Canal Modernize Controls Project,61.0,B2025,bc-36d166159f,BC Hydro – Kootenay Canal modernize controls project,61,0.0,59,265
@@ -1749,12 +1767,15 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2024-12-31,2024Q4,4585,Tamanawis Secondary School Expansion,57.0,B2025,bc-b60374706b,Tamanawis Secondary,57,0.0,54,257
 2024-12-31,2024Q4,4587,Cloverley Elementary School,64.0,B2025,bc-c226ca045b,New Cloverley Elementary,64,0.0,54,256
 2024-12-31,2024Q4,4604,UBC Power House Sauder School of Business Expansion,151.0,B2025,bc-e789cb3e50,The University of British Columbia – Sauder School of Business Power House Expansion,151,0.0,55,229
+2024-12-31,2024Q4,4607,UBC Okanagan Downtown Campus,54.0,B2025,bc-ca6654bf91,The University of British Columbia – UBCO Downtown Kelowna Project,54,0.0,55,224
 2024-12-31,2024Q4,4608,UBC Okanagan's x̌əl sic snpax̌nwixʷtn Collaborative Teaching and Research Centre,119.0,B2025,bc-0113d18f62,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,119,0.0,55,232
 2024-12-31,2024Q4,4610,Guildford Park Secondary School Expansion,65.0,B2025,bc-7d3b574b0d,Guildford Park Secondary,65,0.0,54,234
 2024-12-31,2024Q4,4616,John Hart Dam Seismic Upgrade Project,912.0,B2025,bc-e4fbd123a1,BC Hydro – John Hart dam seismic upgrade project,912,0.0,59,214
 2024-12-31,2024Q4,4617,Bridge River 1 Replace Units 1-4 Generators / Governors Project,313.0,B2025,bc-6146a41e85,BC Hydro – Bridge River 1 replace units 1-4 generators/ governors project,313,0.0,59,230
 2024-12-31,2024Q4,4625,Prince Rupert Middle School,127.0,B2025,bc-b3e1c24110,Prince Rupert Middle,127,0.0,54,217
+2024-12-31,2024Q4,4645,BC Children's Hospital Complex Care Building,222.0,B2025,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,310,88.0,56,184
 2024-12-31,2024Q4,4649,Carson Elementary School Replacement,61.0,B2025,bc-21158f58f7,Carson Elementary,61,0.0,54,180
+2024-12-31,2024Q4,4651,Long-term Care Facility,157.0,B2025,bc-ccbe8e783b,Dr. F.W. Green Memorial Home,156,-1.0,56,181
 2024-12-31,2024Q4,4652,Campbell River Long-term Care Facility,134.0,B2025,bc-5db8b62078,Campbell River Long-Term Care,134,0.0,56,182
 2024-12-31,2024Q4,4653,Highway 97 - Cottonwood Hill,335.0,B2025,bc-a90c75e682,Cottonwood Hill at Highway 97 Slide,335,0.0,57,183
 2024-12-31,2024Q4,4654,Blackwater Rd at Knickerbocker Rd Realignment,203.0,B2025,bc-5c3fb1d957,Blackwater North Fraser Slide,203,0.0,57,185
@@ -1783,6 +1804,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2024-12-31,2024Q4,4785,Ladore Spillway Seismic Upgrade Project,373.0,B2025,bc-7a22b4ea51,BC Hydro – Ladore spillway seismic upgrade project,373,0.0,59,43
 2024-12-31,2024Q4,4787,Pitt Meadows Secondary School,144.0,B2025,bc-8dc9373628,Pitt Meadows Secondary,144,0.0,54,41
 2024-12-31,2024Q4,4788,Diefenbaker Elementary School Replacement,53.0,B2025,bc-03f24eea42,John Diefenbaker Elementary,53,0.0,54,40
+2024-12-31,2024Q4,4789,Long-term Care Home Replacement,211.0,B2025,bc-0ae1cf389e,Abbotsford Long-Term Care,211,0.0,56,39
 2024-12-31,2024Q4,4790,Delta Long-term Care Home,180.0,B2025,bc-607a4024e6,Delta Long-Term Care,180,0.0,56,30
 2024-12-31,2024Q4,4791,Surrey Memorial Hospital Renal Hemodialysis Unit,85.0,B2025,bc-6735aa1a24,Surrey Memorial Hospital - Hemodialysis Renal Centre,85,0.0,56,37
 2024-12-31,2024Q4,4792,Squamish Long-term Care Home,286.0,B2025,bc-dfd4dbab16,Squamish (Hilltop) Long-Term Care,286,0.0,56,36
@@ -1838,6 +1860,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2025-06-30,2025Q2,4540,Student Housing & Academic Building,333.0,Q2025,bc-6e331b1c3e,Douglas College – Academic and Student Housing,332,-1.0,37,335
 2025-06-30,2025Q2,4544,George Pringle Secondary School,124.0,Q2025,bc-283ad66538,George Pringle Secondary – (formerly Westside Secondary),124,0.0,36,333
 2025-06-30,2025Q2,4546,Centre for Food Wine and Tourism,61.0,Q2025,bc-18dc5866be,"Okanagan College – Centre for Food, Wine and Tourism",57,-4.0,37,332
+2025-06-30,2025Q2,4547,Campus Expansion,108.0,Q2025,bc-2231881942,Royal Roads University – West Shore Learning Centre,108,0.0,37,319
 2025-06-30,2025Q2,4569,Royal BC Museum Collections and Research Facility,270.0,Q2025,bc-31fe882bfc,"Provincial Archives, Research and Collections Campus (formerly RBCM Collections and Research Building)",270,0.0,40,296
 2025-06-30,2025Q2,4570,Mainwaring Station Upgrade Project,154.0,Q2025,bc-4df6dc602f,BC Hydro – Mainwaring station upgrade project,154,0.0,41,339
 2025-06-30,2025Q2,4573,Kootenay Canal Modernize Controls Project,61.0,Q2025,bc-36d166159f,BC Hydro – Kootenay Canal modernize controls project,61,0.0,41,299
@@ -1849,12 +1872,15 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2025-06-30,2025Q2,4585,Tamanawis Secondary School Expansion,57.0,Q2025,bc-b60374706b,Tamanawis Secondary,57,0.0,36,300
 2025-06-30,2025Q2,4587,Cloverley Elementary School,64.0,Q2025,bc-c226ca045b,New Cloverley Elementary,64,0.0,36,291
 2025-06-30,2025Q2,4604,UBC Power House Sauder School of Business Expansion,151.0,Q2025,bc-e789cb3e50,The University of British Columbia – Sauder School of Business Power House Expansion,151,0.0,37,283
+2025-06-30,2025Q2,4607,UBC Okanagan Downtown Campus,54.0,Q2025,bc-ca6654bf91,The University of British Columbia – UBCO Downtown Kelowna Project,54,0.0,37,280
 2025-06-30,2025Q2,4608,UBC Okanagan's x̌əl sic snpax̌nwixʷtn Collaborative Teaching and Research Centre,119.0,Q2025,bc-0113d18f62,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,119,0.0,37,279
 2025-06-30,2025Q2,4610,Guildford Park Secondary School Expansion,65.0,Q2025,bc-7d3b574b0d,Guildford Park Secondary,65,0.0,36,264
 2025-06-30,2025Q2,4616,John Hart Dam Seismic Upgrade Project,912.0,Q2025,bc-e4fbd123a1,BC Hydro – John Hart dam seismic upgrade project,912,0.0,41,290
 2025-06-30,2025Q2,4617,Bridge River 1 Replace Units 1-4 Generators / Governors Project,313.0,Q2025,bc-6146a41e85,BC Hydro – Bridge River 1 replace units 1-4 generators/ governors project,313,0.0,41,274
 2025-06-30,2025Q2,4625,Prince Rupert Middle School,127.0,Q2025,bc-b3e1c24110,Prince Rupert Middle,127,0.0,36,269
+2025-06-30,2025Q2,4645,BC Children's Hospital Complex Care Building,310.0,Q2025,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,310,0.0,38,243
 2025-06-30,2025Q2,4649,Carson Elementary School Replacement,61.0,Q2025,bc-21158f58f7,Carson Elementary,61,0.0,36,244
+2025-06-30,2025Q2,4651,Long-term Care Facility,156.0,Q2025,bc-ccbe8e783b,Dr. F.W. Green Memorial Home,236,80.0,38,245
 2025-06-30,2025Q2,4652,Campbell River Long-term Care Facility,134.0,Q2025,bc-5db8b62078,Campbell River Long-Term Care,134,0.0,38,246
 2025-06-30,2025Q2,4653,Highway 97 - Cottonwood Hill,335.0,Q2025,bc-a90c75e682,Cottonwood Hill at Highway 97 Slide,335,0.0,39,247
 2025-06-30,2025Q2,4654,Blackwater Rd at Knickerbocker Rd Realignment,203.0,Q2025,bc-5c3fb1d957,Blackwater North Fraser Slide,203,0.0,39,248
@@ -1882,6 +1908,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2025-06-30,2025Q2,4785,Ladore Spillway Seismic Upgrade Project,373.0,Q2025,bc-7a22b4ea51,BC Hydro – Ladore spillway seismic upgrade project,373,0.0,41,108
 2025-06-30,2025Q2,4787,Pitt Meadows Secondary School,144.0,Q2025,bc-8dc9373628,Pitt Meadows Secondary,144,0.0,36,107
 2025-06-30,2025Q2,4788,John G Diefenbaker Elementary School Replacement,53.0,Q2025,bc-03f24eea42,John Diefenbaker Elementary,53,0.0,36,106
+2025-06-30,2025Q2,4789,Long-term Care Home Replacement,211.0,Q2025,bc-0ae1cf389e,Abbotsford Long-Term Care,211,0.0,38,105
 2025-06-30,2025Q2,4790,Delta Long-term Care Home,180.0,Q2025,bc-607a4024e6,Delta Long-Term Care,180,0.0,38,99
 2025-06-30,2025Q2,4791,Surrey Memorial Hospital Renal Hemodialysis Unit,85.0,Q2025,bc-6735aa1a24,Surrey Memorial Hospital – Hemodialysis Renal Centre,85,0.0,38,104
 2025-06-30,2025Q2,4792,Squamish Long-term Care Home,286.0,Q2025,bc-dfd4dbab16,Squamish (Hilltop) Long-Term Care,286,0.0,38,103
@@ -1895,6 +1922,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2025-06-30,2025Q2,4855,Mica - U1 - U4 Circuit Breaker and Iso-phase Bus Replacement Project,176.0,Q2025,bc-0f9030871b,BC Hydro – Mica - U1 - U4 circuit breaker and iso-phase bus replacement project,176,0.0,41,50
 2025-06-30,2025Q2,4856,Kimberley to Marysville - Substation Relocation Project,73.0,Q2025,bc-218c967b69,BC Hydro – Kimberley to Marysville - substation relocation project,73,0.0,41,54
 2025-06-30,2025Q2,4857,2L143 - Cable Replacement Project,100.0,Q2025,bc-ebc5f6e155,BC Hydro – 2L143 - cable replacement project,100,0.0,40,49
+2025-06-30,2025Q2,4861,École La Vallée,78.0,Q2025,bc-f44d090e79,La Vallée (Pemberton) Elementary,66,-12.0,36,46
 2025-06-30,2025Q2,4862,Surrey Memorial Hospital Interventional Cardiology,97.0,Q2025,bc-62bff8221a,Surrey Memorial Hospital – Interventional Cardiology and Interventional Radiology,97,0.0,38,45
 2025-06-30,2025Q2,4863,University Hospital of Northern British Columbia (UHNBC) Patient Care Tower Preparatory Works (Phase 1),103.0,Q2025,bc-528e33955d,University Hospital of Northern BC Redevelopment Phase 1 – Site Preparation,103,0.0,38,43
 2025-06-30,2025Q2,4864,St. Paul's Hospital - Clinical Support & Research Centre,638.0,Q2025,bc-b1c34609c0,St. Paul's Hospital Clinical Support and Research Centre,638,0.0,38,42
@@ -1948,6 +1976,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2025-09-30,2025Q3,4540,Student Housing & Academic Building,333.0,Q2025B,bc-6e331b1c3e,Douglas College – Academic and Student Housing,332,-1.0,27,363
 2025-09-30,2025Q3,4544,George Pringle Secondary School,124.0,Q2025B,bc-283ad66538,George Pringle Secondary – (formerly Westside Secondary),124,0.0,26,361
 2025-09-30,2025Q3,4546,Centre for Food Wine and Tourism,61.0,Q2025B,bc-18dc5866be,"Okanagan College – Centre for Food, Wine and Tourism",57,-4.0,27,353
+2025-09-30,2025Q3,4547,Campus Expansion,108.0,Q2025B,bc-2231881942,Royal Roads University – West Shore Learning Centre,108,0.0,27,360
 2025-09-30,2025Q3,4569,Royal BC Museum Collections and Research Facility,270.0,Q2025B,bc-31fe882bfc,"Provincial Archives, Research and Collections Campus (formerly RBCM Collections and Research Building)",270,0.0,30,339
 2025-09-30,2025Q3,4570,Mainwaring Station Upgrade Project,154.0,Q2025B,bc-4df6dc602f,BC Hydro – Mainwaring station upgrade project,154,0.0,31,346
 2025-09-30,2025Q3,4573,Kootenay Canal Modernize Controls Project,61.0,Q2025B,bc-36d166159f,BC Hydro – Kootenay Canal modernize controls project,61,0.0,31,338
@@ -1959,12 +1988,15 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2025-09-30,2025Q3,4585,Tamanawis Secondary School Expansion,57.0,Q2025B,bc-b60374706b,Tamanawis Secondary,57,0.0,26,341
 2025-09-30,2025Q3,4587,Cloverley Elementary School,64.0,Q2025B,bc-c226ca045b,New Cloverley Elementary,64,0.0,26,328
 2025-09-30,2025Q3,4604,UBC Power House Sauder School of Business Expansion,151.0,Q2025B,bc-e789cb3e50,The University of British Columbia – Sauder School of Business Power House Expansion,151,0.0,27,292
+2025-09-30,2025Q3,4607,UBC Okanagan Downtown Campus,54.0,Q2025B,bc-ca6654bf91,The University of British Columbia – UBCO Downtown Kelowna Project,54,0.0,27,296
 2025-09-30,2025Q3,4608,UBC Okanagan's x̌əl sic snpax̌nwixʷtn Collaborative Teaching and Research Centre,119.0,Q2025B,bc-0113d18f62,The University of British Columbia – x̌əl sic snpax̌nwixʷtn - UBCO,119,0.0,27,288
 2025-09-30,2025Q3,4610,Guildford Park Secondary School Expansion,65.0,Q2025B,bc-7d3b574b0d,Guildford Park Secondary,65,0.0,26,291
 2025-09-30,2025Q3,4616,John Hart Dam Seismic Upgrade Project,912.0,Q2025B,bc-e4fbd123a1,BC Hydro – John Hart dam seismic upgrade project,912,0.0,31,297
 2025-09-30,2025Q3,4617,Bridge River 1 Replace Units 1-4 Generators / Governors Project,313.0,Q2025B,bc-6146a41e85,BC Hydro – Bridge River 1 replace units 1-4 generators/ governors project,313,0.0,31,306
 2025-09-30,2025Q3,4625,Prince Rupert Middle School,127.0,Q2025B,bc-b3e1c24110,Prince Rupert Middle,127,0.0,26,308
+2025-09-30,2025Q3,4645,BC Children's Hospital Complex Care Building,310.0,Q2025B,bc-76a9416722,Centre for Children and Youth Living with Health Complexity,310,0.0,28,277
 2025-09-30,2025Q3,4649,Carson Elementary School Replacement,61.0,Q2025B,bc-21158f58f7,Carson Elementary,61,0.0,26,275
+2025-09-30,2025Q3,4651,Long-term Care Facility,156.0,Q2025B,bc-ccbe8e783b,Dr. F.W. Green Memorial Home,236,80.0,28,274
 2025-09-30,2025Q3,4652,Campbell River Long-term Care Facility,134.0,Q2025B,bc-5db8b62078,Campbell River Long-Term Care,134,0.0,28,273
 2025-09-30,2025Q3,4653,Highway 97 - Cottonwood Hill,335.0,Q2025B,bc-a90c75e682,Cottonwood Hill at Highway 97 Slide,335,0.0,29,272
 2025-09-30,2025Q3,4654,Blackwater Rd at Knickerbocker Rd Realignment,203.0,Q2025B,bc-5c3fb1d957,Blackwater North Fraser Slide,203,0.0,29,271
@@ -1992,6 +2024,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2025-09-30,2025Q3,4785,Ladore Spillway Seismic Upgrade Project,373.0,Q2025B,bc-7a22b4ea51,BC Hydro – Ladore spillway seismic upgrade project,373,0.0,31,137
 2025-09-30,2025Q3,4787,Pitt Meadows Secondary School,144.0,Q2025B,bc-8dc9373628,Pitt Meadows Secondary,144,0.0,26,136
 2025-09-30,2025Q3,4788,John G Diefenbaker Elementary School Replacement,53.0,Q2025B,bc-03f24eea42,John Diefenbaker Elementary,53,0.0,26,135
+2025-09-30,2025Q3,4789,Long-term Care Home Replacement,211.0,Q2025B,bc-0ae1cf389e,Abbotsford Long-Term Care,211,0.0,28,132
 2025-09-30,2025Q3,4790,Delta Long-term Care Home,180.0,Q2025B,bc-607a4024e6,Delta Long-Term Care,180,0.0,28,125
 2025-09-30,2025Q3,4791,Surrey Memorial Hospital Renal Hemodialysis Unit,85.0,Q2025B,bc-6735aa1a24,Surrey Memorial Hospital – Hemodialysis Renal Centre,85,0.0,28,126
 2025-09-30,2025Q3,4792,Squamish Long-term Care Home,286.0,Q2025B,bc-dfd4dbab16,Squamish (Hilltop) Long-Term Care,286,0.0,28,127
@@ -2004,6 +2037,7 @@ through,issue,mpi_id,inventory_name,inventory_m,report,project,fiscal_name,fisca
 2025-09-30,2025Q3,4855,Mica - U1 - U4 Circuit Breaker and Iso-phase Bus Replacement Project,176.0,Q2025B,bc-0f9030871b,BC Hydro – Mica - U1 - U4 circuit breaker and iso-phase bus replacement project,176,0.0,31,69
 2025-09-30,2025Q3,4856,Kimberley to Marysville - Substation Relocation Project,73.0,Q2025B,bc-218c967b69,BC Hydro – Kimberley to Marysville - substation relocation project,73,0.0,31,78
 2025-09-30,2025Q3,4857,2L143 - Cable Replacement Project,100.0,Q2025B,bc-ebc5f6e155,BC Hydro – 2L143 - cable replacement project,100,0.0,30,83
+2025-09-30,2025Q3,4861,École La Vallée,78.0,Q2025B,bc-f44d090e79,La Vallée (Pemberton) Elementary,66,-12.0,26,74
 2025-09-30,2025Q3,4862,Surrey Memorial Hospital Interventional Cardiology,97.0,Q2025B,bc-62bff8221a,Surrey Memorial Hospital – Interventional Cardiology and Interventional Radiology,97,0.0,28,73
 2025-09-30,2025Q3,4863,University Hospital of Northern British Columbia (UHNBC) Patient Care Tower Preparatory Works (Phase 1),103.0,Q2025B,bc-528e33955d,University Hospital of Northern BC Redevelopment Phase 1 – Site Preparation,103,0.0,28,71
 2025-09-30,2025Q3,4864,St. Paul's Hospital - Clinical Support & Research Centre,638.0,Q2025B,bc-b1c34609c0,St. Paul's Hospital Clinical Support and Research Centre,790,152.0,28,75
