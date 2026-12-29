@@ -1,11 +1,14 @@
 # B.C. Capital Ledger
 
-**[Explore the ledger](https://jaysonhoran.github.io/bc-capital-ledger/) · [Paper](Capital-Ledger.pdf) · [One-page brief](Brief.pdf) · [Download the archive](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.1.0)**
+**[Explore the ledger](https://jaysonhoran.github.io/bc-capital-ledger/) · [Paper](Capital-Ledger.pdf) · [One-page brief](Brief.pdf) · [Download the archive](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.0.0)**
 
 Independent research by [Jayson M.S. Horan](https://jaysonhoran.github.io/)
 
 The [project directory](https://jaysonhoran.github.io/bc-capital-ledger/#projects) brings together the major capital project tables in 44 British Columbia government publications from 2016 through 2026. Search 328 project, program and contract histories by current or former name. Each observation links to its original page.
 
+The [Major Projects Inventory](https://jaysonhoran.github.io/bc-capital-ledger/#inventory) adds 34,729 observations of public and private construction across 36 quarterly workbooks. Search 2,188 inventory IDs by name or location, filter by [public funding](https://jaysonhoran.github.io/bc-capital-ledger/#inventory?fund=public) and follow links to 235 fiscal entries. [Coverage and matching](inventory/README.md) documents three missing quarters and identifies contracts and phases separately.
+
+- [Compare the sources](https://jaysonhoran.github.io/bc-capital-ledger/#overlap) or [download the combined database](inventory/combined.sqlite).
 - [Browse the latest report](https://jaysonhoran.github.io/bc-capital-ledger/#projects?report=Q2026B) or [choose a publication](https://jaysonhoran.github.io/bc-capital-ledger/#reports).
 - [Compare two reports](https://jaysonhoran.github.io/bc-capital-ledger/#compare) by cost or financing source.
 - [Download the data](https://jaysonhoran.github.io/bc-capital-ledger/#data) or [read the research](https://jaysonhoran.github.io/bc-capital-ledger/#analysis).
@@ -38,7 +41,7 @@ The September calculation rounds to the Greater Vancouver Board of Trade’s [$2
 
 ## Reproduce the work
 
-Extract the [current release](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.1.0) and open `index.html` to use the ledger offline. Source links need an internet connection. To check the data and calculations, run this command from the extracted directory with Python 3.11 or later.
+Extract the [current release](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.0.0) and open `index.html` to use the ledger offline. Source links need an internet connection. To check the data and calculations, run this command from the extracted directory with Python 3.11 or later.
 
 ```sh
 python -B verify.py

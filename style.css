@@ -341,3 +341,75 @@ details[open]{padding-bottom:18px}
  .mast p{max-width:68%}.picker{font-size:13px}
  .searchbar input::placeholder{font-size:12px}
 }
+
+.crossSearch,.mBar,.mNote,#mExplain,.mPages{font-size:14px;color:var(--muted)}
+.crossSearch{margin:12px 0 0}
+.crossSearch+.directoryBody{margin-top:18px}
+.mNote,#mExplain{max-width:none}
+.mSearch,.mFilters{display:grid;gap:13px;align-items:end}
+.mSearch{grid-template-columns:minmax(0,1fr) 230px auto;margin:17px 0 12px}
+.mSearch input,.mSearch select{margin:0}
+.mSearch button{min-height:44px}
+.mFilters{grid-template-columns:repeat(5,minmax(0,1fr));padding-bottom:20px;border-bottom:1px solid var(--line)}
+.mFilters select,.mBar select{font-size:15px;height:39px}
+.mBar{margin:13px 0 8px}
+.mBar label{font-weight:400}
+.mBar select{width:auto;margin:0 0 0 6px}
+.mPages{margin:20px 0}
+.mPages button{color:var(--green);font-weight:600}
+.mPages button:disabled{color:var(--muted);font-weight:400}
+.mTable{margin:12px 0}
+.mTable small{display:block;font-size:13px;font-weight:400;color:var(--muted);margin-top:4px}
+.mTable tbody th{overflow-wrap:anywhere;max-width:36ch}
+.mTable tbody th a{text-decoration:none}
+.mTable tbody th a:hover{text-decoration:underline}
+.mTable tbody tr:hover,.mHist .selected{background:#edf5fb}
+.mHist th:first-child{min-width:105px}
+.mHist th small{min-width:160px}
+.mHist td:nth-child(5),#mTable td:nth-child(4){white-space:normal;max-width:21ch}
+.mHist td:nth-child(2),.mHist th:nth-child(2){text-align:left}
+#crossRef,#mReferences{margin:22px 0;padding:20px 0;border-block:1px solid var(--line)}
+#crossRef h2,#mReferences h2{font-size:23px;margin-bottom:8px}
+#crossRef p+p{margin-top:6px}
+#crossRef p,#mReferences p,#mMeta,#mFoot{max-width:none}
+#scope{scroll-margin-top:14px}
+@media(max-width:1040px){nav{gap:18px}.mFilters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:880px){.mSearch{grid-template-columns:1fr auto}.mSearch input{grid-column:1/-1}.mFilters{grid-template-columns:repeat(2,minmax(0,1fr))}.mFilters label:last-child{grid-column:1/-1}}
+@media(max-width:740px){
+ #mTable,#mRows{display:block}
+ #mTable thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+ #mRows tr{display:grid;text-align:left;grid-template-columns:1fr 1.4fr 1.5fr 1fr;border-top:1px solid var(--line);padding:12px 0;gap:6px}
+ #mRows th{grid-column:1/-1;max-width:none}
+ #mRows tr>*{padding:0;border:0}
+ #mRows td{font-size:13px;white-space:normal;overflow-wrap:anywhere}
+ #mRows td:before{content:attr(data-label);display:block;font-size:12px;color:var(--muted)}
+ #mRows td:last-child{text-align:right}
+ .mSearch input{font-size:15px}
+ .mBar{gap:7px}
+}
+@media(max-width:625px){
+ .strip nav{display:grid;grid-template-columns:repeat(3,auto);gap:0 9px;justify-content:space-between}
+ .strip nav a{font-size:14px;padding:8px 0 6px;text-align:center}
+ .mSearch button{padding-inline:11px}
+ .mSearch,.mFilters{gap:9px}
+ .mSearch select,.mFilters select{padding-inline:5px;font-size:14px}
+ .mNote,#mExplain,.mBar,.crossSearch{font-size:13px}
+ .mFilters{padding-bottom:12px}
+ .mBar .row{gap:9px}
+}
+@media(max-width:420px){#mRows tr{grid-template-columns:1fr 1fr}#mRows td:last-child{text-align:left}.strip nav a{font-size:13px}}
+@media print{.mSearch,.mFilters,.mPages,.mBar label{display:none}}
+
+#mEstimate{font-weight:600}
+#overlap{margin:0 0 26px}
+@media(max-width:900px){
+ .scroll .mHist,.mHist caption,.mHist tbody{display:block;width:100%;min-width:0}
+ .mHist thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+ .mHist tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);padding:12px 9px;text-align:left;gap:10px}
+ .mHist th:first-child{grid-column:1/-1;max-width:none}
+ .mHist tr>*{padding:0;border:0;min-width:0}
+ .mHist td{font-size:14px;white-space:normal}
+ .mHist td:before{content:attr(data-label);font-size:12px;display:block;color:var(--muted)}
+ .mHist td:nth-child(5){grid-column:span 2;max-width:none}
+ .mHist td:last-child{grid-column:3;grid-row:3}
+}

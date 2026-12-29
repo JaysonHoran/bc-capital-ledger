@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>B.C. Capital Ledger · British Columbia major project archive</title>
 <meta name="author" content="Jayson M.S. Horan">
-<meta name="description" content="Trace cost estimates, financing and completion years for British Columbia’s major capital projects across 44 provincial reports. Explore the evidence and download the data.">
+<meta name="description" content="Trace cost estimates, financing and completion years for British Columbia’s major capital projects across 44 provincial reports. Search the B.C. Major Projects Inventory alongside financial reports.">
 <link rel="canonical" href="https://jaysonhoran.github.io/bc-capital-ledger/">
 <meta property="og:title" content="B.C. Capital Ledger · British Columbia major project archive">
-<meta property="og:description" content="Search capital project histories across 44 British Columbia budgets, quarterly reports and financial reviews.">
+<meta property="og:description" content="Search 44 B.C. financial reports alongside 36 issues of the Major Projects Inventory.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jaysonhoran.github.io/bc-capital-ledger/">
 <meta property="og:image" content="https://jaysonhoran.github.io/bc-capital-ledger/preview.png">
@@ -17,16 +17,16 @@
 <meta property="og:image:alt" content="B.C. Capital Ledger project directory with sector filters and cost histories">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=11">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"B.C. Capital Ledger","creator":{"@type":"Person","name":"Jayson M.S. Horan","url":"https://jaysonhoran.github.io/"},"url":"https://jaysonhoran.github.io/bc-capital-ledger/","description":"Reported estimates, financing and completion years in 44 British Columbia capital project tables from 2016 to 2026.","temporalCoverage":"2016/2026","version":"1.0","distribution":{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://jaysonhoran.github.io/bc-capital-ledger/data/observations.csv"}}</script>
-<noscript><style>.live,nav a[href="#compare"],nav a[href="#reports"],.stats a,#detailPage{display:none!important}</style></noscript>
+<link rel="stylesheet" href="style.css?v=20">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"B.C. Capital Ledger","creator":{"@type":"Person","name":"Jayson M.S. Horan","url":"https://jaysonhoran.github.io/"},"url":"https://jaysonhoran.github.io/bc-capital-ledger/","description":"Estimates and financing from 44 British Columbia financial reports linked to 36 issues of the Major Projects Inventory.","temporalCoverage":"2016/2026","version":"2.0","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://jaysonhoran.github.io/bc-capital-ledger/data/observations.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://jaysonhoran.github.io/bc-capital-ledger/inventory/observations.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://jaysonhoran.github.io/bc-capital-ledger/inventory/links.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://jaysonhoran.github.io/bc-capital-ledger/inventory/comparisons.csv"}]}</script>
+<noscript><style>.live,nav a[href="#inventory"],nav a[href="#compare"],nav a[href="#reports"],.stats a,#detailPage{display:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap mast"><a class="brand" href="#projects">B.C. Capital Ledger</a>
 <p>British Columbia’s major capital projects<span class="years"><i> · </i>2016–2026</span></p></div></header>
 <div class="strip" role="region" aria-label="Site navigation"><div class="wrap row"><nav aria-label="Archive">
-<a href="#projects">Projects</a><a href="#reports">Reports</a><a href="#compare">Compare reports</a><a href="#analysis">Research</a><a href="#data">Data &amp; methods</a>
+<a href="#projects">Projects</a><a href="#inventory">Inventory</a><a href="#reports">Reports</a><a href="#compare">Compare reports</a><a href="#analysis">Research</a><a href="#data">Data &amp; methods</a>
 </nav><a class="by" href="https://jaysonhoran.github.io/">Jayson M.S. Horan ↗</a></div></div>
 <main id="main" tabindex="-1" class="wrap">
 <section data-pane="projects" class="directory">
@@ -37,6 +37,7 @@
 <label class="select" for="edition"><span class="sr">Report</span><select id="edition"><option value="">All reports · 2016–2026</option></select></label>
 <button id="filterBtn" aria-controls="refine" aria-expanded="false">Filters</button>
 <button class="action" id="resultCsv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export CSV</button></div>
+<p class="crossSearch">Major Projects Inventory · <a id="searchAcross" href="#inventory"></a></p>
 <div class="directoryBody">
 <aside id="refine" aria-label="Directory filters"><div class="row"><h2>Sector</h2><button class="text" id="clear">Reset</button></div>
 <div id="sectors"></div>
@@ -381,6 +382,36 @@
 <li><a id="bc-7f6bee4cf8" href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/quarterly-reports/fall-2026-economic-fiscal-update.pdf#page=28">Western Communities Long-Term Care</a> · Q2026B · 325 million CAD</li>
 </ul></noscript>
 <p class="minor">The directory covers the major capital tables in B.C.’s provincial reports. A project’s last appearance does not establish its completion date or final cost. <a href="#data">Coverage and definitions</a></p></section>
+<section data-pane="inventory" class="live">
+<div class="intro row"><h1>Major Projects Inventory</h1><div class="stats">2,188 IDs <i>·</i> 34,729 observations <i>·</i> <a href="#issues">36 issues</a></div></div>
+<p class="mNote">Public and private construction in B.C. Each ID appears once, at its last matching issue. <a href="#scope">Coverage and gaps</a></p>
+<div class="mSearch"><label class="sr" for="mQuery">Project name, municipality or inventory ID</label><input id="mQuery" type="search" placeholder="Search by name, municipality or ID" autocomplete="off"><select aria-label="Inventory issue" id="mIssue"><option value="">All issues · 2016–2025</option></select><button class="action" id="mExport">Export CSV</button></div>
+<div class="mFilters">
+<label>Funding<select id="mFund"><option value="">Any funding</option><option value="public">Any public</option><option value="provincial">Provincial</option><option value="federal">Federal</option><option value="municipal">Municipal</option><option value="other">Other public</option><option value="unflagged">No public flag</option></select></label>
+<label>Region<select id="mRegion"><option value="">All regions</option></select></label>
+<label>Category<select id="mCategory"><option value="">All categories</option></select></label>
+<label>Status<select id="mStatus"><option value="">All statuses</option></select></label>
+<label>Financial reports<select id="mLink"><option value="">All records</option><option value="linked">Linked histories</option><option value="paired">Both estimates</option><option value="different">Estimates differ</option></select></label>
+</div>
+<div class="row mBar"><div class="row"><span id="mCount" role="status"></span><button id="mReset" class="text">Reset</button><a id="mAcross" href="#projects">Financial reports</a></div>
+<label>Sort by <select id="mSort"><option value="">Highest estimate</option><option value="name">Project name</option><option value="recent">Most recent</option><option value="gap">Largest difference</option></select></label></div>
+<p class="minor" id="mExplain"></p>
+<table class="mTable" id="mTable"><caption class="sr">Inventory results in millions of Canadian dollars</caption><thead><tr id="mHead"></tr></thead><tbody id="mRows"></tbody></table>
+<div class="row mPages"><button id="mPrev">← Previous</button><span id="mPages"></span><button id="mNext">Next →</button></div>
+</section>
+<section data-pane="inventoryRecord" class="live">
+<div class="row crumb"><a id="mBack" href="#inventory">← Major Projects Inventory</a><button id="mSave" class="text">Export history (CSV)</button></div>
+<h1 id="mTitle"></h1>
+<p id="mMeta" class="minor"></p><p id="mEstimate"></p>
+<div id="mReferences"></div>
+<h2>Inventory history</h2>
+<p id="mFoot" class="minor"></p>
+<div class="scroll" role="region" tabindex="0" aria-label="Inventory history"><table class="mTable mHist">
+<caption>CAD millions · Each row number opens the archived Excel workbook.</caption>
+<thead id="mHistoryHead"></thead><tbody id="mHistory"></tbody></table></div>
+<p class="minor">Start and finish can be forecasts. A blank in the workbook appears as a dash. <a href="#issues">Source sheets and missing quarters</a></p>
+</section>
+
 <section data-pane="detail" id="detailPage" class="live">
 <div class="row crumb"><a href="#projects" id="back">← Project directory</a><label class="picker">Follow a project<select id="pick"></select></label></div>
 <div class="sheet" id="sheet">
@@ -392,6 +423,7 @@
 <div aria-live="polite"><div class="row"><strong id="when"></strong><span id="source"></span></div><dl id="detail"></dl><p class="minor" id="cutoff"></p></div>
 </div>
 <div id="big"></div><div id="notes"></div>
+<div id="crossRef" hidden></div>
 <details id="allrows"><summary>All reported figures and source pages</summary>
 <div class="scroll" tabindex="0" role="region" aria-label="Project observations"><table><caption>CAD millions · Each link opens a provincial table. Earlier names appear below the report label.</caption><thead><tr><th>Report</th><th>Finish year</th><th>Cost to date</th><th>Remaining</th><th>Total</th><th>Internal / borrowing</th><th>P3</th><th>Federal</th><th>Other</th></tr></thead><tbody id="history"></tbody></table></div>
 </details>
@@ -408,6 +440,10 @@
 <div class="scroll limited" role="region" tabindex="0" aria-label="Changes between selected reports"><table><caption>CAD millions · Earlier amount, later amount and change. Rows are ordered by the size of the change.</caption><thead><tr><th>Entry</th><th>Earlier</th><th>Later</th><th>Movement</th></tr></thead><tbody id="pairs"></tbody></table></div></section>
 <section data-pane="analysis"><noscript><span id="analysis"></span></noscript>
 <h1>Research</h1>
+<details id="overlap"><summary>Comparing the two sources · 2,025 observations</summary>
+<p>The two sources give an estimate for the same project and quarter in 2,010 cases. They agree in 1,682 cases and differ in 328. In another 15 cases, one estimate is missing. A project can appear in several quarters.</p>
+<p>For <a href="#mpi-1103?issue=2020Q4">Site C</a>, the Q4 2020 inventory shows $10.7 billion. <a href="#bc-4f98c47fd1?at=B2021">Budget 2021</a> reports spending through that same December, but it came out in April with a $16 billion estimate. The Q1 2021 inventory also shows $16 billion. A shared spending cutoff does not mean the estimates were prepared on the same day.</p>
+<div class="links"><a href="#inventory?issue=2025Q3&amp;link=different&amp;sort=gap">Differences in the final issue</a><a href="inventory/comparisons.csv">All observations (CSV)</a></div></details>
 <div class="columns lead"><div><h2>Major project estimates, 2016–2026</h2>
 <p>Between Budget 2016 and Budget 2026, the total estimated cost of projects on the provincial list rose by $57.871 billion. Revisions to continuing entries accounted for $16.948 billion. Additions less removals made up the other $40.923 billion.</p>
 <p>These estimates can change with the scope of the work. The figures alone cannot establish final overruns.</p>
@@ -487,12 +523,19 @@
 </section>
 <section data-pane="data"><noscript><span id="data"></span></noscript>
 <h1>Data &amp; methods</h1>
-<p>Data edition 1.0 · December 2026 · Nominal Canadian dollars</p>
-<div class="downloads"><a href="Capital-Ledger.pdf"><strong>Research paper</strong>PDF ↗</a><a href="Brief.pdf"><strong>One-page brief</strong>PDF ↗</a><a href="data/observations.csv" download><strong>5,242 rows</strong>CSV ↓</a><a href="data/ledger.sqlite" download><strong>Database</strong>SQLite ↓</a></div>
-<div class="links"><a href="https://github.com/JaysonHoran/bc-capital-ledger/blob/main/Data.md">Data guide</a><a href="data/reports.csv">Source register</a><a href="data/revisions.csv">Every cost revision</a><a href="data/decisions.csv">Name changes</a><a href="exceptions.csv">Exceptions</a><a href="data/bridges.csv">43 reconciliations</a><a href="data/backtest.csv">Historical results</a><a href="https://github.com/JaysonHoran/bc-capital-ledger">Code and methods ↗</a><a href="https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.1.0">Offline archive ↗</a></div>
+<p>Edition 2.0 · December 2026 · Nominal Canadian dollars</p>
+<div class="downloads"><a href="Capital-Ledger.pdf"><strong>Research paper</strong>PDF ↗</a><a href="Brief.pdf"><strong>One-page brief</strong>PDF ↗</a><a href="data/observations.csv" download><strong>5,242 rows</strong>CSV ↓</a><a href="data/ledger.sqlite" download><strong>Fiscal database</strong>SQLite ↓</a></div>
+<div class="links"><a href="https://github.com/JaysonHoran/bc-capital-ledger/blob/main/Data.md">Data guide</a><a href="data/reports.csv">Source register</a><a href="data/revisions.csv">Every cost revision</a><a href="data/decisions.csv">Name changes</a><a href="exceptions.csv">Exceptions</a><a href="data/bridges.csv">43 reconciliations</a><a href="data/backtest.csv">Historical results</a><a href="https://github.com/JaysonHoran/bc-capital-ledger">Code and methods ↗</a><a href="https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.0.0">Offline archive ↗</a></div>
 
-<h2>Scope of the archive</h2>
-<p>The archive covers all project entries in 11 annual budgets, the September 2017 budget update, 11 year-end financial reviews and 21 interim reports. The <a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/quarterly-reports/fall-2026-economic-fiscal-update.pdf#page=31">province’s criteria</a> limit the list to provincially funded projects approved by Treasury Board or Crown corporation boards. The threshold for new approvals rose from $50 million to $125 million in 2026. Earlier approvals remain eligible.</p>
+<h2 id="scope">Major Projects Inventory</h2>
+<p>The province tracked public and private construction valued at $15 million or more, or $20 million in the Lower Mainland–Vancouver area. The <a href="https://web.archive.org/web/20260609062852/https://www2.gov.bc.ca/gov/content/employment-business/economic-development/industry/bc-major-projects-inventory">last issue</a> covers July–September 2025. Of its 1,004 projects, 344 have a public funding flag and 182 have a provincial flag. Several governments can contribute to the same project.</p>
+<p>These 36 workbooks cover Q1 2016 through Q3 2025 with three gaps — Q2 and Q3 2024 and Q1 2025. Each history follows a provincial inventory ID. The last matching issue can differ by project. A missing observation says nothing about completion or cancellation.</p>
+<p>The links connect 235 fiscal entries to 222 inventory IDs. They distinguish individual projects from related phases and contracts. Comparisons use the same calendar quarter, aligned to costs incurred in the financial report. Estimates may reflect different updates or scopes. Adding the two lists would count some projects twice.</p>
+<div class="links"><a href="inventory/combined.sqlite">Combined SQLite database</a><a href="inventory/observations.csv">Inventory CSV</a><a href="inventory/links.csv">Project links</a><a href="inventory/comparisons.csv">Paired estimates</a><a href="inventory/issues.csv">Source register</a><a href="https://github.com/JaysonHoran/bc-capital-ledger/tree/main/inventory">Methods and checks</a></div>
+<details id="issues" class="live"><summary>Inventory workbooks and issue totals</summary>
+<div class="scroll" tabindex="0" role="region" aria-label="Inventory workbooks"><table><caption>Counts of project IDs by funding flag. Separate funding levels begin in Q2 2018.</caption><thead><tr><th>Issue</th><th>Records</th><th>Public</th><th>Provincial</th><th>Workbook · sheet</th></tr></thead><tbody id="mRegister"></tbody></table></div></details>
+<h2>Financial reports</h2>
+<p>The fiscal directory covers all project entries in 11 annual budgets, the September 2017 budget update, 11 year-end financial reviews and 21 interim reports. The <a href="https://www2.gov.bc.ca/assets/gov/british-columbians-our-governments/government-finances/quarterly-reports/fall-2026-economic-fiscal-update.pdf#page=31">province’s criteria</a> limit the list to provincially funded projects approved by Treasury Board or Crown corporation boards. The threshold for new approvals rose from $50 million to $125 million in 2026. Earlier approvals remain eligible.</p>
 <p>One entry can represent a program, project, phase or contract. Some programs include spending also listed under individual projects. The directory includes both taxpayer-supported and self-supported entries. It cannot measure all public construction in B.C.</p>
 <h2>Using the directory</h2>
 <p>Across all reports, each entry shows its last listed estimate. Selecting a report gives the figures in that table. Change is the difference from the first observed estimate, including any change in scope. A single observation has no comparison. Trends show the sequence of estimates, each on its own scale.</p>
@@ -500,5 +543,5 @@
 <h2>Reproduction and corrections</h2><p>Download the <a href="https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.0.0">original research edition</a> for the archived data, paper, scripts and original viewer. The <a href="https://github.com/JaysonHoran/bc-capital-ledger">current repository</a> includes this directory. Run <code>python -B verify.py</code> with Python 3.11 or later. <a href="https://github.com/JaysonHoran/bc-capital-ledger/issues">Report a correction</a> with a source page and project name.</p>
 </section></main>
 <footer><div class="wrap row"><span>Independent research by <a href="https://jaysonhoran.github.io/">Jayson M.S. Horan</a></span><span>Source · Province of British Columbia &nbsp; / &nbsp; <a href="#data">Data &amp; methods</a></span></div></footer>
-<script src="data/series.js"></script><script src="app.js?v=11"></script>
+<script src="data/series.js"></script><script src="inventory/series.js?v=20"></script><script src="app.js?v=20"></script>
 </body></html>

@@ -7,7 +7,7 @@ import sys
 root = Path(__file__).resolve().parent
 if not __debug__ or sys.version_info < (3,11):
     raise SystemExit("Use Python 3.11 or later without -O")
-for script in ("ledger.py","audit.py","decisions.py","sensitivity/run.py","forecast/tests.py","spending/verify.py"):
+for script in ("ledger.py","audit.py","decisions.py","sensitivity/run.py","forecast/tests.py","spending/verify.py","inventory/verify.py"):
     subprocess.run([sys.executable, "-B", str(root/script)], cwd=root, check=True)
 
 with sqlite3.connect((root/"data/ledger.sqlite").as_uri()+"?mode=ro",uri=True) as db:
