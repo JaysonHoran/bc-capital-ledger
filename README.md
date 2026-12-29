@@ -1,10 +1,18 @@
 # B.C. Capital Ledger
 
-**[Explore the ledger](https://jaysonhoran.github.io/bc-capital-ledger/) · [Paper](Capital-Ledger.pdf) · [One-page brief](Brief.pdf) · [Download the edition](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.0.0)**
+**[Explore the ledger](https://jaysonhoran.github.io/bc-capital-ledger/) · [Paper](Capital-Ledger.pdf) · [One-page brief](Brief.pdf) · [Download the archive](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.1.0)**
 
 Independent research by [Jayson M.S. Horan](https://jaysonhoran.github.io/)
 
-How much did B.C.’s major capital projects go up in cost? Between Budget 2016 and Budget 2026, the total on the province’s list rose from $26.854 billion to $84.725 billion. I matched the entries in each successive report. Revisions to continuing estimates explain **$16.948 billion** of the $57.871 billion increase. Additions less removals explain the other $40.923 billion.
+The [project directory](https://jaysonhoran.github.io/bc-capital-ledger/#projects) brings together the major capital project tables in 44 British Columbia government publications from 2016 through 2026. Search 328 project, program and contract histories by current or former name. Each observation links to its original page.
+
+- [Browse the latest report](https://jaysonhoran.github.io/bc-capital-ledger/#projects?report=Q2026B) or [choose a publication](https://jaysonhoran.github.io/bc-capital-ledger/#reports).
+- [Compare two reports](https://jaysonhoran.github.io/bc-capital-ledger/#compare) by cost or financing source.
+- [Download the data](https://jaysonhoran.github.io/bc-capital-ledger/#data) or [read the research](https://jaysonhoran.github.io/bc-capital-ledger/#analysis).
+
+## Research findings
+
+Between Budget 2016 and Budget 2026, the total on the province’s list rose from $26.854 billion to $84.725 billion. I matched the entries in each successive report. Revisions to continuing estimates explain **$16.948 billion** of the $57.871 billion increase. Additions less removals explain the other $40.923 billion.
 
 Compare just the two budgets and only six entries match. Follow every report and a project can enter the list, go up in cost and leave again, all before the second budget.
 
@@ -30,7 +38,7 @@ The September calculation rounds to the Greater Vancouver Board of Trade’s [$2
 
 ## Reproduce the work
 
-Extract the [release](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.0.0) and open `index.html` to use the ledger offline. Source links need an internet connection. To check the data and calculations, run this command from the extracted directory with Python 3.11 or later.
+Extract the [current release](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.1.0) and open `index.html` to use the ledger offline. Source links need an internet connection. To check the data and calculations, run this command from the extracted directory with Python 3.11 or later.
 
 ```sh
 python -B verify.py

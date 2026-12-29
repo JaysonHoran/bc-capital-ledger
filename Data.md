@@ -2,6 +2,12 @@
 
 All money columns are in millions of nominal Canadian dollars. The input files describe the provincial tables. The project identifiers, joins, reconciliations and watchlists are my calculations.
 
+## Directory conventions
+
+Each record shows the last estimate in the selected scope. Change compares that figure with the first available estimate for the entry. The directory groups the two transportation headings together and combines the two residual categories under Other. When a project appears under adjusted timelines, the sector filter follows its most recent specific heading. The project record and export retain the original classification.
+
+For example, [Site C in Budget 2018](https://jaysonhoran.github.io/bc-capital-ledger/#bc-4f98c47fd1?at=B2018) opens at a particular observation. The report slider changes the permanent link as it moves. Filters are reflected in the directory URL. Exporting a filtered list includes all its pages.
+
 ## What the source records preserve
 
 The [source register](data/reports.csv) records the title, URL, publication date, cost cutoff, PDF pages, notes, SHA-256 digest and total estimate for every edition used. A month-only publication date reflects the precision of the source. PDF pages start with the cover as page 1. Follow the links in [chronology](data/ledger.sqlite) to see the original typography and footnotes.

@@ -29,7 +29,7 @@ function csv(name,rows){
 }
 function svg(points,hero,selected=points.length-1){
  const dark=hero, W=dark?460:530,H=dark?152:205, pad=dark?41:55, end=W-16;
- const colour=dark?'#ffd087':'#0c6456',ink=dark?'#d6e8e3':'#425f66';
+ const colour=dark?'#ffd087':'#195690',ink=dark?'#d6e8e3':'#425f66';
  const max=Math.max(...points.map(p=>Math.max(p[1],p[2]||0)),1);
  const step=dark?7500:Math.max(1,Math.ceil(max/3/Math.pow(10,Math.max(0,Math.floor(Math.log10(max))-1)))*Math.pow(10,Math.max(0,Math.floor(Math.log10(max))-1)));
  const floor=H-26,x=i=>points.length===1?(end+pad)/2:pad+(end-pad)*i/(points.length-1),y=v=>floor-v/(step*3)*(floor-12);
@@ -71,7 +71,7 @@ $('path').onchange=bridge;
 const buttons=['budget','q1','fall'];
 function opening(index){
  buttons.forEach((id,i)=>$(id).setAttribute('aria-pressed',String(index===i)));
- const end=[40,42,43][index],sum=cum[end],s=sources[end];
+ const end=[40,42,43][index],sum=cum[end];
  $('headline').textContent=bn(sum);
  $('metric').textContent=(end+1)+' reports · Cumulative revisions in CAD billions';
  $('trend').innerHTML=svg(cum.slice(0,end+1).map((v,i)=>[sources[i].q.slice(1,5),v]),true);
@@ -96,24 +96,145 @@ $('savemap').onclick=()=>{
  }
  csv('BC-reconciliation-'+code,data);
 };
-const pick=$('pick'),find=$('find'),sector=$('sector'),at=$('at');
-opt(sector,'All sectors','');
-for(const v of [...new Set(ledger.observations.map(r=>r[4]))].sort())opt(sector,v,v);
-const examples=[['Fraser River Tunnel','bc-4ccd7c8dc2'],['Site C','bc-4f98c47fd1'],['Royal Columbian','bc-f5791d8c83'],['Surrey Langley SkyTrain','bc-f399973ade'],['Broadway Subway','bc-5183eabe82']];
-$('quick').innerHTML=examples.map(([l,id])=>proj(id,l)).join('');
-const clean=x=>x.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]/gu,'');
-for(const p of alpha)p.tokens=[...new Set(p.rows.map(r=>clean(r.raw)))];
-function filter(selected){
- const tokens=find.value.trim().split(/\s+/).map(clean);
- const group=alpha.filter(p=>(!sector.value||p.rows.some(r=>r.sector===sector.value))&&tokens.every(t=>p.tokens.some(x=>x.includes(t))));
- pick.replaceChildren();
- for(const p of group)opt(pick,p.name,p.id);
- $('count').textContent='('+group.length+')';pick.disabled=group.length===0;
- $('sheet').hidden=!group.length;$('empty').hidden=!!group.length;
- if(!group.length)return;
- if(group.some(p=>p.id===selected))pick.value=selected;
- show();
+const pick=$('pick'),find=$('find'),at=$('at'),edition=$('edition');
+const keys=['name','sector','last','cost','diff','trend'];
+const headings=['Project or program','Sector','Last report','Estimate','Change','History'];
+const per=30, pickSector=(s)=>s.startsWith('Transportation')?'Transportation':s.startsWith('Other ')?'Other':s;
+const sizeNames=['','Under $100m','$100m–499m','$500m–999m','$1bn and over'];
+const norm=s=>s.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[^\p{L}\p{N}]/gu,'');
+const reportOptions=sources.slice().reverse();
+reportOptions.forEach(s=>opt(edition,s.label+(s.i===43?' · Latest':''),s.q));
+for(const p of alpha)opt(pick,p.name,p.id);
+pick.onchange=()=>{location.hash=pick.value};
+$('copy').onclick=async()=>{
+ const url='https://jaysonhoran.github.io/bc-capital-ledger/'+$('perma').hash;
+ try{await navigator.clipboard.writeText(url);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy link',1800)}
+ catch{window.prompt('Copy the link to this report',url)}
+};
+const sectors=new Set();
+for(const p of alpha){
+ let last='';
+ p.tokens=[...new Set([p.name,p.id,...p.rows.map(r=>r.raw)].map(norm))];
+ p.rows.forEach((r,i)=>{
+  if(r.sector!=='Adjusted timelines')last=pickSector(r.sector);
+  r.group=last||r.sector;
+  sectors.add(r.group);r.index=i;
+ });
 }
+for(const [j,k] of keys.entries()){
+ if(k==='trend')continue;
+ for(const v of ['','-'])opt($('sort'),headings[j]+(j===2?(v?' · newest':' · oldest'):j<2?(v?' Z–A':' A–Z'):(v?' ↓':' ↑')),v+k);
+}
+let facet='',page=1,sort='-cost',results=[],back='#projects',scrollYBefore=0,lastVisited='',activePane='';
+function path(){
+ const p=new URLSearchParams();
+ for(const [k,v] of Object.entries({q:find.value,sector:facet,report:edition.value,cost:$('size').value,change:$('revision').value,sort:sort==='-cost'?'':sort,page:page>1?page:''}))if(v)p.set(k,v);
+ return '#projects'+(p.size?'?'+p:'');
+}
+function replace(hash){
+ if(location.hash!==hash)history.replaceState(null,'',hash);
+}
+function spark(rows){
+ const vals=rows.map(r=>r.amt[2]),hi=Math.max(...vals),lo=Math.min(...vals),n=vals.length;
+ const x=i=>n===1?43:2+82*i/(n-1),y=v=>hi===lo?13:22-18*(v-lo)/(hi-lo);
+ const points=vals.map((v,i)=>x(i).toFixed(1)+','+y(v).toFixed(1)).join(' ');
+ return '<svg viewBox="0 0 88 26" aria-hidden="true" class="spark'+(lo===hi?' flat':'')+'"><polyline points="'+points+'"/><circle cx="'+x(n-1)+'" cy="'+y(vals.at(-1))+'" r="2.5"/></svg>';
+}
+function render(reset=true){
+ if(reset)page=1;
+ const tokens=find.value.trim().split(/\s+/).map(norm).filter(Boolean),ed=report.get(edition.value);
+ for(let i=tokens.length-1;i>0;i--)if(tokens[i].length===1)tokens[i-1]+=tokens.splice(i,1)[0];
+ const counts={'':0},vis=[];
+ for(const p of alpha){
+  const r=ed?ed.byId.get(p.id):p.rows.at(-1);
+  if(!r||!tokens.every(t=>p.tokens.some(s=>s.includes(t))))continue;
+  const cost=r.amt[2],diff=r.index?cost-p.rows[0].amt[2]:null;
+  const size=cost<100?1:cost<500?2:cost<1000?3:4;
+  const sign=diff===null?'one':diff===0?'same':diff>0?'up':'down';
+  if($('size').value&&+$('size').value!==size||$('revision').value&&$('revision').value!==sign)continue;
+  counts['']++;counts[r.group]=(counts[r.group]||0)+1;
+  if(!facet||r.group===facet)vis.push({p,r,name:p.name,cost,diff,sector:r.group,last:r.s.i});
+ }
+ const desc=sort.startsWith('-'),field=sort.replace('-','');
+ vis.sort((a,b)=>{
+  const u=a[field],v=b[field];
+  const result=typeof u==='string'?u.localeCompare(v,'en-CA'):u-v;
+  return (u===null)-(v===null)||result*(desc?-1:1)||a.name.localeCompare(b.name);
+ });
+ results=vis;
+ const n=vis.length,total=Math.ceil(n/per);
+ page=Math.max(1,Math.min(total,page));
+ const start=(page-1)*per;
+ const chosen=document.activeElement?.dataset?.sector;
+ $('sectors').innerHTML=['',...[...sectors].sort()].map(k=>'<button data-sector="'+esc(k)+'" aria-pressed="'+(facet===k)+'">'+esc(k||'All sectors')+'<span>'+fmt(counts[k]||0)+'</span></button>').join('');
+ if(chosen!==undefined)$('sectors').querySelector('[data-sector="'+chosen+'"]')?.focus({preventScroll:true});
+ $('sort').value=sort;
+ $('count').textContent=n?(start+1)+'–'+Math.min(n,start+per)+' of '+n+(n===1?' entry':' entries'):'0 entries';
+ $('active').innerHTML=[[facet,'sector'],[sizeNames[$('size').value],'size'],[$('revision').value?$('revision').selectedOptions[0].textContent:'','revision']].filter(([v])=>v).map(([v,k])=>'<button data-remove="'+k+'">'+esc(v)+' ×</button>').join('');
+ $('filterBtn').textContent='Filters'+($('active').childElementCount?' ('+$('active').childElementCount+')':'');
+ $('headings').innerHTML=keys.map((k,j)=>{
+  const attr=k===field?' aria-sort="'+(desc?'descending':'ascending')+'"':'';
+  const label=(j===2&&ed)?'Report':headings[j];
+  return '<th scope="col"'+attr+'>'+(j===5?label:'<button data-sort="'+k+'">'+label+' <span aria-hidden="true">'+(attr?(desc?'↓':'↑'):'↕')+'</span></button>')+'</th>';
+ }).join('');
+ $('records').innerHTML=vis.slice(start,start+per).map(({p,r,sector,cost,diff})=>{
+  const shown=r.index+1,older=p.rows.slice(0,shown);
+  const href='#'+p.id+(ed?'?at='+ed.q:'');
+  const alias=ed&&r.raw!==p.name?r.raw:tokens.length&&!tokens.every(t=>norm(p.name).includes(t))?p.rows.find(x=>tokens.every(t=>norm(x.raw).includes(t)))?.raw:'';
+  const linked='<a href="'+href+'">'+esc(p.name)+'</a>';
+  const note=(alias&&alias!==p.name)?'<small>'+esc(alias)+'</small>':'';
+  const history=older.length+' report'+(shown===1?'':'s');
+  return '<tr><th scope="row">'+linked+note+'<small class="mini">'+esc(sector)+' · '+r.s.label+'</small></th>'+cell(esc(sector))+cell(r.s.label)+cell(fmt(cost))+'<td class="'+(diff?'changed':'')+'">'+change(diff)+'</td><td title="'+history+'">'+spark(older)+'<span class="sr">'+history+'</span></td></tr>';
+ }).join('');
+ $('empty').hidden=!!n;$('list').hidden=!n;$('resultCsv').disabled=!n;
+ $('pagination').hidden=total<=1;$('prev').disabled=page===1;$('next').disabled=page===total;
+ $('pages').textContent='Page '+page+' of '+total;
+ back=path();
+ if(activePane==='projects'&&(location.hash||back!=='#projects'))replace(back);
+}
+$('resultCsv').onclick=()=>csv('BC-directory-'+(edition.value||'all'),[
+ ['ID','Project or program','Source name','Source sector','First report','Displayed report','Costs through','Estimated finish','Initial estimate CAD millions','Estimate CAD millions','Change CAD millions','Observations to date','Source page','Record'],
+ ...results.map(({p,r,cost,diff})=>[p.id,p.name,r.raw,r.sector,p.rows[0].s.title,r.s.title,r.s.cut,r.finish,p.rows[0].amt[2],cost,diff,r.index+1,r.s.url+'#page='+r.page,'https://jaysonhoran.github.io/bc-capital-ledger/#'+p.id+'?at='+r.s.q])]);
+function restore(q){
+ find.value=q.get('q')||'';
+ for(const [id,key] of [['edition','report'],['size','cost'],['revision','change'],['sort','sort']]){
+  const el=$(id);el.value=q.get(key)||'';
+  if(el.selectedIndex<0)el.value=id==='sort'?'-cost':'';
+ }
+ sort=$('sort').value;facet=sectors.has(q.get('sector'))?q.get('sector'):'';
+ page=Math.max(1,parseInt(q.get('page'),10)||1);
+ render(false);
+}
+$('sectors').onclick=e=>{
+ const b=e.target.closest('button');if(!b)return;
+ facet=b.dataset.sector;render();
+};
+$('active').onclick=e=>{
+ const k=e.target.dataset.remove;if(!k)return;
+ if(k==='sector')facet='';else $(k).value='';render();
+};
+$('clear').onclick=$('again').onclick=()=>{restore(new URLSearchParams());find.focus()};
+$('filterBtn').onclick=()=>{
+ const open=$('refine').classList.toggle('open');
+ $('filterBtn').setAttribute('aria-expanded',String(open));
+};
+$('headings').onclick=e=>{
+ const key=e.target.closest('button')?.dataset.sort;if(!key)return;
+ sort=key===sort?'-'+key:sort==='-'+key?key:keys.indexOf(key)>1?'-'+key:key;
+ render();$('headings').querySelector('[data-sort="'+key+'"]').focus({preventScroll:true});
+};
+$('sort').onchange=()=>{sort=$('sort').value;render()};
+find.oninput=edition.onchange=$('size').onchange=$('revision').onchange=()=>render();
+for(const id of ['prev','next'])$(id).onclick=()=>{
+ page+=id==='prev'?-1:1;render(false);
+ $('records').querySelector('a').focus({preventScroll:true});$('main').scrollIntoView();
+};
+document.addEventListener('keydown',e=>{
+ if(activePane==='projects'&&e.key==='/'&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.target.matches('input,select,textarea')){
+  e.preventDefault();find.focus();find.select();
+ }
+});
+let restoring=false;
 function show(){
  const {id,name,rows}=projects.get(pick.value);
  $('name').textContent=name;$('perma').href='#'+id;
@@ -133,6 +254,9 @@ function show(){
 }
 function draw(){
  const rows=projects.get(pick.value).rows,n=+at.value,r=rows[n];
+ const key='#'+pick.value+(n===rows.length-1?'':'?at='+r.s.q);
+ $('perma').href=key;
+ if(activePane==='detail'&&location.hash.split('?')[0]==='#'+pick.value&&location.hash!==key&&!restoring)replace(key);
  $('trace').innerHTML=svg(rows.map(x=>[x.s.label,x.amt[2],x.amt[0]]),false,n);
  $('atLabel').textContent=r.s.label+' · '+(n+1)+' of '+rows.length;
  at.setAttribute('aria-valuetext',r.s.title);$('when').textContent=r.s.label;
@@ -145,22 +269,6 @@ $('export').onclick=()=>{
  const {id,rows}=projects.get(pick.value);
  csv(id,[['Report','Published','Cost cutoff','Entry as listed','Sector','Completion year',...fields.map(s=>s+' CAD millions'),'PDF'],...rows.map(r=>[r.s.title,r.s.date,r.s.cut,r.raw,r.sector,r.finish,...r.amt,r.s.url+'#page='+r.page])]);
 };
-find.oninput=sector.onchange=()=>filter(pick.value);
-pick.onchange=show;
-function focus(id,scroll){
- find.value='';sector.value='';filter(id);
- if(scroll)$('projects').scrollIntoView();
-}
-$('clear').onclick=()=>focus(examples[0][1],false);
-function go(){
- const id=location.hash.slice(1);
- if(projects.has(id))focus(id,true);
-}
-window.addEventListener('hashchange',go);
-document.addEventListener('click',e=>{
- const a=e.target.closest('a');
- if(a&&a.hash===location.hash&&projects.has(a.hash.slice(1))){e.preventDefault();go()}
-});
 const start=$('start'),end=$('end'),measure=$('measure');
 sources.forEach((s,i)=>{
  if(i<sources.length-1)opt(start,s.label,i);
@@ -189,7 +297,11 @@ function pair(){
  $('pairs').innerHTML=rows.map(r=>'<tr><th scope="row">'+proj(r.id,r.name)+'</th>'+cell(r.u==null?r.ls:fmt(r.u))+cell(r.v==null?r.rs:fmt(r.v))+cell(change(r.diff))+'</tr>').join('');
  $('pairresult').textContent='Reported change '+change(b.totals[j]-a.totals[j])+' million CAD. Matched amounts '+change(net)+', additions '+change(added)+', removals '+change(left)+', residual '+change(b.totals[j]-a.totals[j]-net-added-left)+'. A row needs a number at both dates to count as matched. Missing amounts stay unpriced.';
 }
-start.onchange=end.onchange=measure.onchange=pair;
+function alignPair(){
+ const a=+start.value;if(+end.value<=a)end.value=a+1;
+ pair();replace('#compare?from='+sources[a].q+'&to='+sources[+end.value].q+'&by='+measure.value);
+}
+start.onchange=end.onchange=measure.onchange=alignPair;
 $('savepair').onclick=()=>csv('BC-'+sources[+start.value].q+'-'+sources[+end.value].q+'-'+measure.value,comparison);
 function watch(){
  const i=$('rule').selectedIndex,rule=['Remaining','Largest','Last change'][i],r=ledger.picks.filter(v=>v[1]===rule);
@@ -200,12 +312,70 @@ function watch(){
  $('past').textContent='Historical coverage '+(100*sum(6)/sum(5)).toFixed(2)+'% by dollars. The list caught '+sum(8)+' of '+sum(7)+' moves to a later completion year.';
 }
 $('rule').onchange=watch;
-$('register').innerHTML=sources.map(s=>'<tr><th scope="row">'+pdf(s,s.pages.split(/[-–]/)[0],s.title)+'</th>'+cell(s.date)+cell(s.cut)+cell(fmt(s.totals[2]))+'</tr>').join('');
+const reg=sources.slice().reverse().map(s=>'<tr><th scope="row">'+pdf(s,s.pages.split(/[-–]/)[0],s.title)+'</th>'+cell(s.date)+cell(s.cut)+cell(fmt(s.totals[2]))+cell('<a href="#projects?report='+s.q+'" aria-label="'+s.byId.size+' entries in '+esc(s.title)+'">'+s.byId.size+' →</a>')+'</tr>');
+$('register').innerHTML=reg.join('');
+const panes=[...document.querySelectorAll('[data-pane]')],nav=[...document.querySelectorAll('nav a')];
+let previous='',position=0;
+function record(p,q){
+ pick.value=p.id;
+ $('metadata').textContent=p.rows.length+(p.rows.length===1?' report':' reports')+' · '+p.rows[0].s.label+(p.rows.length===1?'':' – '+p.rows.at(-1).s.label);
+ $('allrows').open=false;
+ restoring=true;show();
+ const n=p.rows.findIndex(r=>r.s.q===q.get('at'));
+ if(n!==-1){at.value=n;draw()}
+ restoring=false;$('back').href=back;
+ position=results.findIndex(v=>v.p.id===p.id);
+ $('pos').textContent=position<0?'':(position+1)+' of '+results.length;
+ $('older').hidden=position<=0;$('newer').hidden=position<0||position>=results.length-1;
+}
+for(const id of ['older','newer'])$(id).onclick=()=>{
+ const r=results[position+(id==='older'?-1:1)];if(r)location.hash=r.p.id+(edition.value?'?at='+edition.value:'');
+};
+function route(initial=false){
+ const [key,args]=location.hash.slice(1).split('?'),q=new URLSearchParams(args);
+ const p=projects.get(key);
+ const targets={hospital:'analysis',review:'analysis',annual:'analysis',sensitivity:'analysis',study:'analysis',pair:'compare'};
+ const sub=Object.hasOwn(targets,key);
+ const view=p?'detail':sub?targets[key]:panes.some(x=>x.dataset.pane===key)?key:'projects';
+ const prior=activePane;
+ activePane=view;
+ if(view==='projects')restore(q);
+ else if(initial)restore(new URLSearchParams());
+ if(view==='compare'){
+  start.value=report.get(q.get('from'))?.i??40;if(!start.value)start.value=40;
+  end.value=report.get(q.get('to'))?.i??42;
+  measure.value=/^[0-6]$/.test(q.get('by'))?q.get('by'):2;
+  pair();
+ }
+ if(p)record(p,q);
+ const current=panes.find(x=>x.dataset.pane===view);
+ panes.forEach(s=>s.hidden=s!==current);
+ nav.forEach(a=>a.hash==='#'+(p?'projects':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ document.title=(p?p.name:current.querySelector('h1').textContent)+' · B.C. Capital Ledger';
+ if(sub&&$(key)){
+  if($(key).tagName==='DETAILS')$(key).open=true;
+  $(key).scrollIntoView();
+ }else if(view==='projects'&&prior==='detail'&&previous===back&&lastVisited&&$('records').querySelector('a[href="'+lastVisited+'"]')){
+  window.scrollTo(0,scrollYBefore);
+  $('records').querySelector('a[href="'+lastVisited+'"]').focus({preventScroll:true});
+ }else{
+  window.scrollTo(0,0);
+  if(!initial)$('main').focus({preventScroll:true});
+ }
+}
+$('records').onclick=e=>{
+ const a=e.target.closest('a');
+ if(a){scrollYBefore=window.scrollY;previous=back;lastVisited=a.hash}
+};
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a');if(a?.getAttribute('href')==='#main'){e.preventDefault();$('main').focus();$('main').scrollIntoView();return}if(!a||e.defaultPrevented||!a.getAttribute('href')?.startsWith('#'))return;
+ if(a.hash===location.hash&&a.hash!=='#main'){e.preventDefault();route()}
+});
+window.addEventListener('hashchange',()=>{if(location.hash!=='#main')route()});
+if('scrollRestoration' in history)history.scrollRestoration='manual';
 start.value=40;end.value=42;measure.value=2;
-opening(0);bounds();focus(examples[0][1],false);pair();watch();go();
+opening(0);bounds();pair();watch();route(true);
 window.addEventListener('pageshow',e=>{
- if(e.persisted)return;
- if(!projects.has(location.hash.slice(1)))filter(pick.value);
- pair();watch();bounds();bridge();
+ if(!e.persisted){pair();watch();bounds();bridge()}
 });
 })();

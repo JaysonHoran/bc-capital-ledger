@@ -1,5 +1,9 @@
 # Editions and corrections
 
+## [Version 1.1.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.1.0) · December 2026
+
+The searchable directory includes report-specific views, sector and cost filters, historical names, individual project links and CSV exports. The source extracts, matching decisions, research paper and fixed watchlists are unchanged from version 1.0.0.
+
 ## [Version 1.0.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v1.0.0) · December 2026
 
 First release. The research comparison ends at Budget 2026. Separate results include the 2026 year-end review, the first quarterly report and the Fall Update. The forward test starts from that update.
