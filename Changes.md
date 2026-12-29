@@ -1,5 +1,9 @@
 # Editions and corrections
 
+## [Version 2.1.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.1.0)
+
+One directory searches all 2,314 entries. Direct matches share a row and retain both source histories. The source tables are unchanged.
+
 ## [Version 2.0.0](https://github.com/JaysonHoran/bc-capital-ledger/releases/tag/v2.0.0) · December 2026
 
 The [Major Projects Inventory](inventory/README.md) adds 36 workbooks, 2,188 inventory histories, 237 links to financial report entries and 2,025 comparisons for matching quarters. Q2 and Q3 2024 and Q1 2025 are missing. The original financial tables, research results and fixed selections are unchanged.

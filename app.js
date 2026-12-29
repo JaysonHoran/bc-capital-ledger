@@ -125,11 +125,11 @@ for(const [j,k] of keys.entries()){
  if(k==='trend')continue;
  for(const v of ['','-'])opt($('sort'),headings[j]+(j===2?(v?' · newest':' · oldest'):j<2?(v?' Z–A':' A–Z'):(v?' ↓':' ↑')),v+k);
 }
-let facet='',page=1,sort='-cost',results=[],back='#projects',scrollYBefore=0,lastVisited='',activePane='';
+let facet='',page=1,sort='-cost',results=[],back='#fiscal',scrollYBefore=0,lastVisited='',activePane='';
 function path(){
  const p=new URLSearchParams();
  for(const [k,v] of Object.entries({q:find.value,sector:facet,report:edition.value,cost:$('size').value,change:$('revision').value,sort:sort==='-cost'?'':sort,page:page>1?page:''}))if(v)p.set(k,v);
- return '#projects'+(p.size?'?'+p:'');
+ return '#fiscal'+(p.size?'?'+p:'');
 }
 function replace(hash){
  if(location.hash!==hash)history.replaceState(null,'',hash);
@@ -189,7 +189,7 @@ function render(reset=true){
  $('pagination').hidden=total<=1;$('prev').disabled=page===1;$('next').disabled=page===total;
  $('pages').textContent='Page '+page+' of '+total;
  back=path();
- if(activePane==='projects'&&(location.hash||back!=='#projects'))replace(back);
+ if(activePane==='fiscal'&&(location.hash||back!=='#fiscal'))replace(back);
 }
 $('resultCsv').onclick=()=>csv('BC-directory-'+(edition.value||'all'),[
  ['ID','Project or program','Source name','Source sector','First report','Displayed report','Costs through','Estimated finish','Initial estimate CAD millions','Estimate CAD millions','Change CAD millions','Observations to date','Source page','Record'],
@@ -229,8 +229,8 @@ for(const id of ['prev','next'])$(id).onclick=()=>{
  $('records').querySelector('a').focus({preventScroll:true});$('main').scrollIntoView();
 };
 document.addEventListener('keydown',e=>{
- if(['projects','inventory'].includes(activePane)&&e.key==='/'&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.target.matches('input,select,textarea')){
-  e.preventDefault();const box=activePane==='inventory'?$('mQuery'):find;box.focus();box.select();
+ if(['projects','fiscal','inventory'].includes(activePane)&&e.key==='/'&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.target.matches('input,select,textarea')){
+  e.preventDefault();const box=activePane==='projects'?$('dSearch'):activePane==='inventory'?$('mQuery'):find;box.focus();box.select();
  }
 });
 let restoring=false;
@@ -413,7 +413,7 @@ function mRender(page){
  replace(mBack);
  $('mExport').disabled=!n;
  $('mCount').textContent=n?fmt(offset+1)+'–'+fmt(Math.min(offset+per,n))+' of '+fmt(n):'No matching records';
- cross($('mAcross'),'projects',q,alpha.filter(p=>hit(p,terms)).length,'fiscal match');
+ cross($('mAcross'),'fiscal',q,alpha.filter(p=>hit(p,terms)).length,'fiscal match');
  if(!terms.length)$('mAcross').textContent='Financial directory →';
  $('mExplain').textContent=([funds.indexOf(fund)>0?'Funding by government level starts in Q2 2018.':'',
    paired?mCaption:'Estimates in CAD millions. A public funding flag can include projects with private funding.']).filter(Boolean).join(' ');
@@ -442,7 +442,7 @@ function mDetail(h,q){
  $('mSave').onclick=()=>mCsv('BC-MPI-'+sel.key,rows);
  $('mReferences').innerHTML=sel.links.length?'<h2>Financial reports</h2>'+sel.links.map(l=>
    '<p>'+proj(l.id+(sel.fiscal?.id===l.id?'?at='+sel.fiscal.s.q:''),l.label)+' '+esc(l.note||'')+'</p>').join(''):
-   '<p>No financial report linked. <a href="#projects?q='+encodeURIComponent(sel.name)+'">Search the directory</a></p>';
+   '<p>No financial report linked. <a href="#fiscal?q='+encodeURIComponent(sel.name)+'">Search the directory</a></p>';
  $('mFoot').textContent=paired?mCaption:'Estimated project costs in CAD millions.';
  $('mHistoryHead').innerHTML='<tr>'+['Issue','Status','Start','Finish','Funding','Inventory',...(paired?['Fiscal','Difference']:[]),'Source'].map(v=>'<th scope="col">'+v+'</th>').join('')+'</tr>';
  $('mHistory').innerHTML=rows.slice().reverse().map(r=>'<tr'+(r===sel?' class="selected"':'')+'><th scope="row"><a href="#inventory?issue='+r.issue.q+'">'+iq(r.issue.q)+'</a>'+
@@ -462,7 +462,60 @@ function fiscalReference(r){
      'No inventory observation for this quarter. Last listed in '+iq(t.issue.q)+'.'))+'</p>';
  }).join(''):'';
 }
-const reg=sources.slice().reverse().map(s=>'<tr><th scope="row">'+pdf(s,s.pages.split(/[-–]/)[0],s.title)+'</th>'+cell(s.date)+cell(s.cut)+cell(fmt(s.totals[2]))+cell('<a href="#projects?report='+s.q+'" aria-label="'+s.byId.size+' entries in '+esc(s.title)+'">'+s.byId.size+' →</a>')+'</tr>');
+// Merge only the reviewed one-to-one matches. Related work remains searchable separately.
+const directory=[],joined=new Set();
+function addEntry(p,h){
+ const f=p?.rows.at(-1),m=h?.rows.at(-1);
+ const useFiscal=f&&(!m||f.s.cut>=m.issue.cut);
+ directory.push({p,h,f,m,name:p?.name||m.name,place:m?.town||f?.group||'—',
+  date:useFiscal?f.s.cut:m.issue.cut,cost:useFiscal?f.amt[2]:m.cost,
+  source:useFiscal?'Financial report':'Inventory',
+  terms:[...new Set([...(p?.tokens||[]),...(h?.tokens||[]),norm(m?.region||''),norm(m?.category||''),norm(f?.group||'')])],
+  count:(p?.rows.length||0)+(h?.rows.length||0)});
+}
+for(const p of alpha){
+ const direct=fiscalLinks.get(p.id)?.find(l=>l.type==='project');
+ if(direct)joined.add(direct.key);
+ addEntry(p,direct&&histories.get(direct.key));
+}
+for(const [key,h] of histories)if(!joined.has(key))addEntry(null,h);
+let dirBack='#projects',dirPage=1,dirRows=[],fromDirectory=false;
+function browse(n=1){
+ const q=$('dSearch').value,terms=tokensOf(q),source=$('dSource').value,sort=$('dSort').value;
+ dirRows=directory.filter(r=>(!source||({both:r.p&&r.h,fiscal:r.p,inventory:r.h,public:r.p||r.h.rows.some(v=>v.flags[0]===1)})[source])&&
+  terms.every(t=>r.terms.some(s=>s.includes(t))));
+ dirRows.sort((a,b)=>(sort==='name'?0:sort==='recent'?b.date.localeCompare(a.date):
+  (a.cost==null)-(b.cost==null)||b.cost-a.cost)||a.name.localeCompare(b.name,'en-CA'));
+ const total=dirRows.length,pages=Math.ceil(total/per);
+ dirPage=Math.max(1,Math.min(pages,Math.floor(n)||1));
+ const offset=(dirPage-1)*per,params=new URLSearchParams();
+ for(const [k,v] of Object.entries({q,source,sort,page:dirPage>1?dirPage:''}))if(v)params.set(k,v);
+ dirBack='#projects'+(params.size?'?'+params:'');
+ if(location.hash||params.size)replace(dirBack);
+ $('dCount').textContent=total?fmt(offset+1)+'–'+fmt(Math.min(offset+per,total))+' of '+fmt(total)+' entries':'No matching entries';
+ $('dPrev').disabled=dirPage===1;$('dNext').disabled=dirPage>=pages;$('dCsv').disabled=!total;
+ $('dPage').textContent=total?dirPage+' / '+pages:'';
+ $('dRows').innerHTML=dirRows.slice(offset,offset+per).map(r=>{
+  const {p,m}=r,mpi=m?'mpi-'+m.key:'';
+  const links=[p?proj(p.id,'Financial reports'):'',m?proj(mpi,'Inventory'):''].filter(Boolean).join(' · ');
+  return '<tr><th scope="row">'+proj(p?.id||mpi,r.name)+'<small>'+links+'</small></th>'+
+    cell(esc(r.place))+cell(r.date)+cell(fmt(r.count))+cell(fmt(r.cost))+'</tr>';
+ }).join('');
+ for(const tr of $('dRows').rows)for(const td of tr.cells)td.dataset.label=$('dHead').cells[td.cellIndex].textContent;
+}
+function dirRestore(q){
+ for(const [name,id] of [['q','dSearch'],['source','dSource'],['sort','dSort']]){
+  $(id).value=q.get(name)||'';if($(id).selectedIndex===-1)$(id).selectedIndex=0;
+ }
+ browse(+q.get('page'));
+}
+$('dSearch').oninput=$('dSource').onchange=$('dSort').onchange=()=>browse();
+$('dReset').onclick=()=>{dirRestore(new URLSearchParams());$('dSearch').focus()};
+for(const id of ['dNext','dPrev'])$(id).onclick=()=>{browse(dirPage+(id==='dNext'?1:-1));$('dCount').scrollIntoView()};
+$('dCsv').onclick=()=>csv('BC-project-directory',[['Project','Location or sector','Through','Estimate CAD millions','Estimate source','Records','Financial ID','Inventory ID','Financial estimate CAD millions','Financial cutoff','Inventory estimate CAD millions','Inventory issue'],
+ ...dirRows.map(r=>[r.name,r.place,r.date,r.cost,r.source,r.count,r.p?.id,r.m?.key,r.f?.amt[2],r.f?.s.cut,r.m?.cost,r.m?.issue.q])]);
+
+const reg=sources.slice().reverse().map(s=>'<tr><th scope="row">'+pdf(s,s.pages.split(/[-–]/)[0],s.title)+'</th>'+cell(s.date)+cell(s.cut)+cell(fmt(s.totals[2]))+cell('<a href="#fiscal?report='+s.q+'" aria-label="'+s.byId.size+' entries in '+esc(s.title)+'">'+s.byId.size+' →</a>')+'</tr>');
 $('register').innerHTML=reg.join('');
 const panes=[...document.querySelectorAll('[data-pane]')],nav=[...document.querySelectorAll('nav a')];
 let previous='',position=0;
@@ -485,12 +538,14 @@ function route(initial=false){
  const [key,args]=location.hash.slice(1).split('?'),q=new URLSearchParams(args);
  const p=projects.get(key);
  const h=/^mpi-[0-9]+$/.test(key)?histories.get(+key.slice(4)):null;
- const targets={overlap:'analysis',scope:'data',issues:'data',hospital:'analysis',review:'analysis',annual:'analysis',sensitivity:'analysis',study:'analysis',pair:'compare'};
+ const targets={counting:'data',overlap:'analysis',scope:'data',issues:'data',hospital:'analysis',review:'analysis',annual:'analysis',sensitivity:'analysis',study:'analysis',pair:'compare'};
  const sub=Object.hasOwn(targets,key);
- const view=h?'inventoryRecord':p?'detail':sub?targets[key]:['detail','inventoryRecord'].includes(key)?'projects':panes.some(x=>x.dataset.pane===key)?key:'projects';
+ const oldFilter=key==='projects'&&['report','sector','cost','change'].some(k=>q.has(k));
+ const view=oldFilter?'fiscal':h?'inventoryRecord':p?'detail':sub?targets[key]:['detail','inventoryRecord'].includes(key)?'fiscal':panes.some(x=>x.dataset.pane===key)?key:'projects';
  const prior=activePane;
  activePane=view;
- if(view==='projects')restore(q);
+ if(view==='projects')dirRestore(q);
+ if(view==='fiscal')restore(q);
  else if(initial)restore(new URLSearchParams());
  if(view==='inventory')mRestore(q);
  if(h)mDetail(h,q);
@@ -501,14 +556,21 @@ function route(initial=false){
   pair();
  }
  if(p)record(p,q);
+ if(p||h){
+  if(prior!=='detail'&&prior!=='inventoryRecord')fromDirectory=prior==='projects';
+  const link=$(p?'back':'mBack');
+  if(fromDirectory)link.href=dirBack;
+  link.textContent='← '+(fromDirectory?'Project directory':p?'Financial reports':'Major Projects Inventory');
+  if(p&&fromDirectory){$('older').hidden=$('newer').hidden=true;$('pos').textContent=''}
+ }
  const current=panes.find(x=>x.dataset.pane===view);
  panes.forEach(s=>s.hidden=s!==current);
- nav.forEach(a=>a.hash==='#'+(h?'inventory':p?'projects':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ nav.forEach(a=>a.hash==='#'+(h?'inventory':p?'fiscal':view)?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
  document.title=(p?p.name:current.querySelector('h1').textContent)+' · B.C. Capital Ledger';
  if(sub&&$(key)){
   if($(key).tagName==='DETAILS')$(key).open=true;
   $(key).scrollIntoView();
- }else if(view==='projects'&&prior==='detail'&&previous===back&&lastVisited&&$('records').querySelector('a[href="'+lastVisited+'"]')){
+ }else if(view==='fiscal'&&prior==='detail'&&previous===back&&lastVisited&&$('records').querySelector('a[href="'+lastVisited+'"]')){
   window.scrollTo(0,scrollYBefore);
   $('records').querySelector('a[href="'+lastVisited+'"]').focus({preventScroll:true});
  }else{
